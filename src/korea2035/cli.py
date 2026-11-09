@@ -119,6 +119,9 @@ def cmd_process(cfg, args) -> int:
     print(f"  baseline rows={len(b)}; renewable share observed in {int(b['renewable_share_pct'].notna().sum())} years; "
           f"capacity source={res['cap']['primary_source_id']}{' (INTERIM)' if res['cap']['interim'] else ''}")
     print(f"  discrepancy rows={len(res['rec']['discrepancies'])}")
+    h = res["cap"]["hierarchy"]
+    if len(h):
+        print(f"  IRENA hierarchy checks={len(h)}; non-pass={int((h['status'] != 'pass').sum())}")
     return 0
 
 
@@ -161,7 +164,8 @@ def cmd_validate(cfg, args) -> int:
     n_fail = sum(c.status == "fail" for c in checks)
     n_warn = sum(c.status == "warn" for c in checks)
     print(f"  checks: {len(checks) - n_fail - n_warn} pass, {n_warn} warn, {n_fail} fail -> {path.name}")
-    print(f"  READINESS: {state}" + (" — official data retrieval outstanding" if state == "PARTIAL" else ""))
+    from .validation.report import LABELS
+    print(f"  READINESS: {LABELS[state]}")
     outs = [out_path(cfg, k) for k in ("generation", "capacity", "baseline", "discrepancies")]
     pv.update_output_manifest(cfg["root"], out_path(cfg, "output_manifest"), "validate", [path], outs,
                               "src/korea2035/validation", state)

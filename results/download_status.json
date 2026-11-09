@@ -7,17 +7,17 @@
       "data/raw/ember/release_generation_yearly_global__08932763076f.csv"
     ],
     "details": {},
-    "recorded_at_utc": "2026-11-09T16:43:35+00:00"
+    "recorded_at_utc": "2026-11-09T18:34:21+00:00"
   },
   "irena_irenastat_capacity": {
     "source_id": "irena_irenastat_capacity",
-    "status": "manual_download_required",
-    "message": "IRENASTAT PxWeb unavailable: https://pxweb.irena.org/api/v1/en/IRENASTAT: HTTPSConnectionPool(host='pxweb.irena.org', port=443): Max retries exceeded with url: /api/v1/en/IRENASTAT (Caused by ConnectTimeoutError(<HTTPSConnection(host='pxweb.irena.org', port=443) at 0x112345090>, 'Connection to pxweb.irena.org timed out. (connect timeout=20.0)'))",
-    "paths": [],
-    "details": {
-      "instructions": "IRENA manual export (official IRENASTAT PxWeb tool):\n 1. Open https://pxweb.irena.org/ -> IRENASTAT -> 'Power Capacity and Generation'\n    -> the electricity statistics table (country/area, technology, data type, grid connection, year).\n 2. Select: Country/area = Republic of Korea; Technology = select all;\n    Data Type = 'Electricity Installed Capacity (MW)'; Grid connection = All (or select all);\n    Year = 1999 (if available) through 2025.\n 3. Show table -> Save as 'Comma-delimited with heading' (CSV) or Excel (xlsx).\n 4. Note the table title/ID and the 'last updated' date shown by PxWeb.\n 5. Run: python -m korea2035.cli import-irena <path-to-export> --table-id \"<table id>\" --version \"<last updated>\"\n"
-    },
-    "recorded_at_utc": "2026-11-09T16:43:35+00:00"
+    "status": "cached",
+    "message": "Using archived IRENA original",
+    "paths": [
+      "data/raw/irena/IRENA_statistics_extract_2026H1__5c243e93659c.xlsx"
+    ],
+    "details": {},
+    "recorded_at_utc": "2026-11-09T18:34:21+00:00"
   },
   "kpx_epsis_060102": {
     "source_id": "kpx_epsis_060102",
@@ -33,7 +33,7 @@
       ],
       "records": 3260
     },
-    "recorded_at_utc": "2026-11-09T16:43:35+00:00"
+    "recorded_at_utc": "2026-11-09T18:34:21+00:00"
   },
   "kpx_epsis_060101": {
     "source_id": "kpx_epsis_060101",
@@ -49,7 +49,7 @@
       ],
       "records": 650
     },
-    "recorded_at_utc": "2026-11-09T16:43:35+00:00"
+    "recorded_at_utc": "2026-11-09T18:34:21+00:00"
   },
   "kpx_epsis_020702": {
     "source_id": "kpx_epsis_020702",
@@ -65,6 +65,6 @@
       ],
       "records": 2592
     },
-    "recorded_at_utc": "2026-11-09T16:43:35+00:00"
+    "recorded_at_utc": "2026-11-09T18:34:21+00:00"
   }
 }

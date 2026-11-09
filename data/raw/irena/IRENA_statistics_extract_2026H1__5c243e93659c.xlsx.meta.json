@@ -1,0 +1,17 @@
+{
+  "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_statistics_extract_2026H1.xlsx",
+  "retrieval_method": "official_extract_xlsx",
+  "http_status": 200,
+  "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "http_last_modified": "Tue, 31 Mar 2026 17:21:12 GMT",
+  "http_etag": "3ef74bfceadf4ee888a6eabde30dfa93",
+  "retrieved_at_utc": "2026-11-09T18:29:39+00:00",
+  "version": "Renewable capacity statistics 2026 - statistics extract 2026 H1",
+  "publication_year": 2026,
+  "citation": "IRENA (2026), Renewable capacity statistics 2026, International Renewable Energy Agency, Abu Dhabi.",
+  "sheet": "2026 H1 extract",
+  "original_filename": "IRENA_statistics_extract_2026H1.xlsx",
+  "archived_filename": "IRENA_statistics_extract_2026H1__5c243e93659c.xlsx",
+  "sha256": "5c243e93659cefbbdc681f0e40c6c2e58835db4cfd081ed59c6078b3b9406849",
+  "bytes": 3158441
+}

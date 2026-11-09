@@ -36,7 +36,8 @@ def source_note(cfg: dict[str, Any], gen_only: bool = False, capacity_interim: b
              f"version not supplied by publisher), CC-BY-4.0"]
     if not gen_only and not capacity_interim:
         i = pv.current_source(reg, cfg["sources"]["irena"]["source_id"]) or {}
-        parts.append(f"IRENA, IRENASTAT (accessed {i.get('access_date', '')[:10]})")
+        title = (i.get("dataset_title") or "IRENASTAT").removeprefix("IRENA ")
+        parts.append(f"IRENA ({i.get('publication_year') or 'n.d.'}), {title} (accessed {i.get('access_date', '')[:10]})")
     return "; ".join(parts) + ". Author calculations."
 
 

@@ -53,45 +53,64 @@ ember:
     - Net Imports
 
 irena:
-  # Technology labels as published in IRENASTAT (matching is case-insensitive).
-  # Leaf technologies only; parent aggregates are listed separately and preferred when present.
+  # IRENA technology hierarchy (labels matched case-insensitively, whitespace-normalised).
+  # Covers the IRENA statistics extract (2026 H1, 'Product Name') and legacy IRENASTAT PxWeb
+  # exports ('Technology'). Every label has exactly one role:
+  #   components    -> summed for totals; mutually NON-OVERLAPPING (one level per branch)
+  #   subcomponents -> finer split of a parent; never summed with it. If a subcomponent's
+  #                    parent is absent from a dataset, it is promoted to a component
+  #                    (category inherited) so that legacy exports still classify.
+  #   excluded      -> not renewable generation capacity (kept, reported, never summed)
+  #   aggregates    -> publisher totals; value: their DIRECT children (for the hierarchy check)
+  # Any other label is 'unresolved' (integrity FAIL if it carries a non-zero value).
   components:
     Solar photovoltaic: solar
     Concentrated solar power: solar
-    Solar thermal energy: solar
     Onshore wind energy: onshore_wind
     Offshore wind energy: offshore_wind
     Renewable hydropower: hydro
-    Mixed Hydro Plants: hydro
     Marine energy: other_renewables
+    Geothermal energy: geothermal
     Solid biofuels: bioenergy
     Liquid biofuels: bioenergy
-    Biogas: bioenergy
-    Renewable municipal waste: bioenergy
-    Bagasse: bioenergy
-    Other solid biofuels: bioenergy
-    Geothermal energy: geothermal
-  # Finer splits of a component above; never summed with their parent.
-  subcomponents:
-    - On-grid Solar photovoltaic
-    - Off-grid Solar photovoltaic
+    Gas biofuels: bioenergy
+    Biogas: bioenergy                 # legacy PxWeb name of the gas-biofuels branch
+    Renewable waste: bioenergy
+  subcomponents:                      # label: direct parent
+    On-grid solar photovoltaic: Solar photovoltaic
+    Off-grid solar photovoltaic: Solar photovoltaic
+    Other on-grid solar photovoltaic n.e.s.: On-grid solar photovoltaic
+    Pure hydropower: Renewable hydropower
+    Mixed hydropower: Renewable hydropower
+    Mixed Hydro Plants: Renewable hydropower
+    Reservoir hydropower: Pure hydropower
+    Other solid biofuels: Solid biofuels
+    Bagasse: Solid biofuels
+    Other liquid biofuels: Liquid biofuels
+    Gas biofuels products: Gas biofuels
+    Other gas biofuels products: Gas biofuels products
+    Renewable municipal waste: Renewable waste
   excluded:
-    Pumped storage: other_nonrenewable   # storage, not renewable generation capacity
-  aggregates:
-    - Total renewable energy
-    - Solar energy
-    - Wind energy
-    - Hydropower
-    - Hydropower (excl. Pumped Storage)
-    - Bioenergy
-    - Total non-renewable energy
-    - Total
-  # Publisher aggregate used for a baseline column when present (else sum of components).
+    Pumped hydro: other_nonrenewable    # storage, not renewable generation capacity
+    Pumped storage: other_nonrenewable  # legacy PxWeb label
+  aggregates:                           # label: direct children ([] = not checked)
+    Renewable energy: [Solar energy, Wind energy, Renewable hydropower, Marine energy, Bioenergy, Geothermal energy]
+    Total renewable energy: [Solar energy, Wind energy, Renewable hydropower, Marine energy, Bioenergy, Geothermal energy]
+    Solar energy: [Solar photovoltaic, Solar thermal energy]
+    Solar thermal energy: [Concentrated solar power]
+    Wind energy: [Onshore wind energy, Offshore wind energy]
+    Bioenergy: [Solid biofuels, Liquid biofuels, Gas biofuels, Biogas, Renewable waste]
+    Hydropower: []
+    Hydropower (excl. Pumped Storage): []
+    Total non-renewable energy: []
+    Total: []
+  # Publisher aggregate(s) used for a baseline column when present, tried in order
+  # (else the strict sum of components). Computed sums are kept for reconciliation only.
   preferred_aggregates:
-    solar: Solar energy
-    wind: Wind energy
-    bioenergy: Bioenergy
-    total_renewable: Total renewable energy
+    solar: [Solar energy]
+    wind: [Wind energy]
+    bioenergy: [Bioenergy]
+    total_renewable: [Renewable energy, Total renewable energy]
 
 kpx:
   # Row labels ('genName', Korean) in EPSIS tables 060102 and 020702.

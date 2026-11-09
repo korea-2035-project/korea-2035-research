@@ -36,8 +36,15 @@ ember:
 irena:
   source_id: irena_irenastat_capacity
   publisher: International Renewable Energy Agency (IRENA)
-  dataset_title: "IRENASTAT Online Data Query Tool - Electricity statistics (installed capacity)"
+  dataset_title: "IRENA Renewable capacity statistics 2026 - statistics extract (2026 H1)"
+  citation: "IRENA (2026), Renewable capacity statistics 2026, International Renewable Energy Agency, Abu Dhabi."
+  publication_year: 2026          # from the publisher citation ('Source' sheet); exact date not verified
   landing_page: https://www.irena.org/Data/Downloads/IRENASTAT
+  # Primary automated route: official statistics extract (all countries, long format, MW).
+  extract_url: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_statistics_extract_2026H1.xlsx
+  extract_filename: IRENA_statistics_extract_2026H1.xlsx
+  extract_sheet: "2026 H1 extract"
+  extract_version: "Renewable capacity statistics 2026 - statistics extract 2026 H1"
   pxweb_portal: https://pxweb.irena.org/
   pxweb_api_base: https://pxweb.irena.org/api/v1/en/IRENASTAT
   connect_timeout_seconds: 20   # routine runs: single short probe; --refresh: full retry policy
@@ -45,7 +52,8 @@ irena:
   # Runtime discovery hints (matched case-insensitively against PxWeb metadata text).
   table_text_must_contain: ["capacity"]
   country_value_patterns: ["korea, republic", "republic of korea", "korea rep", "^kor$"]
-  metric_value_patterns: ["installed capacity"]
+  metric_value_patterns: ["installed capacity", "electrical capacity"]
+  unit_value_patterns: ["^mw$", "^megawatts?$"]
   expected_unit: MW
   licence: "IRENA terms of use (attribution required) - redistribution of raw extract not yet verified"
   redistribution_status: "Unverified - keep local"

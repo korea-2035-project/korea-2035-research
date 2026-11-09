@@ -5,7 +5,8 @@ import pandas as pd
 
 from ..download.kpx import CSV_COLUMNS as KPX_COLUMNS
 from ..processing.baseline import BASELINE_COLUMNS
-from ..processing.capacity import CAP_COLUMNS
+from ..processing.capacity import CAP_COLUMNS, HIERARCHY_COLUMNS
+from ..processing.capacity_factors import CF_COLUMNS
 from ..processing.generation import GEN_COLUMNS
 from ..provenance import SOURCES_COLUMNS
 
@@ -23,6 +24,8 @@ SCHEMAS: dict[str, dict] = {
     "discrepancies": {"columns": DISCREPANCY_COLUMNS, "numeric": ["year", "value_a", "value_b"]},
     "kpx": {"columns": KPX_COLUMNS, "numeric": ["year", "value"]},
     "sources": {"columns": SOURCES_COLUMNS, "numeric": []},
+    "irena_hierarchy_check": {"columns": HIERARCHY_COLUMNS, "numeric": ["year"]},
+    "capacity_factors": {"columns": CF_COLUMNS, "numeric": ["year", "hours_in_year"]},
 }
 
 

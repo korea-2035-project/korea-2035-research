@@ -22,6 +22,30 @@ policy_reference:
   target_year: 2035
   label: "30% renewable generation target (2035) - policy reference, not a projection"
 
+# Indicative capacity factors (fractions). Values outside these ranges are flagged for review
+# (not removed). Ranges are broad plausibility screens for Korean solar PV and wind.
+capacity_factor_screen:
+  solar: [0.05, 0.25]
+  wind: [0.10, 0.45]
+
+# Unresolved cross-source / data-quality issues. Data acquisition can be complete while these
+# remain open; overall readiness is then "READY WITH OPEN DISCREPANCIES". Closing an issue is an
+# explicit, documented edit (status: resolved + resolution text).
+open_issues:
+  - id: ember_2025_solar_generation
+    status: open
+    title: "Ember 2025 solar generation possibly provisional"
+    detail: >-
+      Ember KOR solar generation grows only ~1% in 2025 while IRENA reports +3.7 GW (+13.7%) of
+      solar capacity; Ember and KPX 2025 solar agree although KPX is 12-19% below Ember in
+      2018-2024. Re-check against the next Ember release before using 2025 solar in Phase 2.
+  - id: bioenergy_ember_vs_kpx
+    status: open
+    title: "Ember bioenergy generation 33-54% above KPX (2018-2025)"
+    detail: >-
+      Likely differing treatment of co-firing, waste, by-product gas or self-generation; requires
+      review of Ember's KOR bioenergy methodology. Bioenergy enters the renewable share.
+
 outputs:
   generation: data/processed/korea_generation_2000_2025.csv
   generation_totals_audit: results/tables/generation_totals_audit.csv
@@ -30,6 +54,9 @@ outputs:
   discrepancies: data/processed/cross_source_discrepancies.csv
   pre2000_generation: data/supplemental_pre2000/ember_generation_pre2000.csv
   pre2000_capacity: data/supplemental_pre2000/capacity_pre2000.csv
+  irena_hierarchy_check: results/tables/irena_hierarchy_check.csv
+  capacity_reconciliation: results/tables/capacity_reconciliation.csv
+  capacity_factors: results/tables/capacity_factors.csv
   window_comparison: results/window_comparison.csv
   trend_regression: results/tables/trend_regression.csv
   validation_report: results/validation_report.md

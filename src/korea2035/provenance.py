@@ -5,7 +5,9 @@ Rules enforced here:
 * Publisher originals are written once, with the SHA-256 prefix in the filename, and
   are never overwritten. Identical content -> status ``cached``.
 * Unknown metadata (publication date, version) is left blank and annotated
-  "not supplied by publisher" - never invented.
+  "not supplied by publisher" - never invented. ``publication_date`` holds only a verified
+  ISO date; a year stated by the publisher (e.g. a citation "IRENA (2026)") goes in
+  ``publication_year``. HTTP Last-Modified/ETag are server metadata, never publication dates.
 """
 from __future__ import annotations
 
@@ -22,7 +24,7 @@ NOT_SUPPLIED = "not supplied by publisher"
 
 SOURCES_COLUMNS = [
     "source_id", "publisher", "dataset_title", "dataset_version", "publication_date",
-    "access_date", "source_url", "download_url", "original_filename", "local_path",
+    "publication_year", "access_date", "source_url", "download_url", "original_filename", "local_path",
     "file_format", "sha256", "licence", "redistribution_status", "year_coverage",
     "geographic_coverage", "units", "notes",
 ]
@@ -110,11 +112,17 @@ def register_source(path: Path, row: dict[str, Any]) -> None:
     unknown = set(row) - set(SOURCES_COLUMNS)
     if unknown:
         raise ValueError(f"Unknown source register columns: {unknown}")
+    if clean["publication_date"] and not _is_iso_date(clean["publication_date"]):
+        raise ValueError(f"publication_date must be an ISO date (YYYY-MM-DD) or blank: {clean['publication_date']!r}")
+    if clean["publication_year"] and not clean["publication_year"].isdigit():
+        raise ValueError(f"publication_year must be a 4-digit year or blank: {clean['publication_year']!r}")
     notes = []
-    for c in ("dataset_version", "publication_date"):
-        if not clean[c]:
-            notes.append(f"{c}: {NOT_SUPPLIED}")
-    if notes and NOT_SUPPLIED not in clean["notes"]:
+    if not clean["dataset_version"]:
+        notes.append(f"dataset_version: {NOT_SUPPLIED}")
+    if not clean["publication_date"]:
+        notes.append("publication_date: exact date not verified" if clean["publication_year"]
+                     else f"publication_date: {NOT_SUPPLIED}")
+    if notes and not any(n in clean["notes"] for n in notes):
         clean["notes"] = "; ".join(filter(None, [clean["notes"], *notes]))
     rows = [r for r in read_sources(path) if r.get("local_path") != clean["local_path"]]
     rows.append(clean)
@@ -124,6 +132,14 @@ def register_source(path: Path, row: dict[str, Any]) -> None:
         w = csv.DictWriter(fh, fieldnames=SOURCES_COLUMNS)
         w.writeheader()
         w.writerows(rows)
+
+
+def _is_iso_date(s: str) -> bool:
+    try:
+        datetime.strptime(s, "%Y-%m-%d")
+        return True
+    except ValueError:
+        return False
 
 
 def current_source(path: Path, source_id: str) -> dict[str, str] | None:

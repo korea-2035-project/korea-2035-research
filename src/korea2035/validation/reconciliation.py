@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from typing import Any
 
+import numpy as np
 import pandas as pd
 
 from ..settings import FLOAT_FMT, out_path, year_range
@@ -140,11 +141,72 @@ def build(cfg: dict[str, Any], gen_res: dict[str, Any], cap_res: dict[str, Any])
     return df.sort_values(["metric", "technology", "source_b", "year"], kind="stable").reset_index(drop=True)
 
 
+CAPACITY_RECON_COLUMNS = [
+    "year", "technology", "irena_gw", "irena_component_sum_gw", "ember_gw", "kpx_gw",
+    "ember_minus_irena_gw", "ember_vs_irena_pct", "kpx_minus_irena_gw", "kpx_vs_irena_pct", "note",
+]
+RECON_NOTES = {
+    "solar": "IRENA 'Solar energy' (reported aggregate); KPX utility facilities only (self-generation excluded).",
+    "wind": "IRENA 'Wind energy' = onshore + offshore; KPX wind not split.",
+    "hydro": "Renewable hydropower excl. pumped storage (all sources).",
+    "bioenergy": "IRENA bioenergy = solid + liquid + gas biofuels + renewable waste; KPX bioenergy + landfill gas.",
+    "total_renewable": ("IRENA 'Renewable energy' (reported aggregate, excl. pumped hydro); KPX sum of strictly "
+                        "renewable rows (excl. fuel cells, IGCC, waste, pumped storage)."),
+}
+
+
+def capacity_reconciliation(cfg: dict[str, Any], cap_res: dict[str, Any]) -> pd.DataFrame:
+    """Year-by-year installed capacity: IRENA (primary) vs Ember (secondary) vs KPX (2018+).
+
+    Differences are B - IRENA; percentages are 100*(B - IRENA)/IRENA, NA if IRENA is 0 or NA.
+    No value is adjusted. When IRENA is not available all IRENA-based columns are NA.
+    """
+    from ..processing.capacity import baseline_capacity
+    y0, y1 = year_range(cfg)
+    years = list(range(y0, y1 + 1))
+    if cap_res["interim"]:
+        irena = pd.DataFrame(index=years)
+        ember = cap_res["baseline"].set_index("year")
+    else:
+        irena = cap_res["baseline"].set_index("year")
+        ember = baseline_capacity(cfg, cap_res["alternative"], cfg["sources"]["ember"]["source_id"]).set_index("year") \
+            if cap_res.get("alternative") is not None else pd.DataFrame(index=years)
+    kc = cfg["sources"]["kpx"]["tables"]["capacity_by_energy"]
+    kp = cfg["root"] / kc["output"]
+    kcat = pd.DataFrame()
+    if kp.exists():
+        kcat = kpx_by_category(pd.read_csv(kp), cfg["mapping"]["kpx"]["row_total_column"]["capacity_by_energy"]) / 1000.0
+    kmap = {"solar": ["solar"], "wind": ["wind_unspecified"], "hydro": ["hydro"], "bioenergy": ["bioenergy"],
+            "total_renewable": ["solar", "wind_unspecified", "hydro", "bioenergy", "other_renewables", "geothermal"]}
+    rows = []
+    for tech in ("solar", "wind", "hydro", "bioenergy", "total_renewable"):
+        col, scol = f"{tech}_capacity_gw", f"{tech}_component_sum_gw"
+        cols = [c for c in kmap[tech] if c in kcat.columns]
+        ks = kcat[cols].sum(axis=1, min_count=1) if cols else pd.Series(dtype=float)
+        for y in years:
+            i = irena[col].get(y, np.nan) if col in irena else np.nan
+            isum = irena[scol].get(y, np.nan) if scol in irena else np.nan
+            e = ember[col].get(y, np.nan) if col in ember else np.nan
+            k = ks.get(y, np.nan)
+            rows.append({"year": y, "technology": tech, "irena_gw": i, "irena_component_sum_gw": isum,
+                         "ember_gw": e, "kpx_gw": k,
+                         "ember_minus_irena_gw": e - i if pd.notna(e) and pd.notna(i) else np.nan,
+                         "ember_vs_irena_pct": safe_pct(e - i, i) if pd.notna(e) else np.nan,
+                         "kpx_minus_irena_gw": k - i if pd.notna(k) and pd.notna(i) else np.nan,
+                         "kpx_vs_irena_pct": safe_pct(k - i, i) if pd.notna(k) else np.nan,
+                         "note": RECON_NOTES[tech] + (" IRENA not available (interim run)." if cap_res["interim"] else "")})
+    return pd.DataFrame(rows, columns=CAPACITY_RECON_COLUMNS)
+
+
 def run(cfg: dict[str, Any], gen_res: dict[str, Any], cap_res: dict[str, Any]) -> dict[str, Any]:
     df = build(cfg, gen_res, cap_res)
     p = out_path(cfg, "discrepancies")
     df.to_csv(p, index=False, float_format=FLOAT_FMT, na_rep="NA")
-    return {"discrepancies": df, "outputs": [p]}
+    cr = capacity_reconciliation(cfg, cap_res)
+    p2 = out_path(cfg, "capacity_reconciliation")
+    p2.parent.mkdir(parents=True, exist_ok=True)
+    cr.to_csv(p2, index=False, float_format=FLOAT_FMT, na_rep="NA")
+    return {"discrepancies": df, "capacity_reconciliation": cr, "outputs": [p, p2]}
 
 
-__all__ = ["build", "run", "kpx_by_category"]
+__all__ = ["build", "run", "kpx_by_category", "capacity_reconciliation"]

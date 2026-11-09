@@ -1,4 +1,9 @@
-"""Installed capacity: IRENA (primary, when imported) or Ember (interim, flagged).
+"""Installed capacity: IRENA (primary: official statistics extract or IRENASTAT export) or
+Ember (interim, flagged, only when no IRENA original is archived).
+
+IRENA labels are classified by an explicit hierarchy (config/technology_mapping.yaml): only
+non-overlapping components are summed; baseline columns use publisher-reported aggregates
+when present; independently computed component sums are kept for reconciliation.
 
 Net additions are *net* changes in installed capacity, ΔP_t = P_t − P_(t−1), computed only
 when both years are observed for the same series. They are not gross builds; negative
@@ -28,21 +33,125 @@ EMBER_BASIS = ("Ember 'Capacity (GW)' (published to 0.01 GW; end-of-year basis n
 IRENA_BASIS = "IRENASTAT 'Electricity Installed Capacity (MW)' (end-of-year per IRENA methodology)"
 
 
-def classify_irena(cfg: dict[str, Any], label: str) -> tuple[str, str, bool]:
+def irena_roles(cfg: dict[str, Any], labels) -> dict[str, tuple[str, str, bool]]:
+    """Role of every IRENA label present in a dataset -> (record_type, technology, is_renewable).
+
+    record_type: component | subcomponent | aggregate | excluded | unresolved. A subcomponent
+    whose parent is absent from the dataset is promoted to component (category inherited from
+    its nearest mapped ancestor), so legacy exports with a different depth still classify.
+    """
     im = cfg["mapping"]["irena"]
     cats = cfg["mapping"]["standard_categories"]
     comps = {_norm(k): v for k, v in im["components"].items()}
-    n = _norm(label)
-    if n in comps:
-        return "component", comps[n], bool(cats[comps[n]]["renewable"])
-    if n in {_norm(x) for x in im.get("subcomponents", [])}:
-        return "subcomponent", "subcomponent:" + n.replace(" ", "_"), False
-    excl = {_norm(k): v for k, v in im.get("excluded", {}).items()}
-    if n in excl:
-        return "component", excl[n], False
-    if n in {_norm(x) for x in im["aggregates"]}:
-        return "aggregate", "aggregate:" + n.replace(" ", "_"), False
-    return "component", "unclassified", False
+    parent = {_norm(k): _norm(v) for k, v in (im.get("subcomponents") or {}).items()}
+    excl = {_norm(k): v for k, v in (im.get("excluded") or {}).items()}
+    aggs = {_norm(k) for k in (im.get("aggregates") or {})}
+    present = {_norm(x) for x in labels}
+
+    def category(n: str) -> str:
+        seen = set()
+        while n in parent and n not in comps and n not in seen:
+            seen.add(n)
+            n = parent[n]
+        return comps.get(n, "unclassified")
+
+    out: dict[str, tuple[str, str, bool]] = {}
+    for lab in labels:
+        n = _norm(lab)
+        if n in comps:
+            out[lab] = ("component", comps[n], bool(cats[comps[n]]["renewable"]))
+        elif n in parent:
+            cat = category(n)
+            rtype = "subcomponent" if parent[n] in present else "component"
+            out[lab] = (rtype, cat, bool(cats.get(cat, {}).get("renewable", False)))
+        elif n in excl:
+            out[lab] = ("excluded", excl[n], False)
+        elif n in aggs:
+            out[lab] = ("aggregate", "aggregate:" + n.replace(" ", "_"), False)
+        else:
+            out[lab] = ("unresolved", "unclassified", False)
+    return out
+
+
+def classify_irena(cfg: dict[str, Any], label: str) -> tuple[str, str, bool]:
+    """Single-label convenience wrapper (label assumed to be the only one present)."""
+    return irena_roles(cfg, [label])[label]
+
+
+def _decimals(x: float) -> int:
+    r = repr(float(x))
+    return 0 if "e" in r or r.endswith(".0") else len(r.split(".")[1])
+
+
+HIERARCHY_COLUMNS = [
+    "year", "parent", "parent_role", "reported_mw", "children_reported", "children_missing_this_year",
+    "computed_children_sum_mw", "difference_mw", "rounding_bound_mw", "status", "cause", "note",
+]
+
+
+def irena_hierarchy_check(cfg: dict[str, Any], parsed: pd.DataFrame, tol_mw: float = 0.5) -> pd.DataFrame:
+    """Reported parent value vs independently computed sum of its DIRECT children, per year.
+
+    Source values are never adjusted. Rows absent from the source for a year are 'not reported'
+    (IRENA omits zero/non-existent technologies); an explicit NA child -> 'incomplete'.
+    Differences > tol are classified: missing_observation | classification | rounding | unexplained.
+    """
+    im = cfg["mapping"]["irena"]
+    if parsed is None or parsed.empty:
+        return pd.DataFrame(columns=HIERARCHY_COLUMNS)
+    d = parsed.copy()
+    d["n"] = d["original_technology"].map(_norm)
+    roles = irena_roles(cfg, d["original_technology"].unique())
+    d["role"] = d["original_technology"].map(lambda t: roles[t][0])
+    unresolved = sorted(d.loc[d["role"] == "unresolved", "original_technology"].unique())
+    children: dict[str, list[str]] = {}
+    for k, v in (im.get("aggregates") or {}).items():
+        children.setdefault(_norm(k), []).extend(_norm(c) for c in (v or []))
+    for k, v in (im.get("subcomponents") or {}).items():
+        children.setdefault(_norm(v), []).append(_norm(k))
+    present = set(d["n"])
+    val = d.set_index(["n", "year"])["installed_capacity_mw"]
+    label = dict(zip(d["n"], d["original_technology"]))
+    role_n = dict(zip(d["n"], d["role"]))
+    rows = []
+    for p, kids in children.items():
+        kids = [k for k in dict.fromkeys(kids) if k in present]
+        if p not in present or not kids:
+            continue
+        for y in sorted(d.loc[d["n"] == p, "year"].unique()):
+            rep = val.get((p, y), np.nan)
+            here = [k for k in kids if (k, y) in val.index]
+            gone = [k for k in kids if (k, y) not in val.index]
+            vals = [val[(k, y)] for k in here]
+            comp = float(np.sum(vals)) if here and all(pd.notna(v) for v in vals) else np.nan
+            diff = rep - comp if pd.notna(rep) and pd.notna(comp) else np.nan
+            used = [v for v in [rep, *vals] if pd.notna(v)]
+            bound = 0.5 * 10 ** (-min(_decimals(v) for v in used)) * len(used) if used else np.nan
+            note = ""
+            if not here:
+                status, cause, note = "no_children_reported", "", "parent reported without child rows this year"
+            elif pd.isna(comp) or pd.isna(rep):
+                status, cause = "incomplete", "missing_observation"
+                note = "explicit NA in parent or a child; sum not computed (no partial totals)"
+            elif abs(diff) <= tol_mw:
+                status, cause = "pass", ""
+            else:
+                status = "difference_review"
+                if gone:
+                    cause, note = "missing_observation", "child rows absent this year: " + ", ".join(label[k] for k in gone)
+                elif unresolved:
+                    cause, note = "classification", "unresolved labels in source: " + ", ".join(unresolved)
+                elif abs(diff) <= bound:
+                    cause, note = "rounding", f"within published-precision bound {bound:g} MW"
+                else:
+                    cause, note = "unexplained", "requires publisher query"
+            rows.append({"year": int(y), "parent": label[p], "parent_role": role_n[p], "reported_mw": rep,
+                         "children_reported": "; ".join(label[k] for k in here),
+                         "children_missing_this_year": "; ".join(label[k] for k in gone),
+                         "computed_children_sum_mw": comp, "difference_mw": diff, "rounding_bound_mw": bound,
+                         "status": status, "cause": cause, "note": note})
+    out = pd.DataFrame(rows, columns=HIERARCHY_COLUMNS)
+    return out.sort_values(["parent", "year"], kind="stable").reset_index(drop=True)
 
 
 def add_changes(df: pd.DataFrame, keys: list[str]) -> pd.DataFrame:
@@ -92,14 +201,16 @@ def ember_capacity_long(cfg: dict[str, Any], gen_res: dict[str, Any]) -> pd.Data
     return add_changes(out, ["source_id", "original_technology"])
 
 
-def irena_capacity_long(cfg: dict[str, Any], path: Path) -> pd.DataFrame:
+def irena_capacity_long(cfg: dict[str, Any], path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(capacity rows in CAP_COLUMNS form, parsed source records)."""
     ic = cfg["sources"]["irena"]
     parsed = irena_dl.parse_export(cfg, path, assume_country=True)
     row = pv.current_source(out_path(cfg, "sources_register"), ic["source_id"]) or {}
     ver = f"{row.get('dataset_version') or 'version not supplied by publisher'}; accessed {row.get('access_date', '')[:10]}; sha256 {pv.sha256_file(path)[:12]}"
     label = parsed["original_technology"] + parsed["grid_connection"].map(
         lambda g: "" if g in ("", "All", "Total") else f" [{g}]")
-    cls = parsed["original_technology"].map(lambda s: classify_irena(cfg, s))
+    roles = irena_roles(cfg, parsed["original_technology"].unique())
+    cls = parsed["original_technology"].map(roles)
     out = pd.DataFrame({
         "year": parsed["year"], "country_iso3": cfg["study"]["country"], "technology": [c[1] for c in cls],
         "original_technology": label, "installed_capacity_mw": parsed["installed_capacity_mw"],
@@ -108,22 +219,24 @@ def irena_capacity_long(cfg: dict[str, Any], path: Path) -> pd.DataFrame:
         "record_type": [c[0] for c in cls], "is_renewable": [c[2] for c in cls],
         "capacity_basis": IRENA_BASIS, "is_interim_source": False,
     })
-    return add_changes(out, ["source_id", "original_technology"])
+    return add_changes(out, ["source_id", "original_technology"]), parsed
 
 
 def build_capacity(cfg: dict[str, Any], gen_res: dict[str, Any]) -> dict[str, Any]:
     irena_path = irena_dl.current_file(cfg)
     if irena_path is not None:
-        primary = irena_capacity_long(cfg, irena_path)
+        primary, parsed = irena_capacity_long(cfg, irena_path)
         alt = ember_capacity_long(cfg, gen_res)
         primary_id, interim = cfg["sources"]["irena"]["source_id"], False
     else:
         primary = ember_capacity_long(cfg, gen_res)
-        alt = None
+        alt = parsed = None
         primary_id, interim = cfg["sources"]["ember"]["source_id"], True
     if primary.duplicated(["year", "original_technology"]).any():
         raise ValueError("Duplicate capacity observations for year/technology")
-    return {"all_years": primary, "alternative": alt, "primary_source_id": primary_id, "interim": interim}
+    hier = irena_hierarchy_check(cfg, parsed) if not interim else pd.DataFrame(columns=HIERARCHY_COLUMNS)
+    return {"all_years": primary, "alternative": alt, "primary_source_id": primary_id, "interim": interim,
+            "hierarchy": hier}
 
 
 def baseline_capacity(cfg: dict[str, Any], cap: pd.DataFrame, primary_source_id: str) -> pd.DataFrame:
@@ -135,14 +248,16 @@ def baseline_capacity(cfg: dict[str, Any], cap: pd.DataFrame, primary_source_id:
     years = sorted(cap["year"].unique())
     out = pd.DataFrame({"year": years})
 
-    def series(group_cats: list[str], pref_label: str | None) -> list[float]:
+    def series(group_cats: list[str], pref_labels) -> list[float]:
+        labels = [pref_labels] if isinstance(pref_labels, str) else list(pref_labels or [])
         vals = []
         for y in years:
             v = np.nan
-            if pref_label:
-                a = agg[(agg["year"] == y) & (agg["original_technology"].map(_norm) == _norm(pref_label))]
+            for lab in labels:
+                a = agg[(agg["year"] == y) & (agg["original_technology"].map(_norm) == _norm(lab))]
                 if len(a) and a["installed_capacity_gw"].notna().any():
                     v = float(a["installed_capacity_gw"].iloc[0])
+                    break
             if np.isnan(v):
                 c = comp[(comp["year"] == y) & comp["technology"].isin(group_cats)]["installed_capacity_gw"]
                 # Strict: a sum with any missing component would understate capacity -> NA.
@@ -154,6 +269,10 @@ def baseline_capacity(cfg: dict[str, Any], cap: pd.DataFrame, primary_source_id:
         out[f"{name}_capacity_gw"] = series(groups[name], pref.get(name))
     ren_cats = [k for k, v in cfg["mapping"]["standard_categories"].items() if v["renewable"]]
     out["total_renewable_capacity_gw"] = series(ren_cats, pref.get("total_renewable"))
+    # Independently computed component sums (strict), kept for reconciliation only.
+    for name in ("solar", "wind", "hydro", "bioenergy"):
+        out[f"{name}_component_sum_gw"] = series(groups[name], None)
+    out["total_renewable_component_sum_gw"] = series(ren_cats, None)
     for name in ("solar", "wind", "total_renewable"):
         col = f"{name}_capacity_gw"
         prev = out[col].shift(1)
@@ -175,6 +294,9 @@ def run(cfg: dict[str, Any], gen_res: dict[str, Any]) -> dict[str, Any]:
     pre = allv[allv["year"] < y0]
     pre_path = out_path(cfg, "pre2000_capacity")
     pre[CAP_COLUMNS].to_csv(pre_path, index=False, float_format=FLOAT_FMT)
-    res.update({"main": main, "outputs": [path, pre_path],
+    hpath = out_path(cfg, "irena_hierarchy_check")
+    hpath.parent.mkdir(parents=True, exist_ok=True)
+    res["hierarchy"].to_csv(hpath, index=False, float_format=FLOAT_FMT, na_rep="NA")
+    res.update({"main": main, "outputs": [path, pre_path, hpath],
                 "baseline": baseline_capacity(cfg, allv, res["primary_source_id"])})
     return res

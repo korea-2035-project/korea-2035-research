@@ -6,14 +6,16 @@ Assessment."* Phase 1 builds the **observed 2000–2025 historical baseline** fo
 **generation share**, capacity and net additions, with full provenance. It contains no forecasting
 and no PyPSA modelling; those belong to later phases.
 
-**Current status: `PARTIAL — official data retrieval outstanding`.**
-- IRENA could not be reached from the build machine (PxWeb timeout, HTTP 403). Installed capacity
-  therefore uses Ember's capacity series as a clearly flagged **interim** substitute until an
-  official IRENA export is imported.
-- Generation (Ember, 2000–2025) is complete.
-- KPX validation tables are retrieved. Their by-energy detail exists only for 2018–2025.
+**Current status: `READY WITH OPEN DISCREPANCIES`.**
 
-See `results/validation_report.md` for the full status.
+| Dimension | Status |
+|---|---|
+| Data acquisition | **Complete.** Ember generation (2000–2025), IRENA installed capacity (official statistics extract 2026 H1, 2000–2025) and KPX validation tables (by-energy detail 2018–2025 only) are archived and verified. |
+| Integrity checks | 0 fail. Warnings are listed in the report. |
+| Open issues | 2, recorded in `config/study.yaml → open_issues`. They are not resolved by the data retrieval: (1) the Ember 2025 solar generation value may be provisional; (2) Ember bioenergy generation is 33–54% above KPX. |
+
+Readiness becomes `COMPLETE` only after both open issues are resolved, or explicitly accepted with
+a documented reason. See `results/validation_report.md` for the full status.
 
 ## Quick start (Intel macOS, tested on macOS 12.5 x86_64)
 
@@ -30,7 +32,8 @@ python scripts/run_phase1.py --notebook        # also execute notebooks/01_histo
 
 ```bash
 python -m korea2035.cli download [--source ember|irena|kpx] [--refresh]
-python -m korea2035.cli process     # processed CSVs + cross-source discrepancies
+python -m korea2035.cli process     # processed CSVs, cross-source discrepancies, IRENA hierarchy check,
+                                    # capacity reconciliation, indicative capacity factors
 python -m korea2035.cli windows     # results/window_comparison.csv (+ trend regression)
 python -m korea2035.cli figures     # results/figures/*.png|svg
 python -m korea2035.cli validate    # integrity checks + results/validation_report.md
@@ -54,28 +57,34 @@ pytest
 
 ## Manual imports
 
-### IRENA (required to replace the interim capacity series)
+### IRENA (automated; manual import is a fallback only)
 
-1. Open https://pxweb.irena.org/ → IRENASTAT → *Power Capacity and Generation* → the electricity
-   statistics table.
-2. Make these selections:
-   - Country/area = Republic of Korea
-   - Technology = all
-   - Data Type = *Electricity Installed Capacity (MW)*
-   - Grid connection = All
-   - Years = 1999 (if offered) through 2025
-3. Save as *Comma-delimited with heading* (CSV) or Excel. Note the table ID and the "last updated"
-   date.
-4. Run:
+`download` retrieves IRENA's official **statistics extract** (`sources.yaml → irena.extract_url`,
+currently `IRENA_statistics_extract_2026H1.xlsx`). It verifies the file's country (KOR), metric
+(Electrical Capacity), unit (Megawatt) and years **before** archiving it unchanged.
 
-   ```bash
-   python -m korea2035.cli import-irena ~/Downloads/<export>.csv --table-id "<id>" --version "<last updated>"
-   python scripts/run_phase1.py
-   ```
+- If the extract cannot be reached, `download` tries the IRENASTAT PxWeb API.
+- If that also fails, it reports `manual_download_required`.
 
-The importer checks the country, metric, MW unit and years **before** archiving. IRENA then
-automatically becomes the primary capacity source, and the Ember series is kept as a comparison.
-If a verified 1999 value is present, 2000 net additions are also computed.
+Manual import accepts either the extract or a PxWeb export:
+
+```bash
+python -m korea2035.cli import-irena ~/Downloads/<file>.xlsx --version "<release name>"
+python scripts/run_phase1.py
+```
+
+When a new IRENA release is published:
+1. Update `extract_url`, `extract_filename`, `extract_sheet`, `extract_version` and
+   `publication_year` in `config/sources.yaml`.
+2. Run `download --source irena --refresh`. The old original is kept; the new file is archived
+   under a new SHA-suffixed name.
+
+How IRENA labels are mapped:
+- Every label has an explicit role in the hierarchy (`config/technology_mapping.yaml → irena`):
+  aggregate, component, subcomponent or excluded.
+- An unmapped label with a non-zero value makes validation fail.
+- `results/tables/irena_hierarchy_check.csv` checks every parent total against the sum of its
+  children.
 
 ### KPX EPSIS (only if automated retrieval stops working)
 
@@ -120,13 +129,13 @@ You can trace any result back to its official source:
 |---|---|
 | `config/` | `study.yaml` (years, windows, outputs, figures), `sources.yaml` (URLs, schema, HTTP policy), `technology_mapping.yaml` (label → category, renewable inclusion) |
 | `src/korea2035/download/` | `ember.py`, `irena.py` (PxWeb discovery + manual import), `kpx.py` (page archive + parser + manual import) |
-| `src/korea2035/processing/` | `generation.py`, `capacity.py`, `baseline.py` (baseline + windows + OLS) |
+| `src/korea2035/processing/` | `generation.py`, `capacity.py` (IRENA hierarchy and hierarchy check), `baseline.py` (baseline, windows, OLS), `capacity_factors.py` (indicative solar/wind CF) |
 | `src/korea2035/validation/` | `schema.py`, `integrity.py`, `reconciliation.py`, `report.py` |
 | `src/korea2035/provenance.py` | Hashing, never-overwrite archive, source register, output manifest |
 | `data/raw/` | Publisher originals (git-ignored) and KPX consolidated CSVs (derived; git-ignored) |
 | `data/processed/` | Generation, capacity, baseline, discrepancies |
 | `data/supplemental_pre2000/` | Pre-2000 observations, descriptive only |
-| `results/` | Figures, window comparison, tables, validation report, manifests |
+| `results/` | Figures, window comparison, tables (`irena_hierarchy_check.csv`, `capacity_reconciliation.csv`, `capacity_factors.csv`, …), validation report, manifests |
 | `research/` | Methodology, data dictionary, model-repository record |
 | `references/` | `datasets.bib`, figure source notes |
 | `tests/` | pytest suite. Fixtures are **synthetic** (`tests/fixtures/README.md`). |
@@ -139,20 +148,24 @@ You can trace any result back to its official source:
 |---|---|---|
 | Ember | CC-BY-4.0 | Raw file (≈16 MB) kept local because of its size |
 | KPX | Redistribution rights not verified | Originals and consolidated CSVs are git-ignored and kept locally for audit |
-| IRENA | Redistribution rights not verified | Same as KPX |
+| IRENA | Attribution required; redistribution of the raw extract not verified | The original `.xlsx` is git-ignored and kept locally (SHA-256 in `data/sources.csv`). Processed KOR values are derived outputs. |
 
 Before any public release:
 - Confirm KPX/IRENA terms.
 - Review `cross_source_discrepancies.csv`, which contains KPX values.
+- Review the IRENA-derived processed outputs (`korea_capacity_2000_2025.csv`, the baseline capacity
+  columns, `capacity_reconciliation.csv`, `irena_hierarchy_check.csv`) against IRENA's terms of use.
 
 The repository is local only. Nothing has been pushed or published, and no DOI exists yet.
 
 ## Read the limitations
 
 See `research/data_methodology.md`, §5:
-- The 2025 Ember solar value may be provisional.
+- The 2025 Ember solar value may be provisional. The indicative solar capacity factor falls to
+  15.2% in 2025, against 17–18% in 2018–2024.
 - Ember and KPX bioenergy differ materially.
 - KPX-by-energy tables are utility-only (self-generation excluded).
-- OLS trends are descriptive and are not forecasts.
+- OLS trends and capacity factors are descriptive and are not forecasts or model inputs.
+- IRENA has no 1999 value, so 2000 net capacity additions are NA.
 
 The existing PyPSA repositories are recorded (not modified) in `research/model_repositories.md`.

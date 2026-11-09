@@ -39,7 +39,8 @@ def generation_by_group(cfg: dict[str, Any], long_all: pd.DataFrame) -> pd.DataF
     return out
 
 
-def build_baseline(cfg: dict[str, Any], gen_res: dict[str, Any], cap_res: dict[str, Any]) -> pd.DataFrame:
+def build_baseline(cfg: dict[str, Any], gen_res: dict[str, Any], cap_res: dict[str, Any],
+                   keep_prior_year: bool = False) -> pd.DataFrame:
     y0, y1 = year_range(cfg)
     totals = gen_res["totals"].set_index("year")
     years = pd.DataFrame({"year": list(range(y0 - 1, y1 + 1))})  # prior year kept for Δ, dropped later
@@ -63,6 +64,8 @@ def build_baseline(cfg: dict[str, Any], gen_res: dict[str, Any], cap_res: dict[s
     df["capacity_basis"] = np.where(has_cap, "IRENA end-of-year installed capacity" if not cap_res["interim"]
                                     else "Ember installed capacity - INTERIM (IRENA pending)", "")
     df["capacity_is_interim"] = np.where(has_cap, cap_res["interim"], pd.NA)
+    if keep_prior_year:
+        return df[BASELINE_COLUMNS + EXTRA_COLUMNS].reset_index(drop=True)
     df = df[df["year"].between(y0, y1)].reset_index(drop=True)
     if len(df) != y1 - y0 + 1 or df["year"].duplicated().any():
         raise AssertionError("Baseline must contain exactly one row per calendar year")
@@ -164,10 +167,13 @@ def window_comparison(cfg: dict[str, Any], base: pd.DataFrame) -> tuple[pd.DataF
 
 
 def run(cfg: dict[str, Any], gen_res: dict[str, Any], cap_res: dict[str, Any]) -> dict[str, Any]:
+    from . import capacity_factors
     base = build_baseline(cfg, gen_res, cap_res)
     p = out_path(cfg, "baseline")
     base.to_csv(p, index=False, float_format=FLOAT_FMT)
-    return {"baseline": base, "outputs": [p]}
+    y0, y1 = year_range(cfg)
+    cf = capacity_factors.run(cfg, build_baseline(cfg, gen_res, cap_res, keep_prior_year=True), y0, y1)
+    return {"baseline": base, "capacity_factors": cf["capacity_factors"], "outputs": [p, *cf["outputs"]]}
 
 
 def run_windows(cfg: dict[str, Any], base: pd.DataFrame) -> dict[str, Any]:

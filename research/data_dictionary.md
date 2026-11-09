@@ -16,8 +16,8 @@ One row per calendar year, 2000–2025 (26 rows).
 | renewable_share_pct | % | 100·R_t/G_t | Author calculation |
 | solar/wind/hydro/bioenergy_generation_twh | TWh | Component generation. Wind is onshore + offshore, not split. Hydro excludes pumped storage. | Ember |
 | other_renewables_generation_twh | TWh | Geothermal/other renewables. **NA for KOR**: Ember publishes no such row. | Ember |
-| solar/wind/hydro/bioenergy_capacity_gw | GW | Installed capacity | IRENA when imported; **currently Ember (interim)** |
-| total_renewable_capacity_gw | GW | Sum of renewable components (pumped storage excluded), or IRENA "Total renewable energy" | as above |
+| solar/wind/hydro/bioenergy_capacity_gw | GW | Installed capacity (end of year) | IRENA reported aggregate (Solar energy, Wind energy, Renewable hydropower, Bioenergy). Ember only if no IRENA original is archived (flagged interim). |
+| total_renewable_capacity_gw | GW | IRENA "Renewable energy" (pumped hydro excluded); the strict component sum only when no aggregate is reported | as above |
 | solar/wind/total_renewable_net_additions_gw | GW | P_t − P_(t−1). NA in 2000 (no verified 1999 value). **Net, not gross.** | Author calculation |
 | generation_source_id / capacity_source_id | — | Key into `data/sources.csv` | — |
 | renewable_share_change_pp | pp | S_t − S_(t−1). For 2000, uses Ember 1999 from the same series. | Author calculation |
@@ -50,11 +50,53 @@ annual_growth_pct, source_id, source_dataset, source_version`. Additional column
 
 | Column | Definition |
 |---|---|
-| `record_type` | `component` / `aggregate` / `subcomponent` |
+| `record_type` | `component` (summed) / `aggregate` / `subcomponent` (never summed) / `excluded` (e.g. pumped hydro) / `unresolved` (unmapped label; integrity fails if non-zero). Ember rows also use `non_generation`. |
 | `is_renewable` | Inclusion flag |
 | `capacity_basis` | Scope and reference-date statement |
 | `is_interim_source` | True while Ember substitutes for IRENA |
 | `review_flag` | One of `no_prior_year_observation`, `negative_net_change_review`, `growth_undefined_zero_base` |
+
+## `results/tables/irena_hierarchy_check.csv`
+
+One row per IRENA parent label × year.
+
+| Column | Definition |
+|---|---|
+| `parent`, `parent_role` | Reported parent label and its role (`aggregate` or `component`) |
+| `reported_mw` | Parent value as published |
+| `children_reported` / `children_missing_this_year` | Direct children with or without a row in that year |
+| `computed_children_sum_mw` | Sum of the reported children. NA if any child value is NA. |
+| `difference_mw` | reported − computed |
+| `rounding_bound_mw` | 0.5 × 10^−(fewest published decimals) × number of terms |
+| `status` | `pass` (\|diff\| ≤ 0.5 MW) / `difference_review` / `incomplete` / `no_children_reported` |
+| `cause` | For non-pass rows: `missing_observation` / `classification` / `rounding` / `unexplained` |
+
+## `results/tables/capacity_reconciliation.csv`
+
+One row per year × technology (solar, wind, hydro, bioenergy, total_renewable), 2000–2025.
+
+| Column | Definition |
+|---|---|
+| `irena_gw` | IRENA reported aggregate (primary) |
+| `irena_component_sum_gw` | Independently computed strict sum of IRENA components |
+| `ember_gw` | Ember capacity (secondary) |
+| `kpx_gw` | KPX 020702 (2018–2025 only, otherwise NA) |
+| `ember_minus_irena_gw`, `kpx_minus_irena_gw` | Absolute differences (GW) |
+| `ember_vs_irena_pct`, `kpx_vs_irena_pct` | 100 × (B − IRENA) / IRENA. NA if IRENA is 0 or NA. |
+
+## `results/tables/capacity_factors.csv`
+
+One row per year × technology (solar, wind). The values are **indicative**.
+
+| Column | Unit | Definition |
+|---|---|---|
+| `generation_twh` | TWh | Ember generation |
+| `capacity_gw`, `capacity_previous_gw` | GW | Primary capacity at end of year t and t−1 |
+| `hours_in_year` | h | 8,760, or 8,784 in leap years |
+| `cf_end_of_year` | fraction | G × 1000 / (C_t × h) |
+| `cf_avg_capacity` | fraction | G × 1000 / (((C_(t−1) + C_t) / 2) × h) |
+| `*_pct` | % | The same values × 100 |
+| `review_flag` | — | `no_prior_year_capacity_avg_method_na`; `cf_*_outside_screen_lo-hi` (screen in `config/study.yaml`) |
 
 ## `data/processed/cross_source_discrepancies.csv`
 
@@ -113,3 +155,10 @@ The full regression output is in `results/tables/trend_regression.csv`.
 
 The authoritative register: one row per archived publisher original, with the spec §10 columns.
 Blank version or publication-date fields are marked "not supplied by publisher" in `notes`.
+
+- `publication_date` holds only a verified ISO date (YYYY-MM-DD) or is blank. Anything else is
+  rejected.
+- `publication_year` holds a year stated by the publisher, e.g. from the citation "IRENA (2026)".
+- HTTP `Last-Modified` and `ETag` are server metadata. They are stored in `notes` and in the
+  `*.meta.json` sidecar (`http_last_modified`, `http_etag`) and are never used as publication
+  dates.

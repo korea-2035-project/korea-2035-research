@@ -68,10 +68,11 @@ def run_checks(cfg: dict[str, Any]) -> list[Check]:
     for key, df in (("generation", gen), ("capacity", cap), ("baseline", base)):
         issues = check_schema(df, key)
         checks.append(_c(f"schema:{key}", not issues, "; ".join(issues) or "columns and types OK"))
-    disc = out_path(cfg, "discrepancies")
-    if disc.exists():
-        issues = check_schema(pd.read_csv(disc), "discrepancies")
-        checks.append(_c("schema:discrepancies", not issues, "; ".join(issues) or "OK"))
+    for key in ("discrepancies", "irena_hierarchy_check", "capacity_factors"):
+        pth = out_path(cfg, key)
+        if pth.exists():
+            issues = check_schema(pd.read_csv(pth), key)
+            checks.append(_c(f"schema:{key}", not issues, "; ".join(issues) or "OK"))
 
     # Years / one row per year
     checks.append(_c("baseline_one_row_per_year", list(base["year"]) == list(range(y0, y1 + 1)),
@@ -139,5 +140,49 @@ def run_checks(cfg: dict[str, Any]) -> list[Check]:
     interim = base["capacity_is_interim"].astype(str).str.lower().eq("true").any()
     checks.append(_c("capacity_primary_source_irena", not interim,
                      "capacity uses Ember INTERIM values; IRENA import outstanding" if interim else "IRENA", warn=True))
+    if not interim:
+        checks.extend(irena_checks(cfg, cap, base))
+    cfp = out_path(cfg, "capacity_factors")
+    if cfp.exists():
+        cf = pd.read_csv(cfp)
+        fl = cf[cf["review_flag"].fillna("").str.contains("outside_screen")]
+        checks.append(Check("capacity_factor_screen", "warn" if len(fl) else "pass",
+                            f"{len(fl)} indicative CF rows outside plausibility screen: " +
+                            ", ".join(f"{r.technology} {r.year}" for r in fl.itertuples())[:400]))
     checks.extend(check_source_hashes(cfg))
     return checks
+
+
+def irena_checks(cfg: dict[str, Any], cap: pd.DataFrame, base: pd.DataFrame, tol_gw: float = 0.0005) -> list[Check]:
+    """Hierarchy / double-counting checks on IRENA capacity (primary source)."""
+    out: list[Check] = []
+    irena = cap[cap["source_id"] == cfg["sources"]["irena"]["source_id"]]
+    unres = irena[irena["record_type"] == "unresolved"]
+    nonzero = unres[unres["installed_capacity_mw"].fillna(0) != 0]
+    labels = sorted(unres["original_technology"].unique())
+    out.append(Check("irena_labels_resolved", "fail" if len(nonzero) else ("warn" if labels else "pass"),
+                     f"unresolved labels: {labels or 'none'}" + (" (non-zero values!)" if len(nonzero) else "")))
+    pumped = irena[irena["original_technology"].str.contains("pump", case=False)]
+    out.append(_c("irena_pumped_hydro_excluded", not pumped["is_renewable"].astype(bool).any()
+                  and not pumped["record_type"].eq("component").any(),
+                  f"{pumped['original_technology'].nunique()} pumped labels, all excluded"))
+    # No double counting: strict component sum must equal the reported total where both exist
+    comp = irena[(irena["record_type"] == "component") & irena["is_renewable"].astype(bool)]
+    csum = comp.groupby("year")["installed_capacity_gw"].agg(lambda v: v.sum() if v.notna().all() else np.nan)
+    b = base.set_index("year")["total_renewable_capacity_gw"]
+    both = pd.concat([b, csum.rename("c")], axis=1).dropna()
+    diff = (both.iloc[:, 0] - both["c"]).abs()
+    out.append(_c("irena_total_equals_component_sum", not (diff > tol_gw).any() and len(both) > 0,
+                  f"n={len(both)} years; max |reported total - component sum| = {diff.max() if len(diff) else float('nan'):.6f} GW"))
+    hp = out_path(cfg, "irena_hierarchy_check")
+    if hp.exists():
+        h = pd.read_csv(hp)
+        bad = h[h["status"] == "difference_review"]
+        hard = bad[bad["cause"] != "rounding"]
+        inc = h[h["status"] == "incomplete"]
+        status = "fail" if len(hard) else ("warn" if len(bad) or len(inc) else "pass")
+        out.append(Check("irena_hierarchy_consistent", status,
+                         f"{len(h)} parent-year checks; {int((h['status'] == 'pass').sum())} pass, "
+                         f"{len(bad)} difference>0.5 MW (causes: {bad['cause'].value_counts().to_dict() or 'none'}), "
+                         f"{len(inc)} incomplete; max |diff| = {h['difference_mw'].abs().max():.4f} MW"))
+    return out

@@ -1,0 +1,8 @@
+dependency_id,dataset,needed_for,how_obtained,status,status_date,archived_path,notes
+gem_wind,GEM Global Wind Power Tracker (Feb 2026),wind project discovery and status cross-check,user download via GEM form,received,2026-11-09,data/raw/phase2/gem_gwpt_2026_02/Global-Wind-Power-Tracker-February-2026__5d828a1b5d9a.xlsx,licence CC BY 4.0 verified in About sheet
+gem_solar,GEM Global Solar Power Tracker (Feb 2026),utility solar project discovery,user download via GEM form,received,2026-11-09,data/raw/phase2/gem_gspt_2026_02/Global-Solar-Power-Tracker-February-2026__99f44fd162fa.xlsx,licence CC BY 4.0 verified in About sheet
+kea_table1,"KEA 2024 deployment statistics, table 1 (national/regional by year)",official self-use (distributed) solar; national control totals,user-supplied direct link / download,received,2026-11-09,data/raw/phase2/kea_nre_statistics_2024_table1/kea_2024_table1__328ff7e0b8ad.xlsx,NA
+kea_table2,"KEA 2024 deployment statistics, table 2 (detailed by sub-source)",solar detail by sub-source (possible size/segment split),user download (survey pop-up),outstanding,NA,NA,NA
+kea_table3,"KEA 2024 deployment statistics, table 3 (municipal)",regional controls,user-supplied direct link / download,received,2026-11-09,data/raw/phase2/kea_nre_statistics_2024_table3/kea_2024_table3__0daba4007eb1.xlsx,NA
+kea_summary_pdf,KEA 2024 deployment statistics summary PDF,headline controls,user download,received,2026-11-09,data/raw/phase2/kea_nre_statistics_2024_summary_pdf/kea_2024_summary_pdf__b7469df4b962.pdf,NA
+kea_2025_statistics,KEA 2025 deployment statistics (scheduled Dec 2026),official 2025 small-scale/self-use solar,not yet published,outstanding,NA,NA,NA

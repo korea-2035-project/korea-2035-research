@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.fnnews.com/news/202610200948517442",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:10+00:00",
+  "original_filename": "press_fnnews_20261020_hanlim.html",
+  "archived_filename": "press_fnnews_20261020_hanlim__6d698b5d4b13.html",
+  "sha256": "6d698b5d4b13a152458ce90e643f5da19f0e1fa114e2dba9a0506b8605b7f61b",
+  "bytes": 81328
+}

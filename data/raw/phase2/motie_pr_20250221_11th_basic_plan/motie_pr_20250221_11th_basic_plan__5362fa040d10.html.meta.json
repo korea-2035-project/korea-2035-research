@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170183/view",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:00+00:00",
+  "original_filename": "motie_pr_20250221_11th_basic_plan.html",
+  "archived_filename": "motie_pr_20250221_11th_basic_plan__5362fa040d10.html",
+  "sha256": "5362fa040d108bc39b3f4a5d56f5724b29c0e48885cddb6d55eb48d2407acbac",
+  "bytes": 248911
+}

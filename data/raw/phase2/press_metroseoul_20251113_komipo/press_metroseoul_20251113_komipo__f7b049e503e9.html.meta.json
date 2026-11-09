@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.metroseoul.co.kr/article/20251113500351",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:12+00:00",
+  "original_filename": "press_metroseoul_20251113_komipo.html",
+  "archived_filename": "press_metroseoul_20251113_komipo__f7b049e503e9.html",
+  "sha256": "f7b049e503e974c01ff8b45199dcb42067654ad74e8a63d0354c7dee33614b7c",
+  "bytes": 95237
+}

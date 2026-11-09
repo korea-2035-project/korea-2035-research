@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/160675/view",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:05+00:00",
+  "original_filename": "motie_pr_20180719_tamra_visit.html",
+  "archived_filename": "motie_pr_20180719_tamra_visit__6982e510ff10.html",
+  "sha256": "6982e510ff104c3a28c38ba2121557dbc8ea6aed29f2db178e41e6bb0c0ea342",
+  "bytes": 114331
+}

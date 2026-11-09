@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15119635/fileData.do",
+  "dataset_name": "제주에너지공사_발전시설 현황_20251231",
+  "reference_date": "2025-12-31",
+  "retrieved_at_utc": "2026-11-09T19:59:10+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_jejuenergy_plants.csv",
+  "archived_filename": "datagokr_jejuenergy_plants__f074e7ea6e8f.csv",
+  "sha256": "f074e7ea6e8fd23ffb4d61839a962e6279a3972d7b896d261da9922fb5456766",
+  "bytes": 918
+}

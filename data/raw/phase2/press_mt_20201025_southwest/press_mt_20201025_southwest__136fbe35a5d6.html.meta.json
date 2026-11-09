@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.mt.co.kr/economy/2020/10/25/2020102422573312415",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": "Sun, 25 Oct 2020 02:00:00 GMT",
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:28+00:00",
+  "original_filename": "press_mt_20201025_southwest.html",
+  "archived_filename": "press_mt_20201025_southwest__136fbe35a5d6.html",
+  "sha256": "136fbe35a5d61997c8ea72015a6c0c1e68e81475ef3574f9c46db9b2a8d49020",
+  "bytes": 87253
+}

@@ -156,6 +156,7 @@ def current_source(path: Path, source_id: str) -> dict[str, str] | None:
 RUN_METADATA_PATHS = frozenset({
     "results/download_status.json", "results/output_manifest.json",
     "results/validation_report.md", "results/tests_last_run.txt",
+    "results/phase2_output_manifest.json",
 })
 
 
@@ -169,7 +170,8 @@ def git_dirty_paths(root: Path) -> list[str] | None:
     if st.returncode != 0:
         return None
     paths = [line[3:].strip().strip('"') for line in st.stdout.splitlines() if line.strip()]
-    return sorted(p for p in paths if p not in RUN_METADATA_PATHS)
+    return sorted(p for p in paths if p not in RUN_METADATA_PATHS
+                  and not p.endswith("phase2_validation_report.md"))
 
 
 def git_revision(root: Path) -> str:

@@ -172,6 +172,39 @@ def cmd_validate(cfg, args) -> int:
     return 1 if n_fail else 0
 
 
+# ---------------------------------------------------------------- Phase 2
+def cmd_p2_import(cfg, args) -> int:
+    from .phase2 import sources as p2s
+    if args.kind in ("gem-wind", "gem-solar"):
+        path, status = p2s.import_gem(cfg, args.kind.split("-")[1], Path(args.file))
+    else:
+        path, status = p2s.import_kea(cfg, args.kind.replace("kea-", ""), Path(args.file))
+    print(f"  [{status}] {path.relative_to(cfg['root'])}")
+    return 0
+
+
+def cmd_p2_ingest(cfg, args) -> int:
+    from .phase2 import sources as p2s
+    res = p2s.fetch_datagokr(cfg, refresh=args.refresh) + p2s.fetch_manual_sources(cfg, refresh=args.refresh)
+    for r in res:
+        if r["status"] != "cached" or args.verbose:
+            print(f"  [{r['status']:>24}] {r['source_id']} {r.get('message', '')}")
+    n_cached = sum(r["status"] == "cached" for r in res)
+    print(f"  {len(res)} sources; {n_cached} cached (offline)")
+    return 1 if any(r["status"] == "failed" for r in res) else 0
+
+
+def cmd_p2_build(cfg, args) -> int:
+    from .phase2 import pipeline
+    out = pipeline.run(cfg, write=True)
+    state, acq = out["readiness"]
+    n = {k: sum(c.status == k for c in out["checks"]) for k in ("pass", "warn", "fail")}
+    print(f"  projects={len(out['projects'])}; evidence rows={len(out['ledger'])}; "
+          f"checks {n['pass']} pass, {n['warn']} warn, {n['fail']} fail")
+    print(f"  PHASE 2 READINESS: {state} (data acquisition: {acq})")
+    return 1 if n["fail"] else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="korea2035", description=__doc__.split("\n")[0])
     sub = p.add_subparsers(dest="command", required=True)
@@ -198,6 +231,16 @@ def build_parser() -> argparse.ArgumentParser:
                         ("figures", cmd_figures, "observed-data figures")):
         s = sub.add_parser(name, help=h)
         s.set_defaults(func=fn)
+    pi = sub.add_parser("p2-import", help="Phase 2: import a user-downloaded GEM/KEA file")
+    pi.add_argument("kind", choices=["gem-wind", "gem-solar", "kea-table1", "kea-table2", "kea-table3", "kea-summary_pdf"])
+    pi.add_argument("file")
+    pi.set_defaults(func=cmd_p2_import)
+    pg = sub.add_parser("p2-ingest", help="Phase 2: archive data.go.kr datasets and listed web sources (offline when cached)")
+    pg.add_argument("--refresh", action="store_true")
+    pg.add_argument("--verbose", action="store_true")
+    pg.set_defaults(func=cmd_p2_ingest)
+    pb = sub.add_parser("p2-build", help="Phase 2: project database, scenarios, Phase 3 inputs, validation")
+    pb.set_defaults(func=cmd_p2_build)
     v = sub.add_parser("validate", help="integrity checks + validation report")
     v.add_argument("--tests-summary", help="file containing pytest summary to embed")
     v.set_defaults(func=cmd_validate)

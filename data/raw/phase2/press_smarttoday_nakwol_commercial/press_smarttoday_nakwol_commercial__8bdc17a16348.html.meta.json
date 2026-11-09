@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.smarttoday.co.kr/ko-kr/articles/98675",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:16+00:00",
+  "original_filename": "press_smarttoday_nakwol_commercial.html",
+  "archived_filename": "press_smarttoday_nakwol_commercial__8bdc17a16348.html",
+  "sha256": "8bdc17a163484375a3e258bfaa6b92d74caf2123875669ae808578630c7e0c05",
+  "bytes": 136001
+}

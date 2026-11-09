@@ -1,0 +1,5 @@
+source_id,dates_usable,reason,reference_date
+datagokr_komipo_renewables,False,dates collapsed onto one year (2025): 100% of values,2025-08-30
+datagokr_ewp_renewables,True,plausible spread of years; completion never precedes construction,2023-06-30
+datagokr_koen_renewables,False,dates collapsed onto one year (2023): 100% of values,2022-12-31
+datagokr_jejuenergy_plants,True,plausible spread of years; completion never precedes construction,2025-12-31

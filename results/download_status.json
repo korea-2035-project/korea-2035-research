@@ -7,7 +7,7 @@
       "data/raw/ember/release_generation_yearly_global__08932763076f.csv"
     ],
     "details": {},
-    "recorded_at_utc": "2026-11-09T19:16:08+00:00"
+    "recorded_at_utc": "2026-11-09T20:39:52+00:00"
   },
   "irena_irenastat_capacity": {
     "source_id": "irena_irenastat_capacity",
@@ -17,7 +17,7 @@
       "data/raw/irena/IRENA_statistics_extract_2026H1__5c243e93659c.xlsx"
     ],
     "details": {},
-    "recorded_at_utc": "2026-11-09T19:16:08+00:00"
+    "recorded_at_utc": "2026-11-09T20:39:52+00:00"
   },
   "kpx_epsis_060102": {
     "source_id": "kpx_epsis_060102",
@@ -33,7 +33,7 @@
       ],
       "records": 3260
     },
-    "recorded_at_utc": "2026-11-09T19:16:08+00:00"
+    "recorded_at_utc": "2026-11-09T20:39:52+00:00"
   },
   "kpx_epsis_060101": {
     "source_id": "kpx_epsis_060101",
@@ -49,7 +49,7 @@
       ],
       "records": 650
     },
-    "recorded_at_utc": "2026-11-09T19:16:08+00:00"
+    "recorded_at_utc": "2026-11-09T20:39:52+00:00"
   },
   "kpx_epsis_020702": {
     "source_id": "kpx_epsis_020702",
@@ -65,6 +65,6 @@
       ],
       "records": 2592
     },
-    "recorded_at_utc": "2026-11-09T19:16:08+00:00"
+    "recorded_at_utc": "2026-11-09T20:39:52+00:00"
   }
 }

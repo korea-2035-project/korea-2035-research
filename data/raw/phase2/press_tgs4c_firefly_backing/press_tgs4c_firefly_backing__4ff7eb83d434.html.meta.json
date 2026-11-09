@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.tgs4c.com/news/equinor-loses-south-korea27s-backing-after-missing-key-deadline-nid32312.html",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:28+00:00",
+  "original_filename": "press_tgs4c_firefly_backing.html",
+  "archived_filename": "press_tgs4c_firefly_backing__4ff7eb83d434.html",
+  "sha256": "4ff7eb83d434a251dea1bd8b9b52d5fc4eb41400d3c7e6bdbe9fb40d40781005",
+  "bytes": 75090
+}

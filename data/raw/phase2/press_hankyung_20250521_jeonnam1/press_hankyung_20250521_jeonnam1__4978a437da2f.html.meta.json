@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.hankyung.com/article/202505216930h",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": "Mon, 09 Nov 2026 20:13:06 GMT",
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:06+00:00",
+  "original_filename": "press_hankyung_20250521_jeonnam1.html",
+  "archived_filename": "press_hankyung_20250521_jeonnam1__4978a437da2f.html",
+  "sha256": "4978a437da2fdf0b9bf70eecce58ca9eeaaa1a1d7698f2d51c6edb7255c18c12",
+  "bytes": 98437
+}

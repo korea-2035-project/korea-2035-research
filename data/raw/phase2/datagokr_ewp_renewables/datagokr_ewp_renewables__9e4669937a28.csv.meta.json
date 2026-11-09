@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15102005/fileData.do",
+  "dataset_name": "한국동서발전(주)_(발전공기업 표준)신재생에너지 사업현황_20230630",
+  "reference_date": "2023-06-30",
+  "retrieved_at_utc": "2026-11-09T19:58:59+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_ewp_renewables.csv",
+  "archived_filename": "datagokr_ewp_renewables__9e4669937a28.csv",
+  "sha256": "9e4669937a281dcbd13e1c0cfc9e2ffe18637f9b765dc9c41e6efe37b05d7ae5",
+  "bytes": 10338
+}

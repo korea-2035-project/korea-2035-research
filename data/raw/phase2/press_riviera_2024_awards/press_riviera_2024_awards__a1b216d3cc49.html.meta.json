@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.rivieramm.com/news-content-hub/korean-auction-gives-big-boost-to-floating-wind-with-nearly-19-gw-awarded-83389",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:19+00:00",
+  "original_filename": "press_riviera_2024_awards.html",
+  "archived_filename": "press_riviera_2024_awards__a1b216d3cc49.html",
+  "sha256": "a1b216d3cc4949b6c6f99425cdc050d253046840030113052ef9ca11dad40ea7",
+  "bytes": 101740
+}

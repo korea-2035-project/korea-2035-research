@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://m.go.seoul.co.kr/news/2026/07/02/20260702500207",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:26+00:00",
+  "original_filename": "press_seoul_20260702_geumodo.html",
+  "archived_filename": "press_seoul_20260702_geumodo__cca933ff943e.html",
+  "sha256": "cca933ff943ec30e4bc1b60e70571bf65cd970bf804956c81bd1437fafc4ab48",
+  "bytes": 134367
+}

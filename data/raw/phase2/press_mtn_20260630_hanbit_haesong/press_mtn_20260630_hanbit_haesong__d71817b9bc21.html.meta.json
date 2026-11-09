@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://news.mtn.co.kr/news-detail/2026063016083397284",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:27+00:00",
+  "original_filename": "press_mtn_20260630_hanbit_haesong.html",
+  "archived_filename": "press_mtn_20260630_hanbit_haesong__d71817b9bc21.html",
+  "sha256": "d71817b9bc210fd8da2cfb67dc3fbb2127a81f258f59dda81544a4023362d77a",
+  "bytes": 96256
+}

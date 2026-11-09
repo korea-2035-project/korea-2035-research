@@ -1,0 +1,119 @@
+year,segment,basis,cumulative_mw,new_mw,source,notes
+2000,all_solar,irena_total,4,NA,IRENA 2026 H1 extract (Phase 1),
+2000,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2000,unnamed_small_scale,residual,4,NA,derived: IRENA total - named,NOT distributed solar by definition
+2001,all_solar,irena_total,5,1,IRENA 2026 H1 extract (Phase 1),
+2001,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2001,unnamed_small_scale,residual,5,1,derived: IRENA total - named,NOT distributed solar by definition
+2002,all_solar,irena_total,5,0,IRENA 2026 H1 extract (Phase 1),
+2002,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2002,unnamed_small_scale,residual,5,0,derived: IRENA total - named,NOT distributed solar by definition
+2003,all_solar,irena_total,6,1,IRENA 2026 H1 extract (Phase 1),
+2003,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2003,unnamed_small_scale,residual,6,1,derived: IRENA total - named,NOT distributed solar by definition
+2004,all_solar,irena_total,9,3,IRENA 2026 H1 extract (Phase 1),
+2004,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2004,unnamed_small_scale,residual,9,3,derived: IRENA total - named,NOT distributed solar by definition
+2005,all_solar,irena_total,14,5,IRENA 2026 H1 extract (Phase 1),
+2005,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2005,unnamed_small_scale,residual,14,5,derived: IRENA total - named,NOT distributed solar by definition
+2006,all_solar,irena_total,36,22,IRENA 2026 H1 extract (Phase 1),
+2006,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2006,unnamed_small_scale,residual,36,22,derived: IRENA total - named,NOT distributed solar by definition
+2007,all_solar,irena_total,81,45,IRENA 2026 H1 extract (Phase 1),
+2007,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2007,unnamed_small_scale,residual,81,45,derived: IRENA total - named,NOT distributed solar by definition
+2008,all_solar,irena_total,357,276,IRENA 2026 H1 extract (Phase 1),
+2008,named_utility_ge20mw,named_projects,0,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2008,unnamed_small_scale,residual,357,276,derived: IRENA total - named,NOT distributed solar by definition
+2009,all_solar,irena_total,524,167,IRENA 2026 H1 extract (Phase 1),
+2009,named_utility_ge20mw,named_projects,24,24,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2009,unnamed_small_scale,residual,500,143,derived: IRENA total - named,NOT distributed solar by definition
+2010,all_solar,irena_total,651,127,IRENA 2026 H1 extract (Phase 1),
+2010,named_utility_ge20mw,named_projects,24,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2010,unnamed_small_scale,residual,627,127,derived: IRENA total - named,NOT distributed solar by definition
+2011,all_solar,irena_total,735,84,IRENA 2026 H1 extract (Phase 1),
+2011,named_utility_ge20mw,named_projects,24,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2011,unnamed_small_scale,residual,711,84,derived: IRENA total - named,NOT distributed solar by definition
+2012,all_solar,irena_total,1039,304,IRENA 2026 H1 extract (Phase 1),
+2012,named_utility_ge20mw,named_projects,24,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2012,unnamed_small_scale,residual,1015,304,derived: IRENA total - named,NOT distributed solar by definition
+2013,all_solar,irena_total,1559,520,IRENA 2026 H1 extract (Phase 1),
+2013,named_utility_ge20mw,named_projects,83,59,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2013,unnamed_small_scale,residual,1476,461,derived: IRENA total - named,NOT distributed solar by definition
+2014,all_solar,irena_total,2438,879,IRENA 2026 H1 extract (Phase 1),
+2014,named_utility_ge20mw,named_projects,83,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2014,unnamed_small_scale,residual,2355,879,derived: IRENA total - named,NOT distributed solar by definition
+2015,all_solar,irena_total,3467,1029,IRENA 2026 H1 extract (Phase 1),
+2015,named_utility_ge20mw,named_projects,83,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2015,unnamed_small_scale,residual,3384,1029,derived: IRENA total - named,NOT distributed solar by definition
+2015,self_use_distributed,official_distributed,671.184996,185.271402,KEA 2024 statistics table 1 (자가용),
+2015,unreconciled_remainder,unreconciled,2712.815004,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2015,kea_business_use,official_statistic,3174.33502,1040.10702,KEA 2024 statistics table 1,reference only
+2015,kea_total,official_statistic,3845.520016,1225.378422,KEA 2024 statistics table 1,reference only
+2016,all_solar,irena_total,4338,871,IRENA 2026 H1 extract (Phase 1),
+2016,named_utility_ge20mw,named_projects,83,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2016,unnamed_small_scale,residual,4255,871,derived: IRENA total - named,NOT distributed solar by definition
+2016,self_use_distributed,official_distributed,931.792557,260.739561,KEA 2024 statistics table 1 (자가용),
+2016,unreconciled_remainder,unreconciled,3323.207443,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2016,kea_business_use,official_statistic,3950.56095,798.822,KEA 2024 statistics table 1,reference only
+2016,kea_total,official_statistic,4882.353507,1059.561561,KEA 2024 statistics table 1,reference only
+2017,all_solar,irena_total,5633.473,1295.473,IRENA 2026 H1 extract (Phase 1),
+2017,named_utility_ge20mw,named_projects,83,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2017,unnamed_small_scale,residual,5550.473,1295.473,derived: IRENA total - named,NOT distributed solar by definition
+2017,self_use_distributed,official_distributed,1266.866639,335.263572,KEA 2024 statistics table 1 (자가용),
+2017,unreconciled_remainder,unreconciled,4283.606361,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2017,kea_business_use,official_statistic,5169.548135,1248.429185,KEA 2024 statistics table 1,reference only
+2017,kea_total,official_statistic,6436.414774,1583.692757,KEA 2024 statistics table 1,reference only
+2018,all_solar,irena_total,7701.443,2067.97,IRENA 2026 H1 extract (Phase 1),
+2018,named_utility_ge20mw,named_projects,148,65,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2018,unnamed_small_scale,residual,7553.443,2002.97,derived: IRENA total - named,NOT distributed solar by definition
+2018,self_use_distributed,official_distributed,1679.896787,413.316598,KEA 2024 statistics table 1 (자가용),
+2018,unreconciled_remainder,unreconciled,5873.546213,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2018,kea_business_use,official_statistic,7258.761763,2191.651768,KEA 2024 statistics table 1,reference only
+2018,kea_total,official_statistic,8938.65855,2604.968366,KEA 2024 statistics table 1,reference only
+2019,all_solar,irena_total,10847.367,3145.924,IRENA 2026 H1 extract (Phase 1),
+2019,named_utility_ge20mw,named_projects,148,0,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2019,unnamed_small_scale,residual,10699.367,3145.924,derived: IRENA total - named,NOT distributed solar by definition
+2019,self_use_distributed,official_distributed,2072.094345,392.197228,KEA 2024 statistics table 1 (자가용),
+2019,unreconciled_remainder,unreconciled,8627.272655,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2019,kea_business_use,official_statistic,10673.133011,3535.05891,KEA 2024 statistics table 1,reference only
+2019,kea_total,official_statistic,12745.227356,3927.256138,KEA 2024 statistics table 1,reference only
+2020,all_solar,irena_total,14755.593,3908.226,IRENA 2026 H1 extract (Phase 1),
+2020,named_utility_ge20mw,named_projects,723.5,575.5,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2020,unnamed_small_scale,residual,14032.093,3332.726,derived: IRENA total - named,NOT distributed solar by definition
+2020,self_use_distributed,official_distributed,2445.99233,379.26398,KEA 2024 statistics table 1 (자가용),
+2020,unreconciled_remainder,unreconciled,11586.10067,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2020,kea_business_use,official_statistic,14910.941665,4285.023494,KEA 2024 statistics table 1,reference only
+2020,kea_total,official_statistic,17356.933995,4664.287474,KEA 2024 statistics table 1,reference only
+2021,all_solar,irena_total,17905.116,3149.523,IRENA 2026 H1 extract (Phase 1),
+2021,named_utility_ge20mw,named_projects,764.5,41,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2021,unnamed_small_scale,residual,17140.616,3108.523,derived: IRENA total - named,NOT distributed solar by definition
+2021,self_use_distributed,official_distributed,2860.9456505,453.5235705,KEA 2024 statistics table 1 (자가용),
+2021,unreconciled_remainder,unreconciled,14279.6703495,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2021,kea_business_use,official_statistic,18338.405263,3461.5626,KEA 2024 statistics table 1,reference only
+2021,kea_total,official_statistic,21199.3509135,3915.0861705,KEA 2024 statistics table 1,reference only
+2022,all_solar,irena_total,20525.1,2619.984,IRENA 2026 H1 extract (Phase 1),
+2022,named_utility_ge20mw,named_projects,1416.5,652,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2022,unnamed_small_scale,residual,19108.6,1967.984,derived: IRENA total - named,NOT distributed solar by definition
+2022,self_use_distributed,official_distributed,3318.27942087,453.16880037,KEA 2024 statistics table 1 (자가용),
+2022,unreconciled_remainder,unreconciled,15790.3205791,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2022,kea_business_use,official_statistic,21051.252912,2825.075254,KEA 2024 statistics table 1,reference only
+2022,kea_total,official_statistic,24369.5323329,3278.24405437,KEA 2024 statistics table 1,reference only
+2023,all_solar,irena_total,23528.217,3003.117,IRENA 2026 H1 extract (Phase 1),
+2023,named_utility_ge20mw,named_projects,1515.5,99,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2023,unnamed_small_scale,residual,22012.717,2904.117,derived: IRENA total - named,NOT distributed solar by definition
+2023,self_use_distributed,official_distributed,3847.24236577,521.7235539,KEA 2024 statistics table 1 (자가용),
+2023,unreconciled_remainder,unreconciled,18165.4746342,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2023,kea_business_use,official_statistic,24186.093296,3160.523804,KEA 2024 statistics table 1,reference only
+2023,kea_total,official_statistic,28033.3356618,3682.2473579,KEA 2024 statistics table 1,reference only
+2024,all_solar,irena_total,26680.254,3152.037,IRENA 2026 H1 extract (Phase 1),
+2024,named_utility_ge20mw,named_projects,2022.5,507,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2024,unnamed_small_scale,residual,24657.754,2645.037,derived: IRENA total - named,NOT distributed solar by definition
+2024,self_use_distributed,official_distributed,4620.267995,739.577191527,KEA 2024 statistics table 1 (자가용),
+2024,unreconciled_remainder,unreconciled,20037.486005,NA,derived: residual - KEA self-use,sign kept; see INV-SOLAR-KEA-IRENA-2024 (KEA total exceeds IRENA)
+2024,kea_business_use,official_statistic,27382.318825,3216.096108,KEA 2024 statistics table 1,reference only
+2024,kea_total,official_statistic,32002.58682,3955.67329953,KEA 2024 statistics table 1,reference only
+2025,all_solar,irena_total,30346.364,3666.11,IRENA 2026 H1 extract (Phase 1),
+2025,named_utility_ge20mw,named_projects,2069.5,47,Phase 2 project database (operational named projects),2 operational named projects lack an operation year and are excluded from yearly sums
+2025,unnamed_small_scale,residual,28276.864,3619.11,derived: IRENA total - named,NOT distributed solar by definition

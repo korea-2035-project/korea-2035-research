@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15083012/fileData.do",
+  "dataset_name": "한국중부발전(주)_(발전공기업 표준)신재생에너지 사업현황_20250830",
+  "reference_date": "2025-08-30",
+  "retrieved_at_utc": "2026-11-09T19:58:55+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_komipo_renewables.csv",
+  "archived_filename": "datagokr_komipo_renewables__6e4d78feee33.csv",
+  "sha256": "6e4d78feee339b8a75378ece983eba34a63aa51a1c6ff8c7e0b8ad139153afa0",
+  "bytes": 6429
+}

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=284323",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:04+00:00",
+  "original_filename": "law_owsa_current_text.html",
+  "archived_filename": "law_owsa_current_text__afbbf6354a4d.html",
+  "sha256": "afbbf6354a4d7993247587941df5c776c496b55e4cad44852508cae436b02af9",
+  "bytes": 145246
+}

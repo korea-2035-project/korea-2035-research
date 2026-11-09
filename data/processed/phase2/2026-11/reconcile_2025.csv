@@ -1,0 +1,4 @@
+technology,irena_2025_mw,named_operational_verified_mw,named_operational_tracker_only_mw,named_operational_total_mw,residual_irena_minus_named_mw,negative_residual,materiality_threshold_mw,investigations,conclusions,unexplained_gap_mw,phase3_suitability
+offshore_wind,246,226.08,95,321.08,-75.08,True,12.3,INV-OFFSHORE-2025,unresolved,75.08,unsuitable_pending_resolution
+onshore_wind,2204.63,286.3,1150.2,1436.5,768.13,False,100,,,0,suitable
+solar_utility,30346.364,168.2,2066.3,2234.5,28111.864,False,100,INV-SOLAR-KEA-IRENA-2024,unresolved,5323,unsuitable_pending_resolution

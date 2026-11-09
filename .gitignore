@@ -35,3 +35,9 @@ data/raw/kpx/*.csv
 .DS_Store
 # KPX-derived pre-2000 supplement (redistribution unverified)
 data/supplemental_pre2000/kpx_*
+
+# --- Phase 2 publisher originals: kept LOCAL (hashes and extracted facts are committed) ---
+data/raw/phase2/**
+!data/raw/phase2/
+!data/raw/phase2/*/
+!data/raw/phase2/**/*.meta.json

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://eiec.kdi.re.kr/policy/callDownload.do?num=284313&filenum=1&dtime=20261110050747",
+  "http_status": 200,
+  "content_type": null,
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:12:54+00:00",
+  "original_filename": "mcee_pr_20260716_sinanwui_construction.pdf",
+  "archived_filename": "mcee_pr_20260716_sinanwui_construction__636e52e5d085.pdf",
+  "sha256": "636e52e5d0857089a2219a77b729a110ce31ae8d9ae629be6ccb8a04bc83ba87",
+  "bytes": 406925
+}

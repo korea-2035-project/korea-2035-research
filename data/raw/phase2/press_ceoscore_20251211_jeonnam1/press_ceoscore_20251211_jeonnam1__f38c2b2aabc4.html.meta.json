@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://ceoscoredaily.com/page/view/2025121109295803003",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:08+00:00",
+  "original_filename": "press_ceoscore_20251211_jeonnam1.html",
+  "archived_filename": "press_ceoscore_20251211_jeonnam1__f38c2b2aabc4.html",
+  "sha256": "f38c2b2aabc48a2905b2b2c74e0953ae098fe022463f359a0494c5268cf1f6a9",
+  "bytes": 113037
+}

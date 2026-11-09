@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://news.tf.co.kr/read/economy/2303135.htm",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:32+00:00",
+  "original_filename": "press_tf_owsa_planned_siting.html",
+  "archived_filename": "press_tf_owsa_planned_siting__6fd5d992efbd.html",
+  "sha256": "6fd5d992efbde0e20fa273afe40e61f10642354adcf85f2e4e4be3ef8246dea7",
+  "bytes": 31596
+}

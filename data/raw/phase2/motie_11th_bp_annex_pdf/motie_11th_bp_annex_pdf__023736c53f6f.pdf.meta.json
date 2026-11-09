@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/fcb25bf4e6a063fd16f073fb33c181d7/13055e35ba7465cb478c5b4be490c5a8",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:16:22+00:00",
+  "original_filename": "motie_11th_bp_annex_pdf.pdf",
+  "archived_filename": "motie_11th_bp_annex_pdf__023736c53f6f.pdf",
+  "sha256": "023736c53f6f6abdb253f8c1744f15dbe1752f77cfdf6e9175953a6b35cc9f29",
+  "bytes": 560935
+}

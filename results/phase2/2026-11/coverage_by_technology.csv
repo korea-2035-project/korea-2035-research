@@ -1,0 +1,5 @@
+technology,projects_total,mw_total,pipeline_projects,pipeline_mw,pct_pipeline_mw_verified_status,pct_pipeline_mw_any_milestone_evidence,pct_pipeline_mw_documented_cod,pct_pipeline_mw_cost_evidence,pct_pipeline_mw_level_discovered,pct_pipeline_mw_level_existence_verified,pct_pipeline_mw_level_milestone_verified,pct_pipeline_mw_level_cod_documented
+offshore_wind,163,79983.98,99,43133.9,1.74989973084,7.13081821954,3.27074528387,1.74989973084,98.2501002692,0,1.74989973084,0
+onshore_wind,147,6903.98,81,4443.68,0,0,0,0,97.2302235985,2.76977640154,0,0
+solar_utility,67,7582.5,21,3305,0,0,0,0,99.0922844175,0.907715582451,0,0
+wind_unknown,2,2400,1,2000,0,0,0,0,100,0,0,0

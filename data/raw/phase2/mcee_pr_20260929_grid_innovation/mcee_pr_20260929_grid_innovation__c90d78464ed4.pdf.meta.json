@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://eiec.kdi.re.kr/policy/callDownload.do?num=287475&filenum=1&dtime=20261110051058",
+  "http_status": 200,
+  "content_type": null,
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:12:58+00:00",
+  "original_filename": "mcee_pr_20260929_grid_innovation.pdf",
+  "archived_filename": "mcee_pr_20260929_grid_innovation__c90d78464ed4.pdf",
+  "sha256": "c90d78464ed4cd9b83abb69a879403d8ce01ad9c80b3855d69db16f4032e60d0",
+  "bytes": 1873905
+}

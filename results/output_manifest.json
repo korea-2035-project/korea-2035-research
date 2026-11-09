@@ -1,10 +1,29 @@
 {
   "stages": {
     "process": {
-      "run_timestamp_utc": "2026-11-09T19:16:17+00:00",
+      "run_timestamp_utc": "2026-11-09T20:40:01+00:00",
       "producing_script": "src/korea2035/cli.py process",
-      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
-      "git_dirty_paths": [],
+      "git_revision": "2ead5d6490af100ca9aa68bc99cdcd5e0d6a372c+dirty",
+      "git_dirty_paths": [
+        ".gitignore",
+        "README.md",
+        "config/phase2.yaml",
+        "data/phase2/",
+        "data/processed/phase2/",
+        "data/raw/phase2/",
+        "environment.yml",
+        "pyproject.toml",
+        "references/datasets.bib",
+        "research/phase2_data_dictionary.md",
+        "research/phase2_methodology.md",
+        "research/phase2_source_assessment.md",
+        "results/phase2/",
+        "scripts/run_phase2.py",
+        "src/korea2035/cli.py",
+        "src/korea2035/phase2/",
+        "src/korea2035/provenance.py",
+        "tests/test_phase2.py"
+      ],
       "python": "3.11.13",
       "validation_status": "pending validation",
       "inputs": [
@@ -85,10 +104,29 @@
       ]
     },
     "windows": {
-      "run_timestamp_utc": "2026-11-09T19:16:19+00:00",
+      "run_timestamp_utc": "2026-11-09T20:40:05+00:00",
       "producing_script": "src/korea2035/cli.py windows",
-      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
-      "git_dirty_paths": [],
+      "git_revision": "2ead5d6490af100ca9aa68bc99cdcd5e0d6a372c+dirty",
+      "git_dirty_paths": [
+        ".gitignore",
+        "README.md",
+        "config/phase2.yaml",
+        "data/phase2/",
+        "data/processed/phase2/",
+        "data/raw/phase2/",
+        "environment.yml",
+        "pyproject.toml",
+        "references/datasets.bib",
+        "research/phase2_data_dictionary.md",
+        "research/phase2_methodology.md",
+        "research/phase2_source_assessment.md",
+        "results/phase2/",
+        "scripts/run_phase2.py",
+        "src/korea2035/cli.py",
+        "src/korea2035/phase2/",
+        "src/korea2035/provenance.py",
+        "tests/test_phase2.py"
+      ],
       "python": "3.11.13",
       "validation_status": "derived from validated baseline",
       "inputs": [
@@ -109,10 +147,29 @@
       ]
     },
     "figures": {
-      "run_timestamp_utc": "2026-11-09T19:16:23+00:00",
+      "run_timestamp_utc": "2026-11-09T20:40:09+00:00",
       "producing_script": "src/korea2035/figures.py",
-      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
-      "git_dirty_paths": [],
+      "git_revision": "2ead5d6490af100ca9aa68bc99cdcd5e0d6a372c+dirty",
+      "git_dirty_paths": [
+        ".gitignore",
+        "README.md",
+        "config/phase2.yaml",
+        "data/phase2/",
+        "data/processed/phase2/",
+        "data/raw/phase2/",
+        "environment.yml",
+        "pyproject.toml",
+        "references/datasets.bib",
+        "research/phase2_data_dictionary.md",
+        "research/phase2_methodology.md",
+        "research/phase2_source_assessment.md",
+        "results/phase2/",
+        "scripts/run_phase2.py",
+        "src/korea2035/cli.py",
+        "src/korea2035/phase2/",
+        "src/korea2035/provenance.py",
+        "tests/test_phase2.py"
+      ],
       "python": "3.11.13",
       "validation_status": "observed data only",
       "inputs": [
@@ -169,10 +226,29 @@
       ]
     },
     "validate": {
-      "run_timestamp_utc": "2026-11-09T19:16:39+00:00",
+      "run_timestamp_utc": "2026-11-09T20:40:29+00:00",
       "producing_script": "src/korea2035/validation",
-      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
-      "git_dirty_paths": [],
+      "git_revision": "2ead5d6490af100ca9aa68bc99cdcd5e0d6a372c+dirty",
+      "git_dirty_paths": [
+        ".gitignore",
+        "README.md",
+        "config/phase2.yaml",
+        "data/phase2/",
+        "data/processed/phase2/",
+        "data/raw/phase2/",
+        "environment.yml",
+        "pyproject.toml",
+        "references/datasets.bib",
+        "research/phase2_data_dictionary.md",
+        "research/phase2_methodology.md",
+        "research/phase2_source_assessment.md",
+        "results/phase2/",
+        "scripts/run_phase2.py",
+        "src/korea2035/cli.py",
+        "src/korea2035/phase2/",
+        "src/korea2035/provenance.py",
+        "tests/test_phase2.py"
+      ],
       "python": "3.11.13",
       "validation_status": "READY WITH OPEN DISCREPANCIES",
       "inputs": [
@@ -196,7 +272,7 @@
       "outputs": [
         {
           "path": "results/validation_report.md",
-          "sha256": "1902c2c2ce99825f63463e8d6d2f2aa7992cdbe507d0814c2600c5036c2b194d"
+          "sha256": "55f89db4b14979ce9a46fcd1b900aa5c0da52b5d4d34ec7ecc1f9a5a2bcddba8"
         }
       ]
     }

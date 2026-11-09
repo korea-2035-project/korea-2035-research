@@ -108,6 +108,34 @@ python -m korea2035.cli import-kpx generation_by_source <file>               # o
 | 060101 generation by source | https://epsis.kpx.or.kr/epsisnew/selectEkgeGepTotChart.do?locale=eng&menuId=060101 |
 | 020702 capacity by energy | https://epsis.kpx.or.kr/epsisnew/selectEkfaFclFesGrid.do?locale=eng&menuId=020702 |
 
+## Phase 2: project pipeline and deployment feasibility (snapshot 2026-11)
+
+```bash
+python scripts/run_phase2.py        # p2-ingest (archive sources; offline when cached) -> p2-build
+python -m korea2035.cli p2-import gem-wind ~/Downloads/Global-Wind-Power-Tracker-February-2026.xlsx
+python -m korea2035.cli p2-import kea-table2 <file>    # user-downloaded files (forms/surveys are never bypassed)
+```
+
+The Phase 2 status is **PARTIAL**. Data acquisition is incomplete: KEA table 2 and the KEA 2025
+statistics are outstanding. All integrity checks pass (0 fail), with warnings for possible
+duplicates, material discrepancies and outstanding dependencies.
+
+Phase 3 suitability:
+- onshore wind: suitable;
+- offshore wind and solar: `unsuitable_pending_resolution`, until INV-OFFSHORE-2025 and INV-SOLAR-KEA-IRENA-2024 are resolved or explicitly accepted with a sensitivity treatment.
+
+Outputs:
+- data: `data/processed/phase2/2026-11/`;
+- reports, matrices and checks: `results/phase2/2026-11/`, including `phase2_validation_report.md`;
+- method: `research/phase2_methodology.md`;
+- definitions: `research/phase2_data_dictionary.md`;
+- source access and licences: `research/phase2_source_assessment.md`.
+
+Curated evidence lives in `data/phase2/evidence/`. Matching decisions are in
+`data/phase2/crosswalk.csv`, and reconciliation investigations in
+`data/phase2/investigations.csv`. Every curated quote is verified automatically against its
+archived original.
+
 ## Evidence chain
 
 You can trace any result back to its official source:
@@ -138,6 +166,9 @@ You can trace any result back to its official source:
 | `results/` | Figures, window comparison, tables (`irena_hierarchy_check.csv`, `capacity_reconciliation.csv`, `capacity_factors.csv`, …), validation report, manifests |
 | `research/` | Methodology, data dictionary, model-repository record |
 | `references/` | `datasets.bib`, figure source notes |
+| `src/korea2035/phase2/` | Phase 2: `sources` (archive/import), `evidence` (ledger, quote verification), `projects` (crosswalk, milestones, stages, matrix), `reconcile`, `solar`, `scenarios`, `phase3_inputs`, `validation`, `pipeline` |
+| `config/phase2.yaml` | Phase 2 thresholds, stage and scenario rules, lead-time assumptions (each with a basis), snapshot id |
+| `data/phase2/` | Curated evidence, sources list, crosswalk, investigations, dependencies, Phase 2 source register |
 | `tests/` | pytest suite. Fixtures are **synthetic** (`tests/fixtures/README.md`). |
 
 ## Licensing and publication safeguards
@@ -148,6 +179,10 @@ You can trace any result back to its official source:
 |---|---|---|
 | Ember | CC-BY-4.0 | Raw file (≈16 MB) kept local because of its size |
 | KPX | Redistribution rights not verified | Originals and consolidated CSVs are git-ignored and kept locally for audit |
+| GEM trackers | CC BY 4.0 (stated in the workbooks) | Raw workbooks are kept local because of their size. Derived records are committed with attribution. |
+| data.go.kr GENCO datasets | Usage scope "제한 없음" (no restriction) | Raw files are kept local; derived records are committed |
+| MCEE/MOTIE releases | Government publications; KOGL Type 1 mark on the MCEE PDFs | Raw files are kept local; facts and quotes are committed with citations |
+| Press articles | Copyright of the publishers | Raw pages are kept local; only short quotes and extracted facts are committed |
 | IRENA | Attribution required; redistribution of the raw extract not verified | The original `.xlsx` is git-ignored and kept locally (SHA-256 in `data/sources.csv`). Processed KOR values are derived outputs. |
 
 Before any public release:

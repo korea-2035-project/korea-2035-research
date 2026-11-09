@@ -1,0 +1,299 @@
+layer,technology,year,measure,value,unit,evidence_basis,scenario,basis,phase3_suitability
+verified_operational,offshore_wind,2025,irena_2025_mw,246.0,MW,,,IRENA control total,unsuitable_pending_resolution
+verified_operational,offshore_wind,2025,named_operational_verified_mw,226.07999999999998,MW,,,named projects with COD evidence (incl. press-reported),unsuitable_pending_resolution
+verified_operational,offshore_wind,2025,named_operational_tracker_only_mw,95.0,MW,,,operating per GEM only,unsuitable_pending_resolution
+verified_operational,onshore_wind,2025,irena_2025_mw,2204.63,MW,,,IRENA control total,suitable
+verified_operational,onshore_wind,2025,named_operational_verified_mw,286.3,MW,,,named projects with COD evidence (incl. press-reported),suitable
+verified_operational,onshore_wind,2025,named_operational_tracker_only_mw,1150.2,MW,,,operating per GEM only,suitable
+verified_operational,solar_utility,2025,irena_2025_mw,30346.364,MW,,,IRENA control total,unsuitable_pending_resolution
+verified_operational,solar_utility,2025,named_operational_verified_mw,168.2,MW,,,named projects with COD evidence (incl. press-reported),unsuitable_pending_resolution
+verified_operational,solar_utility,2025,named_operational_tracker_only_mw,2066.3,MW,,,operating per GEM only,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,246.0,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,246.0,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,246.0,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,1000.8,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,1000.8,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,1000.8,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,1000.8,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,1000.8,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,1000.8,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,1000.8,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2204.63,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,32314.347999999998,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,34282.331999999995,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,36250.31599999999,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,38218.29999999999,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,40186.283999999985,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,42154.26799999998,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,44122.25199999998,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,46090.235999999975,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,48058.21999999997,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,50026.20399999997,MW,primary_verified,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,246.0,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,246.0,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,610.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,1000.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,1000.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,1000.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,1000.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,1000.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,1000.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,1000.8,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2204.63,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,33250.481,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,36154.598,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,39058.715,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,41962.831999999995,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,44866.94899999999,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,47771.06599999999,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,50675.18299999999,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,53579.29999999999,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,56483.41699999999,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,59387.533999999985,MW,primary_verified,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,246.0,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,610.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,610.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,1000.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,1000.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,1000.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,1000.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,1000.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,1000.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,1000.8,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2204.63,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,33965.474,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,37584.584,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,41203.694,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,44822.804000000004,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,48441.914000000004,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,52061.024000000005,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,55680.134000000005,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,59299.244000000006,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,62918.35400000001,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,66537.464,MW,primary_verified,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,610.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,610.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,610.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,1000.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,1000.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,1000.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,1000.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,1000.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,1000.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,1000.8,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,32314.347999999998,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,34282.331999999995,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,36250.31599999999,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,38218.29999999999,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,40186.283999999985,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,42154.26799999998,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,44122.25199999998,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,46090.235999999975,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,48058.21999999997,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,50026.20399999997,MW,incl_secondary_press,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,610.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,610.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,610.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,2140.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,2977.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,33250.481,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,36154.598,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,39058.715,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,41962.831999999995,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,44866.94899999999,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,47771.06599999999,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,50675.18299999999,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,53579.29999999999,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,56483.41699999999,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,59387.533999999985,MW,incl_secondary_press,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,610.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,1246.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,1931.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,3169.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,3321.8,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2204.63,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,33965.474,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,37584.584,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,41203.694,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,44822.804000000004,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,48441.914000000004,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,52061.024000000005,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,55680.134000000005,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,59299.244000000006,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,62918.35400000001,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,66537.464,MW,incl_secondary_press,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,610.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,610.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,1000.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,1000.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,1200.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,1560.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,1883.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,1883.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,1883.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,1883.8,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2376.13,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2583.13,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2583.13,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2583.13,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2746.33,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2746.33,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2746.33,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2746.33,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2746.33,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2746.33,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,32812.348,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,34780.331999999995,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,36791.31599999999,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,38759.29999999999,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,40727.283999999985,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,42695.26799999998,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,44663.25199999998,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,46631.235999999975,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,48599.21999999997,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,50567.20399999997,MW,incl_tracker,conservative,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,610.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,610.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,1285.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,2769.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,3444.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,4204.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,4204.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,4204.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,4204.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,4204.8,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2376.13,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,2583.13,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,2746.33,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,33748.481,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,36695.598,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,39599.715,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,42503.831999999995,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,45407.94899999999,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,48312.06599999999,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,51216.18299999999,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,54120.29999999999,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,57024.41699999999,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,59928.533999999985,MW,incl_tracker,central,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2026,cumulative_capacity_mw,1810.8,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2027,cumulative_capacity_mw,2328.8,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2028,cumulative_capacity_mw,19819.8,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2029,cumulative_capacity_mw,23134.8,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2030,cumulative_capacity_mw,26296.8,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2031,cumulative_capacity_mw,33196.9,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2032,cumulative_capacity_mw,33196.9,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2033,cumulative_capacity_mw,34346.9,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2034,cumulative_capacity_mw,34506.9,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,offshore_wind,2035,cumulative_capacity_mw,34506.9,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,onshore_wind,2026,cumulative_capacity_mw,2522.33,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2027,cumulative_capacity_mw,4702.13,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2028,cumulative_capacity_mw,5309.53,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2029,cumulative_capacity_mw,6282.03,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2030,cumulative_capacity_mw,6375.23,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2031,cumulative_capacity_mw,6427.23,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2032,cumulative_capacity_mw,6427.23,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2033,cumulative_capacity_mw,6427.23,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2034,cumulative_capacity_mw,6427.23,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,onshore_wind,2035,cumulative_capacity_mw,6427.23,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,suitable
+conditional_commissioning_scenarios,solar_utility,2026,cumulative_capacity_mw,34706.474,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2027,cumulative_capacity_mw,38391.584,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2028,cumulative_capacity_mw,42400.694,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2029,cumulative_capacity_mw,46019.804000000004,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2030,cumulative_capacity_mw,49638.914000000004,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2031,cumulative_capacity_mw,53356.024000000005,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2032,cumulative_capacity_mw,56975.134000000005,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2033,cumulative_capacity_mw,60694.244000000006,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2034,cumulative_capacity_mw,64313.35400000001,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+conditional_commissioning_scenarios,solar_utility,2035,cumulative_capacity_mw,67932.464,MW,incl_tracker,accelerated,conditional scenario; NOT a forecast or guaranteed bound,unsuitable_pending_resolution
+physical_constraints,offshore_wind,2023-12-20,offshore_awarded_mw,1431,MW,primary_official,,ROUND:2023 (M-R2023-1),unsuitable_pending_resolution
+physical_constraints,wind/all,2023-12-20,onshore_awarded_mw,152,MW,primary_official,,ROUND:2023 (M-R2023-2),
+physical_constraints,solar_utility,2023-12-20,solar_awarded_mw,60,MW,primary_official,,ROUND:2023 (M-R2023-3),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2023-12-20,offshore_bid_mw,2067,MW,primary_official,,ROUND:2023 (M-R2023-4),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2022,offshore_awarded_mw,99,MW,primary_official,,ROUND:2022 (M-R2022-1),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2024-12-19,offshore_fixed_awarded_mw,1136,MW,primary_official,,ROUND:2024 (M-R2024-1),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2024-12-19,offshore_floating_awarded_mw,750,MW,primary_official,,ROUND:2024 (M-R2024-2),unsuitable_pending_resolution
+physical_constraints,wind/all,2024-12-19,onshore_awarded_mw,199,MW,primary_official,,ROUND:2024 (M-R2024-3),
+physical_constraints,offshore_wind,2025-09-01,offshore_fixed_public_awarded_mw,689,MW,primary_official,,ROUND:2025H1 (M-R2025-1),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2025-09-01,offshore_fixed_general_awarded_mw,0,MW,primary_official,,ROUND:2025H1 (M-R2025-2),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2026-06-30,offshore_total_awarded_mw,1786,MW,primary_official,,ROUND:2026H1 (M-R2026-1),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2026-06-30,offshore_fixed_public_awarded_mw,160,MW,primary_official,,ROUND:2026H1 (M-R2026-2),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2026-06-30,offshore_fixed_general_awarded_mw,1094,MW,primary_official,,ROUND:2026H1 (M-R2026-3),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2026-06-30,offshore_floating_awarded_mw,532,MW,primary_official,,ROUND:2026H1 (M-R2026-4),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2022,offshore_fixed_awarded_mw,96,MW,primary_official,,ROUND:2022 (M-R2022-2),unsuitable_pending_resolution
+physical_constraints,offshore_wind,2026-10-30,offshore_notice_mw,2200,MW,primary_official,,ROUND:2026H2 (M-R2026H2-1),unsuitable_pending_resolution
+physical_constraints,solar_utility,2025,curtailment_rate_solar_pct,0.18,%,primary_official,,CONSTRAINT:curtailment_2025 (M-CUR-SOL),unsuitable_pending_resolution
+physical_constraints,wind/all,2025,curtailment_rate_wind_pct,0.3,%,primary_official,,CONSTRAINT:curtailment_2025 (M-CUR-WND),
+physical_constraints,wind/all,2034,honam_new_entry_earliest_pre_reform,2034,NA,primary_official,,CONSTRAINT:honam_grid (M-GRID-1),

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.etoday.co.kr/news/view/2315579",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:17+00:00",
+  "original_filename": "press_etoday_hanwha_sinanwui_award.html",
+  "archived_filename": "press_etoday_hanwha_sinanwui_award__928ac1179e81.html",
+  "sha256": "928ac1179e8114af317bd2ee80964af1a9ce5b155987a0e8dcfc99407e72eb43",
+  "bytes": 135352
+}

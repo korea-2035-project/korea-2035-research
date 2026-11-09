@@ -1,0 +1,11 @@
+{
+  "retrieval_method": "user-supplied KEA attachment (survey pop-up not bypassed by the pipeline)",
+  "imported_from": "kea_table1.xlsx",
+  "retrieved_at_utc": "2026-11-09T19:58:38+00:00",
+  "kea_table": "table1",
+  "url": "https://www.knrec.or.kr/biz/pds/statistic/view.do?no=451 (attachment gubun=1)",
+  "original_filename": "kea_2024_table1.xlsx",
+  "archived_filename": "kea_2024_table1__328ff7e0b8ad.xlsx",
+  "sha256": "328ff7e0b8adecc2603449e8091f12db29e23b613b8ce54b13403570cf7fcf26",
+  "bytes": 878148
+}

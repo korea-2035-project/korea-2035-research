@@ -1,0 +1,72 @@
+technology,year,capacity_mw,additions_mw,generation_twh,generation_scope,cf_avg_capacity,auction_awarded_mw,value_type
+offshore_wind,2012,5,NA,0.913,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2013,5,0,1.148,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2014,10.5,5.5,1.146,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2015,10.5,0,1.342,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2016,40.5,30,1.683,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2017,45.5,5,2.169,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2018,73,27.5,2.465,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2019,73,0,2.679,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2020,136,63,3.15,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2021,136,0,3.18,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2022,143,7,3.369,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2022,NA,NA,NA,,NA,99,official auction round ROUND:2022 (M-R2022-1;M-R2022-2)
+offshore_wind,2023,146,3,3.392,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2023,NA,NA,NA,,NA,1431,official auction round ROUND:2023 (M-R2023-1)
+offshore_wind,2024,246,100,3.737,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2024,NA,NA,NA,,NA,1886,official auction round ROUND:2024 (M-R2024-1;M-R2024-2)
+offshore_wind,2025,246,0,3.666,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+offshore_wind,2025,NA,NA,NA,,NA,689,official auction round ROUND:2025H1 (M-R2025-1)
+offshore_wind,2026,NA,NA,NA,,NA,1786,official auction round ROUND:2026H1 (M-R2026-1;M-R2026-2;M-R2026-4)
+onshore_wind,2000,14,NA,0.017,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2001,22,8,0.013,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2002,26,4,0.015,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2003,38,12,0.025,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2004,31,-7,0.047,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2005,184,153,0.13,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2006,190,6,0.239,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2007,193,3,0.376,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2008,298,105,0.436,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2009,333,35,0.685,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2010,367,34,0.817,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2011,419,52,0.863,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2012,487,68,0.913,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2013,578,91,1.148,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2014,634.5,56.5,1.146,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2015,842.5,208,1.342,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2016,994.5,152,1.683,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2017,1097.911,103.411,2.169,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2018,1229.644,131.733,2.465,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2019,1420.868,191.224,2.679,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2020,1509.407,88.539,3.15,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2021,1573.116,63.709,3.18,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2022,1802.961,229.845,3.369,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2023,2018.72,215.759,3.392,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2024,2015.13,-3.59,3.737,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+onshore_wind,2025,2204.63,189.5,3.666,"Ember wind (onshore+offshore, not split)",NA,NA,observed
+solar_utility,2000,4,NA,0.005,Ember solar (all),NA,NA,observed
+solar_utility,2001,5,1,0.006,Ember solar (all),0.152207001522,NA,observed
+solar_utility,2002,5,0,0.007,Ember solar (all),0.159817351598,NA,observed
+solar_utility,2003,6,1,0.008,Ember solar (all),0.16604400166,NA,observed
+solar_utility,2004,9,3,0.01,Ember solar (all),0.151791135398,NA,observed
+solar_utility,2005,14,5,0.014,Ember solar (all),0.138971610085,NA,observed
+solar_utility,2006,36,22,0.031,Ember solar (all),0.141552511416,NA,observed
+solar_utility,2007,81,45,0.071,Ember solar (all),0.138547398821,NA,observed
+solar_utility,2008,357,276,0.284,Ember solar (all),0.147632474154,NA,observed
+solar_utility,2009,524,167,0.566,Ember solar (all),0.146678483873,NA,observed
+solar_utility,2010,651,127,0.773,Ember solar (all),0.150199164481,NA,observed
+solar_utility,2011,735,84,0.923,Ember solar (all),0.15204227533,NA,observed
+solar_utility,2012,1039,304,1.127,Ember solar (all),0.144630207637,NA,observed
+solar_utility,2013,1559,520,1.668,Ember solar (all),0.146560159255,NA,observed
+solar_utility,2014,2438,879,2.694,Ember solar (all),0.153867136927,NA,observed
+solar_utility,2015,3467,1029,4.23,Ember solar (all),0.163537342882,NA,observed
+solar_utility,2016,4338,871,5.516,Ember solar (all),0.160903970877,NA,observed
+solar_utility,2017,5633.473,1295.473,7.739,Ember solar (all),0.17718787405,NA,observed
+solar_utility,2018,7701.443,2067.97,10.168,Ember solar (all),0.174086313701,NA,observed
+solar_utility,2019,10847.367,3145.924,14.193,Ember solar (all),0.174696433836,NA,observed
+solar_utility,2020,14755.593,3908.226,19.338,Ember solar (all),0.171972516634,NA,observed
+solar_utility,2021,17905.116,3149.523,24.718,Ember solar (all),0.172788012515,NA,observed
+solar_utility,2022,20525.1,2619.984,30.726,Ember solar (all),0.182540438835,NA,observed
+solar_utility,2023,23528.217,3003.117,33.236,Ember solar (all),0.172248728827,NA,observed
+solar_utility,2024,26680.254,3152.037,37.45,Ember solar (all),0.169829251143,NA,observed
+solar_utility,2025,30346.364,3666.11,37.861,Ember solar (all),0.151579459384,NA,observed

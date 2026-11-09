@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.offshorewind.biz/2025/09/03/south-korea-awards-689-mw-of-offshore-wind-favours-domestic-turbine-technology",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": "W/\"fdujs6e6am4axs\"",
+  "retrieved_at_utc": "2026-11-09T20:13:20+00:00",
+  "original_filename": "press_offshorewindbiz_20250903_awards.html",
+  "archived_filename": "press_offshorewindbiz_20250903_awards__33821e119987.html",
+  "sha256": "33821e119987405526324dcb7ab724908659feb3e6dd89698c22d3962ee5951d",
+  "bytes": 200894
+}

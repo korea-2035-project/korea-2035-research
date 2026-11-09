@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170291/view",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:01+00:00",
+  "original_filename": "motie_pr_20250318_owsa_cabinet.html",
+  "archived_filename": "motie_pr_20250318_owsa_cabinet__2805a151e5b5.html",
+  "sha256": "2805a151e5b52687a768aee763c83fa231d5ab636d494993ae9a0a65b0218539",
+  "bytes": 136093
+}

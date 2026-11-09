@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://ippjournal.com/update/taean-wind-power-secures-fixed-price-offtake-contract-to-develop-500-mw-offshore-wind-project-in-korea",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:20+00:00",
+  "original_filename": "developer_cip_vena_taean_2025.html",
+  "archived_filename": "developer_cip_vena_taean_2025__15054a3fa411.html",
+  "sha256": "15054a3fa411598b4d0d13ef3957e1d35ef290f5f2ec106e1029190b3c5f4eb2",
+  "bytes": 225846
+}

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.etnews.com/20260929000264",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:33+00:00",
+  "original_filename": "press_etnews_20260929_honam_grid.html",
+  "archived_filename": "press_etnews_20260929_honam_grid__dfa8ef7e454e.html",
+  "sha256": "dfa8ef7e454ecf92f76a1053e0a8e133023aea25854a76d74d34ca88023c6b2c",
+  "bytes": 61941
+}

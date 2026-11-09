@@ -1,0 +1,174 @@
+# Phase 2: renewable project pipeline and deployment feasibility (2026-2035).
+# Scenario rules, thresholds and assumptions live here. Every assumption carries a `basis`.
+# Evidence (facts) never lives here: it lives in the evidence ledger (data/phase2/evidence/).
+
+snapshot:
+  id: "2026-11"                      # versioned snapshot; a refresh uses a new id and never overwrites
+  data_freeze_date: "2026-11-30"     # target cut-off (future at build time); not a collection date
+  description: "November 2026 snapshot (pre KEA 2025 statistics, pre 2026 H2 auction results)"
+
+horizon: {start_year: 2026, end_year: 2035, base_year: 2025}
+
+# Named-project scope (approved at the gate on 2026-11-09). Smaller capacity is represented only
+# through official small-scale / cohort data.
+thresholds_mw:
+  offshore_wind: 0          # all offshore wind
+  onshore_wind: 10
+  solar_utility: 20
+  other: 20                 # only if material; none included in the 2026-11 snapshot
+
+technologies: [offshore_wind, onshore_wind, solar_utility]
+
+# Materiality for unresolved reconciliation differences (approved addition 3)
+materiality: {pct_of_irena_2025: 5.0, abs_mw: 100.0}
+
+paths:
+  evidence_dir: data/phase2/evidence
+  manual_sources: data/phase2/evidence/manual_sources.csv
+  manual_evidence: data/phase2/evidence/manual_evidence.csv
+  crosswalk: data/phase2/crosswalk.csv
+  investigations: data/phase2/investigations.csv
+  dependencies: data/phase2/dependencies.csv
+  phase2_register: data/phase2/sources_phase2.csv
+  raw_dir: data/raw/phase2
+  processed_dir: data/processed/phase2      # + /<snapshot id>/
+  results_dir: results/phase2               # + /<snapshot id>/
+
+sources:
+  gem_wind:
+    source_id: gem_gwpt_2026_02
+    publisher: Global Energy Monitor
+    title: "Global Wind Power Tracker, February 2026"
+    licence: "CC BY 4.0 (stated in the workbook 'About' sheet)"
+    redistribution_status: "Permitted with attribution (CC BY 4.0)"
+    sheet: Data
+    country: South Korea
+    source_class: independent_tracker
+    retrieval: "manual download by the user via GEM download form (HTTP 403 to automated client respected)"
+  gem_solar:
+    source_id: gem_gspt_2026_02
+    publisher: Global Energy Monitor
+    title: "Global Solar Power Tracker, February 2026"
+    licence: "CC BY 4.0 (stated in the workbook 'About' sheet)"
+    redistribution_status: "Permitted with attribution (CC BY 4.0)"
+    sheet: "Utility-Scale (1 MW+)"
+    country: South Korea
+    source_class: independent_tracker
+    retrieval: "manual download by the user via GEM download form"
+  kea_stats_2024:
+    source_id: kea_nre_statistics_2024
+    publisher: Korea Energy Agency (KEA), New & Renewable Energy Center
+    title: "2024 New & Renewable Energy Deployment Statistics (published 2025; corrected 2026-03-03, 2026-04-22)"
+    landing_page: https://www.knrec.or.kr/biz/pds/statistic/view.do?no=451
+    licence: "KEA website: All Rights Reserved; no KOGL mark found"
+    redistribution_status: "Unverified - raw files kept local"
+    source_class: primary_official
+    tables:
+      table1: {gubun: 1, file: "(통계표1) 연도별 지역별 현황.xlsx"}
+      table2: {gubun: 2, file: "(통계표2) 세부에너지원별 현황.xlsx"}
+      table3: {gubun: 3, file: "(통계표3) 기초지자체별 현황.xlsx"}
+      summary_pdf: {gubun: 4, file: "결과 요약 PDF"}
+  datagokr:
+    publisher_note: "data.go.kr file datasets; usage scope '제한 없음' (no restriction) per dataset page"
+    source_class: primary_official
+    rate_limit_policy: "follow portal check-limit; if a CAPTCHA is required, stop and record a manual dependency"
+    datasets:
+      komipo_renewables:   {pk: "15083012", source_id: datagokr_komipo_renewables, publisher: "Korea Midland Power (KOMIPO)", reference_date: "2025-08-30"}
+      ewp_renewables:      {pk: "15102005", source_id: datagokr_ewp_renewables, publisher: "Korea East-West Power (EWP)", reference_date: "2023-06-30"}
+      koen_renewables:     {pk: "15043277", source_id: datagokr_koen_renewables, publisher: "Korea South-East Power (KOEN)", reference_date: "2022-12-31"}
+      jejuenergy_plants:   {pk: "15119635", source_id: datagokr_jejuenergy_plants, publisher: "Jeju Energy Corporation", reference_date: "2025-12-31"}
+
+# Maturity stages derived from VERIFIED milestones (approved correction 1: no milestone implies another).
+stages:
+  1: announced_or_early_development
+  2: permitting_or_eia
+  3: permitted_or_awarded
+  4: financed_or_fid
+  5: under_construction
+  6: operational
+terminal_states: [shelved, cancelled, retired]
+
+# Evidence levels (gate decision 5)
+evidence_levels: [discovered, existence_verified, milestone_verified, cod_documented]
+
+# GEM status vocabulary -> stage floor at evidence level 'discovered' only
+gem_status_map:
+  announced: {stage: 1}
+  pre-construction: {stage: 2}
+  construction: {stage: 5}
+  operating: {stage: 6}
+  shelved: {terminal: shelved}
+  "shelved - inferred 2 y": {terminal: shelved}
+  cancelled: {terminal: cancelled}
+  "cancelled - inferred 4 y": {terminal: cancelled}
+  retired: {terminal: retired}
+  mothballed: {terminal: shelved}
+
+# Commissioning scenarios: deterministic, conditional, no probabilities. Conservative is NOT a
+# guaranteed minimum. `evidence_basis` selects which status evidence is admissible:
+#   verified           - milestones with official/developer evidence only (main result)
+#   incl_discovered    - additionally admits GEM statuses (sensitivity, reported separately)
+scenarios:
+  conservative:
+    include_if_any: [construction_start]
+    include_if_stage_at_least: 5
+    cod_rule: evidence_cod_else_lead_time_upper
+  central:
+    include_if_any: [construction_start, financing_fid, auction_award, construction_plan_approval]
+    include_if_stage_at_least: 3
+    cod_rule: evidence_cod_else_lead_time_central
+  accelerated:
+    include_if_any: [construction_start, financing_fid, auction_award, construction_plan_approval, eia, licence]
+    include_if_stage_at_least: 2
+    cod_rule: evidence_cod_else_lead_time_lower
+  evidence_bases: [verified, incl_discovered]
+
+# Lead times in years from the most advanced dated milestone to COD (scenario ASSUMPTIONS).
+lead_times_years:
+  basis: >-
+    Assumption. Korean offshore projects in this database with documented award/construction and
+    COD dates are too few (n<5) to estimate distributions; values are stated round-number
+    assumptions to be varied in Phase 3 sensitivity analysis. Empirical durations found in the
+    database are reported alongside in results/phase2/<snapshot>/delivery_timelines.csv.
+  offshore_wind:
+    construction_start: {lower: 1, central: 2, upper: 3}
+    financing_fid:      {lower: 2, central: 3, upper: 4}
+    auction_award:      {lower: 3, central: 5, upper: 7}
+    construction_plan_approval: {lower: 2, central: 4, upper: 6}
+    eia:                {lower: 4, central: 6, upper: 8}
+    licence:            {lower: 5, central: 7, upper: 9}
+    gem_stage_floor:    {lower: 3, central: 5, upper: 7}
+  onshore_wind:
+    construction_start: {lower: 1, central: 1, upper: 2}
+    financing_fid:      {lower: 1, central: 2, upper: 3}
+    auction_award:      {lower: 2, central: 3, upper: 4}
+    construction_plan_approval: {lower: 1, central: 2, upper: 3}
+    eia:                {lower: 2, central: 4, upper: 6}
+    licence:            {lower: 3, central: 5, upper: 7}
+    gem_stage_floor:    {lower: 2, central: 3, upper: 5}
+  solar_utility:
+    construction_start: {lower: 0, central: 1, upper: 1}
+    financing_fid:      {lower: 1, central: 1, upper: 2}
+    auction_award:      {lower: 1, central: 2, upper: 3}
+    construction_plan_approval: {lower: 1, central: 1, upper: 2}
+    eia:                {lower: 1, central: 2, upper: 3}
+    licence:            {lower: 2, central: 3, upper: 4}
+    gem_stage_floor:    {lower: 1, central: 2, upper: 3}
+
+# Small-scale solar (below the 20 MW named threshold) prospective additions: ASSUMPTION rates
+# derived from OBSERVED official data; labelled as assumptions in every output.
+small_scale_solar:
+  basis: >-
+    Assumption derived from observed annual additions of all solar not in named >=20 MW
+    projects (IRENA national additions minus named operational additions), 2021-2025.
+    Conservative = minimum, central = median, accelerated = maximum (2018-2025).
+  window_central: [2021, 2025]
+  window_max: [2018, 2025]
+
+# Generation-input ranges (for Phase 3; Phase 2 computes no share)
+capacity_factor_assumptions:
+  basis: "Observed indicative CFs from Phase 1 (Ember generation / IRENA capacity, average-capacity method), 2018-2025 min/median/max"
+  window: [2018, 2025]
+
+# Explicit acceptances of material discrepancies (approved addition 3). Empty = none accepted.
+accepted_discrepancies: []

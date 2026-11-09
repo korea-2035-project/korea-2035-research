@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.metroseoul.co.kr/article/20231227500169",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:13:18+00:00",
+  "original_filename": "press_metroseoul_20231227_awards.html",
+  "archived_filename": "press_metroseoul_20231227_awards__6a658e1977b2.html",
+  "sha256": "6a658e1977b2f8f055839e9889eda845b7ce4484b85a8559bd180f5fcfad2210",
+  "bytes": 65816
+}

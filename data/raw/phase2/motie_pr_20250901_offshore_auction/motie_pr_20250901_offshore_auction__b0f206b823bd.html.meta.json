@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170870/view",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:12:47+00:00",
+  "original_filename": "motie_pr_20250901_offshore_auction.html",
+  "archived_filename": "motie_pr_20250901_offshore_auction__b0f206b823bd.html",
+  "sha256": "b0f206b823bde6cf53e13dce204ce46d22076b0364f6c10b83c8737211360292",
+  "bytes": 114084
+}

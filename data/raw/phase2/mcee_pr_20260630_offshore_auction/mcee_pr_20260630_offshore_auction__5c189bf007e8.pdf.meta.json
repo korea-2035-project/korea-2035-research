@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://eiec.kdi.re.kr/policy/callDownload.do?num=283572&filenum=1&dtime=20261110050752",
+  "http_status": 200,
+  "content_type": null,
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:12:51+00:00",
+  "original_filename": "mcee_pr_20260630_offshore_auction.pdf",
+  "archived_filename": "mcee_pr_20260630_offshore_auction__5c189bf007e8.pdf",
+  "sha256": "5c189bf007e8846d174f5f9c134ca89c74eab4335a71975c67de49196179258f",
+  "bytes": 220769
+}

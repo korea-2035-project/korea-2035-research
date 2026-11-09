@@ -1,0 +1,28 @@
+source_key,project_key,decision,basis,decided_by,decision_date
+GENCO:datagokr_komipo_renewables:row63,G100000900856,match,"KOMIPO '한국해상풍력 실증사업' 60 MW = GEM Southwest Offshore phase 1 (Demonstration) 60 MW, local name 서남해 해상풍력 시범단지",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row35,G100000900856,match_equity_share,"KOEN '한국해상풍력' 7.5 MW is KOEN's stake in Korea Offshore Wind Power's 60 MW demonstration (same company name; KOMIPO equity column shows 7.5 MW for the same project)",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row34,G100000900979,match,"KOEN '탐라해상풍력' 30 MW = GEM Tamra Offshore wind farm 30 MW (Jeju, Hangyeong-myeon)",curation,2026-11-09
+GENCO:datagokr_ewp_renewables:row107,G100000901067,match,"EWP '경주풍력 1단계' 16.8 MW = GEM Gyeongju wind farm phase 1 (17 MW, 2012)",curation,2026-11-09
+GENCO:datagokr_ewp_renewables:row108,G100000901068,match,"EWP '경주풍력 2단계' 20.7 MW = GEM Gyeongju wind farm phase 2 (21 MW, 2017)",curation,2026-11-09
+GENCO:datagokr_ewp_renewables:row109,G100000901069,match,"EWP '호남풍력' 20 MW = GEM Honam wind farm 20 MW (2014)",curation,2026-11-09
+GENCO:datagokr_ewp_renewables:row110,G100000901066,match,"EWP '영광백수풍력' 40 MW = GEM Baeksu wind farm 40 MW (2015); NOTE GEM also lists 'Yeonggwang Wind offshore wind farm' 35 MW with local name 영광백수풍력발전 (see investigations)",curation,2026-11-09
+GENCO:datagokr_ewp_renewables:row111,G100000901070,match,"EWP '영광풍력' 79.6 MW = GEM Yeonggwang wind farm 80 MW",curation,2026-11-09
+GENCO:datagokr_ewp_renewables:row106,G100000811020|G100000811021,match_project_total,"EWP '고흥해창만수상태양광' 98 MW = GEM Haechang Bay Floating Solar phases 1 (49) + 2 (50); local name 해창만 수상태양광",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row23,G100000811020|G100000811021,match_equity_share,"KOEN '해창만 수상(98MW)' 68.061 MW is a share of the 98 MW Haechang Bay floating solar project (record name states 98MW)",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row18,G100000801555,match,"KOEN '서산태양광' 65 MW = GEM Seosan (Hyundai) solar farm 65 MW",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row19,G100000811030,match_phase_component,"KOEN '신안태양광(1단계)' 60 MW + (2단계) 90 MW = GEM Sinan (KOEN) Solar Power Plant 150 MW",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row20,G100000811030,match_phase_component,"KOEN '신안태양광(2단계)' 90 MW is phase 2 of GEM Sinan (KOEN) 150 MW; overrides automatic match to Shinan Imja 100 MW (different developer and site)",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row21,G100000811025,match,"KOEN '새만금 육상1구역' 99 MW = GEM Saemangeum Hope solar farm 99 MW (local name 새만금 육상태양광 1구역)",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row32,,no_match,"KOEN '영흥#1' 22 MW: GEM lists only Yeongheung phase 2 (local name 영흥풍력#2); phase 1 absent from GEM",curation,2026-11-09
+GENCO:datagokr_koen_renewables:row33,G100000900977,match,"KOEN '영흥#2' 24 MW = GEM Yeongheung wind farm phase 2 24 MW (local name 영흥풍력#2)",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row43,G100000901211|G100000901212|G100000901213,match_project_total,"KOMIPO '강원풍력발전' 98 MW = GEM Gangwon wind farm phases 1-3 (28+20+50 = 98 MW, 2005-2006); GEM 'Gangwon Wind Power' 90 MW (construction) is a different record and not merged",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row48,G100000927720,match,"KOMIPO '그린에너지발전(금봉풍력)' = GEM Taebaek Geumbong wind farm (name match 금봉); capacity differs (KOMIPO 28 MW vs GEM 37.4 MW) - kept in capacity_history",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row50,G100000834872,match,"KOMIPO '무안햇빛발전소' = GEM Muan Sunlight Power solar farm (identical local name 무안햇빛발전소); capacity differs (KOMIPO 33 MW vs GEM 20 MW) - kept in capacity_history",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row61,G100000901189,match,"KOMIPO '제주김녕풍력' 30 MW = GEM Gimnyeong wind farm 30 MW (Jeju, Gujwa-eup)",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row44,G100000811034,match,"KOMIPO '광백태양광투자' 99.9 MW (Yeonggwang-gun) = GEM Yeonggwang solar farm 100 MW (2020)",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row49,,exclude_portfolio,"KOMIPO '동서부하이웨이솔라' 21.95 MW, location '전국구' (nationwide): portfolio of small highway installations, not a single utility-scale plant -> small-scale cohort",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row62,,exclude_portfolio,"KOMIPO '켑코솔라(학교태양광)' 103.7 MW, location '전국구': nationwide school-rooftop portfolio -> small-scale cohort",curation,2026-11-09
+GENCO:datagokr_komipo_renewables:row55,,no_match,"KOMIPO '에너지코(군산어은리태양광)' 30 MW: no GEM record with matching name/site found",curation,2026-11-09
+GENCO:datagokr_ewp_renewables:row104,G100000800924,no_match_possible_duplicate,"EWP '신안자라리태양광' 24.2 MW (Anjwa-myeon) may be part of GEM Anjwa-Do solar farm 96 MW (2020); not merged - overlap of up to 24.2 MW possible",curation,2026-11-09
+GENCO:datagokr_jejuenergy_plants:row1,G100000901185,no_match_possible_duplicate,"Jeju Energy '동복북촌풍력발전단지' 30 MW (2015) may be GEM 'Jeju Island wind farm' 30 MW (2014); not merged - overlap of up to 30 MW possible",curation,2026-11-09
+GENCO:datagokr_jejuenergy_plants:row2,G100000901102,no_match_possible_duplicate,"Jeju Energy '가시리풍력발전단지' 15 MW (2012) vs GEM Gasiri wind farm phase 1 10 MW (2013): capacity and year differ; not merged - overlap of up to 10 MW possible",curation,2026-11-09

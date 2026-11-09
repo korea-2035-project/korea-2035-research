@@ -1,0 +1,30 @@
+project_key,project_name,technology,capacity_mw,status,first_licence,first_auction_award,first_construction_start,first_financing_fid,first_cod,years_licence_to_cod,years_construction_to_cod,years_award_to_construction,original_cod,delay_years_vs_original,note
+G100000811014,Dangjin 1 Ash Treatment Facility solar farm,solar_utility,25,operational_verified,,,,,2020-07,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000811020,Haechang Bay Floating Solar Power Plant [phase 1],solar_utility,49,operational_verified,,,,,2023-03,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000811021,Haechang Bay Floating Solar Power Plant [phase 2],solar_utility,50,operational_verified,,,,,2023-03,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000900858,Jeju Hanlim wind farm,offshore_wind,100.08,operational_verified,,,,,2025-12,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000900970,Handong Pyongdae Offshore wind farm,offshore_wind,105,stage_3_evidenced,,2025-09-01,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000900973,Taean wind farm,offshore_wind,504,stage_3_evidenced,,2024-12-19,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000900975,Anma-Do Offshore wind farm [phase 1],offshore_wind,226,stage_3_evidenced,,2024-12-19,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000900976,Anma-Do Offshore wind farm [phase 2],offshore_wind,306,stage_3_evidenced,,2024-12-19,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000900979,Tamra Offshore wind farm,offshore_wind,30,operational_verified,,,2016-04,,,NA,NA,NA,2017-09,NA,delay computed only with month-precision original and actual dates
+G100000901017,Aphae wind farm [phase 1],offshore_wind,84,stage_3_evidenced,,2025-09-01,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901019,Dadaepo wind farm,offshore_wind,96,stage_3_evidenced,,2025-09-01,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901055,Sinan Wui wind farm,offshore_wind,390,stage_5_evidenced,,2023-12-20,2026-07-16,2026-07-15,,NA,NA,3,,NA,delay computed only with month-precision original and actual dates
+G100000901066,Baeksu wind farm,onshore_wind,40,operational_verified,,,,,2015-05,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901067,Gyeongju wind farm [phase 1],onshore_wind,16.8,operational_verified,,,,,2012-01,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901068,Gyeongju wind farm [phase 2],onshore_wind,20.7,operational_verified,,,,,2017-12,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901069,Honam wind farm,onshore_wind,20,operational_verified,,,,,2014-03,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901070,Yeonggwang wind farm,onshore_wind,79.6,operational_verified,,,,,2018-12,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901079,Southwest Offshore wind farm [phase 2],offshore_wind,400,stage_3_evidenced,,2025-09-01,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000901113,Jeonnam (SK E&C) wind farm [phase 1],offshore_wind,96,operational_verified,2017,,2023-03,,2025-05-16,8,2,NA,,NA,delay computed only with month-precision original and actual dates
+G100000920935,Firefly (Bandibuli) floating offshore wind farm,offshore_wind,750,tracker_stage_2,,2024-12-19,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000920955,Yeonggwang Yawol Offshore wind farm,offshore_wind,104,stage_3_evidenced,,2024-12-19,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100000920962,Yeosu Geum Odo Offshore wind farm,offshore_wind,152,stage_3_evidenced,,2026-06-30,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+G100001055596,Yeonggwang Hanbit offshore wind farm,offshore_wind,344,stage_3_evidenced,,2026-06-30,,,,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+GENCO:datagokr_ewp_renewables:row102,부산신호태양광,solar_utility,20,operational_verified,,,,,2013-03,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+GENCO:datagokr_ewp_renewables:row104,신안자라리태양광,solar_utility,24.2,operational_verified,,,,,2020-12,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+GENCO:datagokr_ewp_renewables:row112,태백가덕산풍력 1단계,onshore_wind,43.2,operational_verified,,,,,2020-11,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+GENCO:datagokr_ewp_renewables:row113,태백가덕산풍력 2단계,onshore_wind,21,operational_verified,,,,,2022-12,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+GENCO:datagokr_jejuenergy_plants:row1,동복북촌풍력발전단지,onshore_wind,30,operational_verified,,,,,2015,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates
+GENCO:datagokr_jejuenergy_plants:row2,가시리풍력발전단지,onshore_wind,15,operational_verified,,,,,2012,NA,NA,NA,,NA,delay computed only with month-precision original and actual dates

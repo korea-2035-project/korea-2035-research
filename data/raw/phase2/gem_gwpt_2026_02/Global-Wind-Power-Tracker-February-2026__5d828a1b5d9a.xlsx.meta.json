@@ -1,0 +1,11 @@
+{
+  "retrieval_method": "manual download by the user via GEM download form (HTTP 403 to automated client respected)",
+  "imported_from": "Global-Wind-Power-Tracker-February-2026.xlsx",
+  "retrieved_at_utc": "2026-11-09T19:58:20+00:00",
+  "about_sheet_text": "Global Wind Power Tracker - February 2026 Copyright © Global Energy Monitor. Distributed under a Creative Commons Attribution 4.0 International License. Recommended Citation: \"Global Energy Monitor, Global Wind Power Tracker, February 2026 release\" (See the CC license for attribution requirements if sharing or adapting the data set.) Contact: Janna E. Smith, Project Manager, Global Wind Power tracker (GWPT), Global Energy Monitor - janna.smith@globalenergymonitor.org Methodology nan February 2026 Release Notes A new data field has been added to indicate when a project phase has associated stor",
+  "workbook_title": "Global Wind Power Tracker - February 2026",
+  "original_filename": "Global-Wind-Power-Tracker-February-2026.xlsx",
+  "archived_filename": "Global-Wind-Power-Tracker-February-2026__5d828a1b5d9a.xlsx",
+  "sha256": "5d828a1b5d9a2b862aa009c23639e05fb2b3e0ad14baf0c8c9b83cc115a43210",
+  "bytes": 4955207
+}

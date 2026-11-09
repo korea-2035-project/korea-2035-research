@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/168364/view",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T20:12:45+00:00",
+  "original_filename": "motie_pr_20231220_wind_auction.html",
+  "archived_filename": "motie_pr_20231220_wind_auction__52d59b5621ca.html",
+  "sha256": "52d59b5621ca79e58096ea7c5342795ac13f9593dc0c2f1fddab1eb51092e7ab",
+  "bytes": 126081
+}

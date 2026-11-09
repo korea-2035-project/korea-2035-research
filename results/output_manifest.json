@@ -1,9 +1,9 @@
 {
   "stages": {
     "process": {
-      "run_timestamp_utc": "2026-11-09T16:41:43+00:00",
+      "run_timestamp_utc": "2026-11-09T16:43:36+00:00",
       "producing_script": "src/korea2035/cli.py process",
-      "git_revision": "no-commit",
+      "git_revision": "8c2ad967cfcadb494707996dfcf87c1d989d5a52+dirty",
       "python": "3.11.13",
       "validation_status": "pending validation",
       "inputs": [
@@ -68,9 +68,9 @@
       ]
     },
     "windows": {
-      "run_timestamp_utc": "2026-11-09T16:41:47+00:00",
+      "run_timestamp_utc": "2026-11-09T16:43:41+00:00",
       "producing_script": "src/korea2035/cli.py windows",
-      "git_revision": "no-commit",
+      "git_revision": "8c2ad967cfcadb494707996dfcf87c1d989d5a52+dirty",
       "python": "3.11.13",
       "validation_status": "derived from validated baseline",
       "inputs": [
@@ -91,9 +91,9 @@
       ]
     },
     "figures": {
-      "run_timestamp_utc": "2026-11-09T16:41:51+00:00",
+      "run_timestamp_utc": "2026-11-09T16:43:46+00:00",
       "producing_script": "src/korea2035/figures.py",
-      "git_revision": "no-commit",
+      "git_revision": "8c2ad967cfcadb494707996dfcf87c1d989d5a52+dirty",
       "python": "3.11.13",
       "validation_status": "observed data only",
       "inputs": [
@@ -150,9 +150,9 @@
       ]
     },
     "validate": {
-      "run_timestamp_utc": "2026-11-09T16:42:52+00:00",
+      "run_timestamp_utc": "2026-11-09T16:44:02+00:00",
       "producing_script": "src/korea2035/validation",
-      "git_revision": "no-commit",
+      "git_revision": "8c2ad967cfcadb494707996dfcf87c1d989d5a52+dirty",
       "python": "3.11.13",
       "validation_status": "PARTIAL",
       "inputs": [
@@ -176,7 +176,7 @@
       "outputs": [
         {
           "path": "results/validation_report.md",
-          "sha256": "901390098c2bae0df806dd511eb0f31f2013212b32a58199ebefc5797bf8e286"
+          "sha256": "ed82a738a4875ca3769861c0b45b0a3315b2c41a1e25af7b7417b3c4132413c4"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # Phase 1 validation report
 
-_Generated 2026-11-09T16:42:52+00:00 · git no-commit_
+_Generated 2026-11-09T16:44:02+00:00 · git 8c2ad967cfcadb494707996dfcf87c1d989d5a52+dirty_
 
 ## Readiness: **PARTIAL — official data retrieval outstanding**
 
@@ -123,8 +123,9 @@ KPX coverage note: EPSIS tables 060102 (generation by energy) and 020702 (capaci
 
 ```
 .................................                                        [100%]
-33 passed in 12.25s
+33 passed in 14.03s
 (exit code 0)
+
 ```
 
 ## 9. Unresolved issues

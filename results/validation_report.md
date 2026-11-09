@@ -1,6 +1,6 @@
 # Phase 1 validation report
 
-_Generated 2026-11-09T18:35:05+00:00 · git 75ee9c7342253d04897075b172278a3792865f5c+dirty_
+_Generated 2026-11-09T19:16:38+00:00 · git 9b818fbed82c90ab1051d783ac98049afea15877_
 
 ## Readiness: **READY WITH OPEN DISCREPANCIES**
 
@@ -10,7 +10,7 @@ _Generated 2026-11-09T18:35:05+00:00 · git 75ee9c7342253d04897075b172278a379286
 | Integrity checks | 35 pass · 2 warn · 0 fail |
 | Open cross-source / data-quality issues (`config/study.yaml: open_issues`) | 2 |
 
-- open issue ember_2025_solar_generation: Ember 2025 solar generation possibly provisional
+- open issue ember_2025_solar_generation: Ember 2025 solar generation growth inconsistent with IRENA capacity growth
 - open issue bioenergy_ember_vs_kpx: Ember bioenergy generation 33-54% above KPX (2018-2025)
 - negative_net_capacity_changes: 55 flagged for source review: Bioenergy 2003 (-0.009 GW), Bioenergy 2007 (-0.005 GW), Bioenergy 2013 (-0.005 GW), Bioenergy 2021 (-0.897 GW), Renewable energy 2004 (-0.001 GW), Wind energy 2004 (-0.007 GW), Gas biofuels 2013 (-0.009 GW), Gas biofuels 2015 (-0.008 GW), Gas biofuels 2019 (-0.001 GW), Gas biofuels products 2013 (-0.009 GW), Gas biofuels products 2015 (-0.008 GW), Gas biofuels products 2019 (-0.001 GW), Liquid biofuels 2016 (-0.001 GW), Liquid biofuels 2017 (-0.001 GW), Liquid biofuels 2018 (-0.011 GW), Liquid biofuels 2020 (-0.070 GW), Liquid biofuels 2021 (-0.464 GW), Other gas biofuels products 2013 (-0.009
 - capacity_factor_screen: 4 indicative CF rows outside plausibility screen: wind 2001, wind 2002, wind 2003, wind 2005
@@ -19,7 +19,7 @@ Successful retrieval does **not** by itself make the dataset validated: open iss
 
 ### Open issues
 
-- **ember_2025_solar_generation** — Ember 2025 solar generation possibly provisional. Ember KOR solar generation grows only ~1% in 2025 while IRENA reports +3.7 GW (+13.7%) of solar capacity; Ember and KPX 2025 solar agree although KPX is 12-19% below Ember in 2018-2024. Re-check against the next Ember release before using 2025 solar in Phase 2.
+- **ember_2025_solar_generation** — Ember 2025 solar generation growth inconsistent with IRENA capacity growth. Ember 2025 solar generation growth (~1%) inconsistent with IRENA capacity growth (+13.7%, +3.7 GW); cause not established. Ember and KPX 2025 solar agree although KPX is 12-19% below Ember in 2018-2024. No independent evidence currently shows the 2025 value to be provisional; documented as a research limitation and re-checked against later releases.
 - **bioenergy_ember_vs_kpx** — Ember bioenergy generation 33-54% above KPX (2018-2025). Likely differing treatment of co-firing, waste, by-product gas or self-generation; requires review of Ember's KOR bioenergy methodology. Bioenergy enters the renewable share.
 
 ## 1. Retrieval outcome per source
@@ -192,15 +192,15 @@ Ember generation ÷ primary capacity. End-of-year = G·1000/(C_t·h); average = 
 ## 8. Automated tests
 
 ```
-...................................................                      [100%]
-51 passed in 17.18s
+....................................................                     [100%]
+52 passed in 13.93s
 (exit code 0)
 
 ```
 
 ## 9. Unresolved issues
 
-1. [ember_2025_solar_generation] Ember 2025 solar generation possibly provisional: Ember KOR solar generation grows only ~1% in 2025 while IRENA reports +3.7 GW (+13.7%) of solar capacity; Ember and KPX 2025 solar agree although KPX is 12-19% below Ember in 2018-2024. Re-check against the next Ember release before using 2025 solar in Phase 2.
+1. [ember_2025_solar_generation] Ember 2025 solar generation growth inconsistent with IRENA capacity growth: Ember 2025 solar generation growth (~1%) inconsistent with IRENA capacity growth (+13.7%, +3.7 GW); cause not established. Ember and KPX 2025 solar agree although KPX is 12-19% below Ember in 2018-2024. No independent evidence currently shows the 2025 value to be provisional; documented as a research limitation and re-checked against later releases.
 2. [bioenergy_ember_vs_kpx] Ember bioenergy generation 33-54% above KPX (2018-2025): Likely differing treatment of co-firing, waste, by-product gas or self-generation; requires review of Ember's KOR bioenergy methodology. Bioenergy enters the renewable share.
 3. Material Ember/KPX/IRENA difference for generation_twh [bioenergy] in 2018–2025 (n=8, mean -44.0%): definitions/scope need review (see explanation column).
 4. Material Ember/KPX/IRENA difference for generation_twh [solar] in 2018–2024 (n=7, mean -14.0%): definitions/scope need review (see explanation column).

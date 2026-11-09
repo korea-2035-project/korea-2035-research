@@ -1,9 +1,10 @@
 {
   "stages": {
     "process": {
-      "run_timestamp_utc": "2026-11-09T18:34:33+00:00",
+      "run_timestamp_utc": "2026-11-09T19:16:17+00:00",
       "producing_script": "src/korea2035/cli.py process",
-      "git_revision": "75ee9c7342253d04897075b172278a3792865f5c+dirty",
+      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
+      "git_dirty_paths": [],
       "python": "3.11.13",
       "validation_status": "pending validation",
       "inputs": [
@@ -84,9 +85,10 @@
       ]
     },
     "windows": {
-      "run_timestamp_utc": "2026-11-09T18:34:36+00:00",
+      "run_timestamp_utc": "2026-11-09T19:16:19+00:00",
       "producing_script": "src/korea2035/cli.py windows",
-      "git_revision": "75ee9c7342253d04897075b172278a3792865f5c+dirty",
+      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
+      "git_dirty_paths": [],
       "python": "3.11.13",
       "validation_status": "derived from validated baseline",
       "inputs": [
@@ -107,9 +109,10 @@
       ]
     },
     "figures": {
-      "run_timestamp_utc": "2026-11-09T18:34:41+00:00",
+      "run_timestamp_utc": "2026-11-09T19:16:23+00:00",
       "producing_script": "src/korea2035/figures.py",
-      "git_revision": "75ee9c7342253d04897075b172278a3792865f5c+dirty",
+      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
+      "git_dirty_paths": [],
       "python": "3.11.13",
       "validation_status": "observed data only",
       "inputs": [
@@ -166,9 +169,10 @@
       ]
     },
     "validate": {
-      "run_timestamp_utc": "2026-11-09T18:35:05+00:00",
+      "run_timestamp_utc": "2026-11-09T19:16:39+00:00",
       "producing_script": "src/korea2035/validation",
-      "git_revision": "75ee9c7342253d04897075b172278a3792865f5c+dirty",
+      "git_revision": "9b818fbed82c90ab1051d783ac98049afea15877",
+      "git_dirty_paths": [],
       "python": "3.11.13",
       "validation_status": "READY WITH OPEN DISCREPANCIES",
       "inputs": [
@@ -192,7 +196,7 @@
       "outputs": [
         {
           "path": "results/validation_report.md",
-          "sha256": "7acba03ba3d5a27d5d96d255705187db723b21c0b527d92197dd8831c429be09"
+          "sha256": "1902c2c2ce99825f63463e8d6d2f2aa7992cdbe507d0814c2600c5036c2b194d"
         }
       ]
     }

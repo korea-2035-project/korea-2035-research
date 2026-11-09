@@ -1,0 +1,49 @@
+# Central study configuration. All year boundaries and output names are defined here.
+country: KOR
+country_name: South Korea
+
+historical_analysis:
+  start_year: 2000
+  end_year: 2025
+  retrieve_prior_year_for_growth: true
+  retrieve_earlier_data_if_available: true
+  analysis_windows:
+    long_term: [2000, 2025]
+    recent: [2010, 2025]
+    current: [2020, 2025]
+  allow_missing_data: true
+  allow_automatic_interpolation: false
+  prohibit_partial_year_as_annual: true
+  # The last completed calendar year at the time of this build (Nov 2026).
+  last_complete_year: 2025
+
+policy_reference:
+  renewable_share_target_pct: 30
+  target_year: 2035
+  label: "30% renewable generation target (2035) - policy reference, not a projection"
+
+outputs:
+  generation: data/processed/korea_generation_2000_2025.csv
+  generation_totals_audit: results/tables/generation_totals_audit.csv
+  capacity: data/processed/korea_capacity_2000_2025.csv
+  baseline: data/processed/korea_historical_baseline_2000_2025.csv
+  discrepancies: data/processed/cross_source_discrepancies.csv
+  pre2000_generation: data/supplemental_pre2000/ember_generation_pre2000.csv
+  pre2000_capacity: data/supplemental_pre2000/capacity_pre2000.csv
+  window_comparison: results/window_comparison.csv
+  trend_regression: results/tables/trend_regression.csv
+  validation_report: results/validation_report.md
+  output_manifest: results/output_manifest.json
+  download_status: results/download_status.json
+  sources_register: data/sources.csv
+
+figures:
+  directory: results/figures
+  dpi: 300
+  formats: [png, svg]
+  names:
+    total_vs_renewable: fig1_total_vs_renewable_generation
+    renewable_share: fig2_renewable_generation_share
+    solar_wind_capacity: fig3_solar_wind_capacity
+    net_additions: fig4_solar_wind_net_additions
+    window_comparison: fig5_window_comparison

@@ -1,0 +1,12 @@
+{
+  "url": "https://epsis.kpx.or.kr/epsisnew/selectEkgeGepGesGrid.do?locale=eng&menuId=060102",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "retrieved_at_utc": "2026-11-09T14:33:10+00:00",
+  "menu_id": "060102",
+  "note": "Official EPSIS page HTML stored unmodified; table data are embedded in page script.",
+  "original_filename": "kpx_060102_generation_by_energy.html",
+  "archived_filename": "kpx_060102_generation_by_energy__0b33b5ec30e1.html",
+  "sha256": "0b33b5ec30e1a9024d977f5b04dc5ede1bdb5f79d07fb6d7feb8838a8de23507",
+  "bytes": 729256
+}

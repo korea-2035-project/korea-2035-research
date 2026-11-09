@@ -1,0 +1,12 @@
+{
+  "url": "https://epsis.kpx.or.kr/epsisnew/selectEkgeGepTotChart.do?locale=eng&menuId=060101",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "retrieved_at_utc": "2026-11-09T14:33:11+00:00",
+  "menu_id": "060101",
+  "note": "Official EPSIS page HTML stored unmodified; table data are embedded in page script.",
+  "original_filename": "kpx_060101_generation_by_source.html",
+  "archived_filename": "kpx_060101_generation_by_source__e67665b3e911.html",
+  "sha256": "e67665b3e9110d09a289c7ac845f9eb8d9fd7ea6784dfdc81f2483e0ac356587",
+  "bytes": 227374
+}

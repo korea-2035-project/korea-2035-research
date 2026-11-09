@@ -1,0 +1,134 @@
+# Publisher-specific original labels -> standard categories.
+# Original labels are always preserved in outputs; this file only adds a harmonised label.
+# renewable: whether the category counts toward the GENERATION-BASED renewable share
+#            (the 30% policy metric). Nuclear is non-renewable. Pumped storage is excluded.
+# aggregate: true for publisher totals/subtotals that must NOT be summed with components.
+
+standard_categories:
+  solar:              {renewable: true}
+  onshore_wind:       {renewable: true}
+  offshore_wind:      {renewable: true}
+  wind_unspecified:   {renewable: true}
+  hydro:              {renewable: true}
+  bioenergy:          {renewable: true}
+  geothermal:         {renewable: true}
+  other_renewables:   {renewable: true}
+  nuclear:            {renewable: false}
+  coal:               {renewable: false}
+  gas:                {renewable: false}
+  oil:                {renewable: false}
+  other_fossil:       {renewable: false}
+  other_nonrenewable: {renewable: false}
+  unclassified:       {renewable: false}
+
+# Baseline column groups (which standard categories roll up into each baseline column).
+baseline_groups:
+  solar: [solar]
+  wind: [onshore_wind, offshore_wind, wind_unspecified]
+  hydro: [hydro]
+  bioenergy: [bioenergy]
+  other_renewables: [geothermal, other_renewables]
+
+ember:
+  # 'Electricity source' values in the generation_yearly release.
+  components:
+    Solar: solar
+    Wind: wind_unspecified          # Ember does not split onshore/offshore; never split here.
+    Hydro: hydro                    # Ember hydro excludes pumped storage (verified vs KPX 2025, see methodology).
+    Bioenergy: bioenergy
+    Other Renewables: other_renewables   # not present for KOR in the 2026 release; mapped defensively
+    Nuclear: nuclear
+    Coal: coal
+    Gas: gas
+    Other Fossil: other_fossil
+  aggregates:
+    - Renewables
+    - Total Generation
+    - Fossil
+    - Clean
+    - Wind and Solar
+    - Hydro, Bioenergy and Other Renewables
+  non_generation:
+    - Demand
+    - Net Imports
+
+irena:
+  # Technology labels as published in IRENASTAT (matching is case-insensitive).
+  # Leaf technologies only; parent aggregates are listed separately and preferred when present.
+  components:
+    Solar photovoltaic: solar
+    Concentrated solar power: solar
+    Solar thermal energy: solar
+    Onshore wind energy: onshore_wind
+    Offshore wind energy: offshore_wind
+    Renewable hydropower: hydro
+    Mixed Hydro Plants: hydro
+    Marine energy: other_renewables
+    Solid biofuels: bioenergy
+    Liquid biofuels: bioenergy
+    Biogas: bioenergy
+    Renewable municipal waste: bioenergy
+    Bagasse: bioenergy
+    Other solid biofuels: bioenergy
+    Geothermal energy: geothermal
+  # Finer splits of a component above; never summed with their parent.
+  subcomponents:
+    - On-grid Solar photovoltaic
+    - Off-grid Solar photovoltaic
+  excluded:
+    Pumped storage: other_nonrenewable   # storage, not renewable generation capacity
+  aggregates:
+    - Total renewable energy
+    - Solar energy
+    - Wind energy
+    - Hydropower
+    - Hydropower (excl. Pumped Storage)
+    - Bioenergy
+    - Total non-renewable energy
+    - Total
+  # Publisher aggregate used for a baseline column when present (else sum of components).
+  preferred_aggregates:
+    solar: Solar energy
+    wind: Wind energy
+    bioenergy: Bioenergy
+    total_renewable: Total renewable energy
+
+kpx:
+  # Row labels ('genName', Korean) in EPSIS tables 060102 and 020702.
+  # Normalisation: whitespace removed and trailing English text stripped before lookup
+  # (e.g. '총      계' -> '총계', '풍력Wind' -> '풍력'); originals retained in outputs.
+  rows:
+    수력:           {category: hydro, label_en: "Hydro Power", note: "Conventional hydro (general + small hydro); pumped storage is a separate row"}
+    양수:           {category: other_nonrenewable, label_en: "Pumped-Storage", note: "Storage; excluded from renewable generation"}
+    무연탄:         {category: coal, label_en: "Anthracite coal"}
+    유연탄:         {category: coal, label_en: "Bituminous coal"}
+    유류:           {category: oil, label_en: "Oil"}
+    LNG:            {category: gas, label_en: "LNG"}
+    원자력:         {category: nuclear, label_en: "Nuclear"}
+    태양에너지:     {category: solar, label_en: "Solar Power"}
+    풍력:           {category: wind_unspecified, label_en: "Wind Power", note: "KPX does not split onshore/offshore in this table"}
+    해양에너지:     {category: other_renewables, label_en: "Marine Energy"}
+    바이오에너지:   {category: bioenergy, label_en: "Bio Energy"}
+    폐기물에너지:   {category: other_nonrenewable, label_en: "Waste Energy", note: "REVIEW: Korean 'new & renewable' law includes waste; much is non-biogenic. Excluded from renewables (conservative); reported separately."}
+    매립가스:       {category: bioenergy, label_en: "Landfill Gas", note: "Biogenic gas; counted as bioenergy"}
+    부생가스:       {category: other_fossil, label_en: "Off-Gas", note: "By-product (steel-works) gas; fossil-derived"}
+    연료전지:       {category: other_nonrenewable, label_en: "Fuel Cell", note: "'New energy' under Korean law, mostly natural-gas reformed hydrogen; not renewable"}
+    석탄액화가스:   {category: other_fossil, label_en: "IGCC", note: "Coal gasification; 'new energy' under Korean law; fossil"}
+    신재생(기타):   {category: unclassified, label_en: "New&Renewable (Others)", note: "Unspecified; not counted as renewable"}
+    기타:           {category: unclassified, label_en: "Others"}
+    집단(신재생):   {category: unclassified, label_en: "Group Energy (Renewables)", note: "District/group energy renewable portion; ambiguous"}
+    신재생계:       {category: aggregate, label_en: "New&Renewable Total", note: "AGGREGATE of Korean 'new & renewable' (includes fuel cells, IGCC, waste)"}
+    소계:           {category: aggregate, label_en: "Sub Total"}
+    총계:           {category: aggregate, label_en: "Total"}
+  # Column used as the per-row total in by-energy tables.
+  row_total_column:
+    generation_by_energy: c17      # 'Total' (utility generation)
+    capacity_by_energy: c17        # 'Total'
+  # 060101 (one row per year) columns used for comparison.
+  generation_by_source_columns:
+    nuclear: c14
+    new_and_renewable_aggregate: c16
+    utilities_total: c17
+    total_utilities_plus_purchased: c21
+    total_utilities_plus_nonutility_common_use: c22
+    pumped_storage: c2

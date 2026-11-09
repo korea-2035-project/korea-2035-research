@@ -1,0 +1,7 @@
+"SYNTHETIC_TEST_ONLY Electricity statistics by Country/area, Technology, Data Type, Grid connection and Year"
+"Country/area","Technology","Data Type","Grid connection","1999","2000","2001"
+"Republic of Korea (the)","Solar photovoltaic","Electricity Installed Capacity (MW)","All","100","150",".."
+"Republic of Korea (the)","Onshore wind energy","Electricity Installed Capacity (MW)","All","50","40","60"
+"Republic of Korea (the)","Pumped storage","Electricity Installed Capacity (MW)","All","1000","1000","1000"
+"Republic of Korea (the)","Solar photovoltaic","Electricity Generation (GWh)","All","9","9","9"
+"Synthetica","Solar photovoltaic","Electricity Installed Capacity (MW)","All","999","999","999"

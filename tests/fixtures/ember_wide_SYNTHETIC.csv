@@ -1,0 +1,29 @@
+Area,ISO 3 code,Year,Area type,Electricity source,Is aggregated source,Generation (TWh),Generation YoY change (TWh),Generation YoY change (%),Share of generation (%),Share of generation YoY change (% points),Capacity (GW),Emissions (MtCO2e),Continent
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Solar,False,1.0,,,1.0,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Wind,False,1.0,,,1.0,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Hydro,False,8.0,,,8.0,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Nuclear,False,40.0,,,40.0,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Coal,False,50.0,,,50.0,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Renewables,True,10.0,,,10.0,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Total generation,True,100.0,,,100.0,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,1999,Country or economy,Demand,True,100.0,,,,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Solar,False,2.0,,,2.0,,1.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Wind,False,2.0,,,2.0,,2.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Hydro,False,8.0,,,8.0,,4.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Bioenergy,False,0.0,,,0.0,,0.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Nuclear,False,38.0,,,38.0,,10.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Coal,False,50.0,,,50.0,,20.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Renewables,True,12.0,,,12.0,,7.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Total generation,True,100.0,,,100.0,,37.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2000,Country or economy,Demand,True,100.0,,,,,,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Solar,False,4.0,,,2.0,,3.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Wind,False,4.0,,,2.0,,1.5,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Hydro,False,8.0,,,4.0,,4.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Bioenergy,False,4.0,,,2.0,,0.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Nuclear,False,80.0,,,40.0,,10.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Coal,False,100.0,,,50.0,,20.0,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Renewables,True,20.0,,,10.0,,8.5,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Total generation,True,200.0,,,100.0,,38.5,0,Asia
+SYNTHETIC_TEST_ONLY,KOR,2001,Country or economy,Demand,True,200.0,,,,,,0,Asia
+SYNTHETIC_OTHER,XXX,2000,Country or economy,Solar,False,999.0,,,99.0,,99.0,0,Asia
+SYNTHETIC_OTHER,XXX,2000,Country or economy,Total generation,True,999.0,,,100.0,,99.0,0,Asia

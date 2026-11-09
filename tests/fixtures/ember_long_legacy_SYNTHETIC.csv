@@ -1,0 +1,7 @@
+Area,Country code,Year,Category,Subcategory,Variable,Unit,Value
+SYNTHETIC_TEST_ONLY,KOR,2000,Electricity generation,Fuel,Solar,TWh,2.0
+SYNTHETIC_TEST_ONLY,KOR,2000,Electricity generation,Fuel,Solar,%,2.0
+SYNTHETIC_TEST_ONLY,KOR,2000,Electricity generation,Fuel,Nuclear,TWh,98.0
+SYNTHETIC_TEST_ONLY,KOR,2000,Electricity generation,Aggregate fuel,Renewables,TWh,2.0
+SYNTHETIC_TEST_ONLY,KOR,2000,Electricity generation,Total,Total Generation,TWh,100.0
+SYNTHETIC_TEST_ONLY,KOR,2000,Capacity,Fuel,Solar,GW,1.0

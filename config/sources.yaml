@@ -1,0 +1,91 @@
+# Source settings. URLs below were verified by inspection on 2026-11-09.
+http:
+  user_agent: "korea2035-research/0.1 (UCL MSc academic research; python-requests)"
+  timeout_seconds: 90
+  retries: 3
+  backoff_seconds: 5
+  throttle_seconds: 2
+
+ember:
+  source_id: ember_yearly_electricity
+  publisher: Ember
+  dataset_title: "Yearly electricity data (global release, generation_yearly)"
+  landing_page: https://ember-energy.org/data/yearly-electricity-data/
+  # Discovered at runtime from the landing page; this is the verified fallback.
+  download_url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv
+  link_regex: 'https://files\.ember-energy\.org/[^"''\s]*release_generation_yearly_global\.csv'
+  raw_dir: data/raw/ember
+  file_format: CSV
+  licence: CC-BY-4.0
+  redistribution_status: "Permitted with attribution (CC-BY-4.0); raw file kept local because of size"
+  geographic_coverage: "Global file; filtered to ISO3 KOR (South Korea)"
+  units: "TWh (generation); GW (capacity); % (shares)"
+  country_iso3: KOR
+  # Schema verified 2026-11-09 (wide 'generation_yearly' format).
+  expected_columns:
+    - Area
+    - ISO 3 code
+    - Year
+    - Area type
+    - Electricity source
+    - Is aggregated source
+    - Generation (TWh)
+    - Share of generation (%)
+    - Capacity (GW)
+
+irena:
+  source_id: irena_irenastat_capacity
+  publisher: International Renewable Energy Agency (IRENA)
+  dataset_title: "IRENASTAT Online Data Query Tool - Electricity statistics (installed capacity)"
+  landing_page: https://www.irena.org/Data/Downloads/IRENASTAT
+  pxweb_portal: https://pxweb.irena.org/
+  pxweb_api_base: https://pxweb.irena.org/api/v1/en/IRENASTAT
+  connect_timeout_seconds: 20   # routine runs: single short probe; --refresh: full retry policy
+  raw_dir: data/raw/irena
+  # Runtime discovery hints (matched case-insensitively against PxWeb metadata text).
+  table_text_must_contain: ["capacity"]
+  country_value_patterns: ["korea, republic", "republic of korea", "korea rep", "^kor$"]
+  metric_value_patterns: ["installed capacity"]
+  expected_unit: MW
+  licence: "IRENA terms of use (attribution required) - redistribution of raw extract not yet verified"
+  redistribution_status: "Unverified - keep local"
+  geographic_coverage: "Republic of Korea"
+  units: MW
+  manual_import_dir: data/raw/irena
+
+kpx:
+  source_id_prefix: kpx_epsis
+  publisher: Korea Power Exchange (KPX), Electric Power Statistics Information System (EPSIS)
+  landing_page: https://epsis.kpx.or.kr/
+  raw_dir: data/raw/kpx/original_exports
+  licence: "EPSIS terms of use - redistribution not yet verified"
+  redistribution_status: "Unverified - keep local"
+  geographic_coverage: "Republic of Korea (utility/business-use plants; see table notes)"
+  tables:
+    generation_by_energy:
+      source_id: kpx_epsis_060102
+      menu_id: "060102"
+      dataset_title: "Generation by energy source (Electricity generation > by Energy, annual)"
+      url: "https://epsis.kpx.or.kr/epsisnew/selectEkgeGepGesGrid.do?locale=eng&menuId=060102"
+      output: data/raw/kpx/kpx_generation_by_energy_2000_2025.csv
+      unit: GWh
+      layout: year_blocks_by_label
+      scope_note: "Utility (business-use) generation only; self-generation (자가용) excluded per page note. Co-fired renewable generation separated. Source: KEPCO Statistics of Electric Power in Korea (I. Generation)."
+    generation_by_source:
+      source_id: kpx_epsis_060101
+      menu_id: "060101"
+      dataset_title: "Generation by generation source/plant type (Electricity generation > total, annual)"
+      url: "https://epsis.kpx.or.kr/epsisnew/selectEkgeGepTotChart.do?locale=eng&menuId=060101"
+      output: data/raw/kpx/kpx_generation_by_source_2000_2025.csv
+      unit: MWh
+      layout: one_row_per_year
+      scope_note: "Columns by plant type; includes non-utility 'in common use' purchased power and self-consumption columns and two total-generation definitions."
+    capacity_by_energy:
+      source_id: kpx_epsis_020702
+      menu_id: "020702"
+      dataset_title: "Installed generating capacity by energy source (Power facilities, annual)"
+      url: "https://epsis.kpx.or.kr/epsisnew/selectEkfaFclFesGrid.do?locale=eng&menuId=020702"
+      output: data/raw/kpx/kpx_capacity_by_energy_2000_2025.csv
+      unit: MW
+      layout: year_blocks_by_label
+      scope_note: "Utility (business-use) facilities only; self-generation excluded per page note. Source: KEPCO Statistics of Electric Power in Korea (II. Power facilities). End-of-period basis not stated on page."

@@ -1,0 +1,34 @@
+{
+  "recorded_at_utc": "2026-11-09T14:38:18+00:00",
+  "policy": "Read-only reference. Not modified, not re-cloned. No PyPSA install/optimisation in Phase 1.",
+  "repositories": [
+    {
+      "name": "PyPSA-KR",
+      "local_path_config_key": "model_repositories.PyPSA-KR",
+      "expected_upstream": "https://github.com/RogerKwak/PyPSA-KR",
+      "origin_remote": "https://github.com/RogerKwak/PyPSA-KR.git",
+      "head_commit": "5c20b27552475a042b2e31856d12323d77a8615e",
+      "head_commit_date": "2025-02-09T17:16:02+09:00",
+      "describe": "5c20b27",
+      "expected_tag": null,
+      "branch": "main",
+      "working_tree_status": [],
+      "remote_matches_expected": true
+    },
+    {
+      "name": "pypsa-earth",
+      "local_path_config_key": "model_repositories.pypsa-earth",
+      "expected_upstream": "https://github.com/pypsa-meets-earth/pypsa-earth",
+      "origin_remote": "https://github.com/pypsa-meets-earth/pypsa-earth.git",
+      "head_commit": "6f8aa806e306f6e987095df14cde7ea6f6873d00",
+      "head_commit_date": "2023-12-24T04:08:10+01:00",
+      "describe": "v0.3.0",
+      "expected_tag": "v0.3.0",
+      "branch": "HEAD",
+      "working_tree_status": [
+        "?? envs/environment.mac.yaml"
+      ],
+      "remote_matches_expected": true
+    }
+  ]
+}

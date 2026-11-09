@@ -1,0 +1,64 @@
+window,window_start,window_end,metric,unit,value,n_observations,n_expected,completeness_pct,first_observed_year,last_observed_year,start_value,end_value,notes
+long_term,2000,2025,renewable_share_pct__absolute_change,pp,9.03859653802,26,26,100,2000,2025,1.41542402468,10.4540205627,
+long_term,2000,2025,renewable_share_pct__average_annual_change,pp/yr,0.361543861521,26,26,100,2000,2025,1.41542402468,10.4540205627,endpoint-based: (end - start)/(end_year - start_year).
+long_term,2000,2025,renewable_generation_twh__absolute_change,TWh,61.523,26,26,100,2000,2025,4.111,65.634,
+long_term,2000,2025,renewable_generation_twh__average_annual_change,TWh/yr,2.46092,26,26,100,2000,2025,4.111,65.634,endpoint-based: (end - start)/(end_year - start_year).
+long_term,2000,2025,renewable_generation_twh__cagr,%/yr,11.719055609,26,26,100,2000,2025,4.111,65.634,
+long_term,2000,2025,total_generation_twh__absolute_change,TWh,337.392,26,26,100,2000,2025,290.443,627.835,
+long_term,2000,2025,total_generation_twh__average_annual_change,TWh/yr,13.49568,26,26,100,2000,2025,290.443,627.835,endpoint-based: (end - start)/(end_year - start_year).
+long_term,2000,2025,total_generation_twh__cagr,%/yr,3.13151185968,26,26,100,2000,2025,290.443,627.835,
+long_term,2000,2025,solar_capacity_gw__absolute_change,GW,30.35,26,26,100,2000,2025,0,30.35,
+long_term,2000,2025,solar_capacity_gw__average_annual_change,GW/yr,1.214,26,26,100,2000,2025,0,30.35,endpoint-based: (end - start)/(end_year - start_year).
+long_term,2000,2025,solar_capacity_gw__cagr,%/yr,,26,26,100,2000,2025,0,30.35,CAGR undefined (non-positive endpoint or <2 obs). 
+long_term,2000,2025,wind_capacity_gw__absolute_change,GW,2.44,26,26,100,2000,2025,0.01,2.45,
+long_term,2000,2025,wind_capacity_gw__average_annual_change,GW/yr,0.0976,26,26,100,2000,2025,0.01,2.45,endpoint-based: (end - start)/(end_year - start_year).
+long_term,2000,2025,wind_capacity_gw__cagr,%/yr,24.6139445241,26,26,100,2000,2025,0.01,2.45,
+long_term,2000,2025,total_renewable_capacity_gw__absolute_change,GW,35.73,26,26,100,2000,2025,1.61,37.34,
+long_term,2000,2025,total_renewable_capacity_gw__average_annual_change,GW/yr,1.4292,26,26,100,2000,2025,1.61,37.34,endpoint-based: (end - start)/(end_year - start_year).
+long_term,2000,2025,total_renewable_capacity_gw__cagr,%/yr,13.4002305491,26,26,100,2000,2025,1.61,37.34,
+long_term,2000,2025,solar_net_additions_gw__mean_annual,GW/yr,1.214,25,26,96.1538461538,2001,2025,,,mean of observed annual NET additions (not gross builds)
+long_term,2000,2025,wind_net_additions_gw__mean_annual,GW/yr,0.0976,25,26,96.1538461538,2001,2025,,,mean of observed annual NET additions (not gross builds)
+long_term,2000,2025,total_renewable_net_additions_gw__mean_annual,GW/yr,1.4292,25,26,96.1538461538,2001,2025,,,mean of observed annual NET additions (not gross builds)
+long_term,2000,2025,renewable_share_pct__ols_slope,pp/yr,0.384078210968,26,26,100,,,,,OLS on observed years; R2=0.783; DW=0.09; descriptive only
+recent,2010,2025,renewable_share_pct__absolute_change,pp,9.30459063146,16,16,100,2010,2025,1.14942993124,10.4540205627,
+recent,2010,2025,renewable_share_pct__average_annual_change,pp/yr,0.620306042097,16,16,100,2010,2025,1.14942993124,10.4540205627,endpoint-based: (end - start)/(end_year - start_year).
+recent,2010,2025,renewable_generation_twh__absolute_change,TWh,59.944,16,16,100,2010,2025,5.69,65.634,
+recent,2010,2025,renewable_generation_twh__average_annual_change,TWh/yr,3.99626666667,16,16,100,2010,2025,5.69,65.634,endpoint-based: (end - start)/(end_year - start_year).
+recent,2010,2025,renewable_generation_twh__cagr,%/yr,17.7066791314,16,16,100,2010,2025,5.69,65.634,
+recent,2010,2025,total_generation_twh__absolute_change,TWh,132.807,16,16,100,2010,2025,495.028,627.835,
+recent,2010,2025,total_generation_twh__average_annual_change,TWh/yr,8.8538,16,16,100,2010,2025,495.028,627.835,endpoint-based: (end - start)/(end_year - start_year).
+recent,2010,2025,total_generation_twh__cagr,%/yr,1.59703893908,16,16,100,2010,2025,495.028,627.835,
+recent,2010,2025,solar_capacity_gw__absolute_change,GW,29.7,16,16,100,2010,2025,0.65,30.35,
+recent,2010,2025,solar_capacity_gw__average_annual_change,GW/yr,1.98,16,16,100,2010,2025,0.65,30.35,endpoint-based: (end - start)/(end_year - start_year).
+recent,2010,2025,solar_capacity_gw__cagr,%/yr,29.2061014262,16,16,100,2010,2025,0.65,30.35,
+recent,2010,2025,wind_capacity_gw__absolute_change,GW,2.08,16,16,100,2010,2025,0.37,2.45,
+recent,2010,2025,wind_capacity_gw__average_annual_change,GW/yr,0.138666666667,16,16,100,2010,2025,0.37,2.45,endpoint-based: (end - start)/(end_year - start_year).
+recent,2010,2025,wind_capacity_gw__cagr,%/yr,13.4307901498,16,16,100,2010,2025,0.37,2.45,
+recent,2010,2025,total_renewable_capacity_gw__absolute_change,GW,34.56,16,16,100,2010,2025,2.78,37.34,
+recent,2010,2025,total_renewable_capacity_gw__average_annual_change,GW/yr,2.304,16,16,100,2010,2025,2.78,37.34,endpoint-based: (end - start)/(end_year - start_year).
+recent,2010,2025,total_renewable_capacity_gw__cagr,%/yr,18.907331955,16,16,100,2010,2025,2.78,37.34,
+recent,2010,2025,solar_net_additions_gw__mean_annual,GW/yr,1.864375,16,16,100,2010,2025,,,mean of observed annual NET additions (not gross builds)
+recent,2010,2025,wind_net_additions_gw__mean_annual,GW/yr,0.1325,16,16,100,2010,2025,,,mean of observed annual NET additions (not gross builds)
+recent,2010,2025,total_renewable_net_additions_gw__mean_annual,GW/yr,2.173125,16,16,100,2010,2025,,,mean of observed annual NET additions (not gross builds)
+recent,2010,2025,renewable_share_pct__ols_slope,pp/yr,0.699556730187,16,16,100,,,,,OLS on observed years; R2=0.961; DW=0.31; descriptive only
+current,2020,2025,renewable_share_pct__absolute_change,pp,3.45381956185,6,6,100,2020,2025,7.00020100085,10.4540205627,
+current,2020,2025,renewable_share_pct__average_annual_change,pp/yr,0.69076391237,6,6,100,2020,2025,7.00020100085,10.4540205627,endpoint-based: (end - start)/(end_year - start_year).
+current,2020,2025,renewable_generation_twh__absolute_change,TWh,25.235,6,6,100,2020,2025,40.399,65.634,
+current,2020,2025,renewable_generation_twh__average_annual_change,TWh/yr,5.047,6,6,100,2020,2025,40.399,65.634,endpoint-based: (end - start)/(end_year - start_year).
+current,2020,2025,renewable_generation_twh__cagr,%/yr,10.1924023802,6,6,100,2020,2025,40.399,65.634,
+current,2020,2025,total_generation_twh__absolute_change,TWh,50.723,6,6,100,2020,2025,577.112,627.835,
+current,2020,2025,total_generation_twh__average_annual_change,TWh/yr,10.1446,6,6,100,2020,2025,577.112,627.835,endpoint-based: (end - start)/(end_year - start_year).
+current,2020,2025,total_generation_twh__cagr,%/yr,1.69909391067,6,6,100,2020,2025,577.112,627.835,
+current,2020,2025,solar_capacity_gw__absolute_change,GW,15.59,6,6,100,2020,2025,14.76,30.35,
+current,2020,2025,solar_capacity_gw__average_annual_change,GW/yr,3.118,6,6,100,2020,2025,14.76,30.35,endpoint-based: (end - start)/(end_year - start_year).
+current,2020,2025,solar_capacity_gw__cagr,%/yr,15.5086392256,6,6,100,2020,2025,14.76,30.35,
+current,2020,2025,wind_capacity_gw__absolute_change,GW,0.8,6,6,100,2020,2025,1.65,2.45,
+current,2020,2025,wind_capacity_gw__average_annual_change,GW/yr,0.16,6,6,100,2020,2025,1.65,2.45,endpoint-based: (end - start)/(end_year - start_year).
+current,2020,2025,wind_capacity_gw__cagr,%/yr,8.22720131768,6,6,100,2020,2025,1.65,2.45,
+current,2020,2025,total_renewable_capacity_gw__absolute_change,GW,15.58,6,6,100,2020,2025,21.76,37.34,
+current,2020,2025,total_renewable_capacity_gw__average_annual_change,GW/yr,3.116,6,6,100,2020,2025,21.76,37.34,endpoint-based: (end - start)/(end_year - start_year).
+current,2020,2025,total_renewable_capacity_gw__cagr,%/yr,11.4045899662,6,6,100,2020,2025,21.76,37.34,
+current,2020,2025,solar_net_additions_gw__mean_annual,GW/yr,3.25,6,6,100,2020,2025,,,mean of observed annual NET additions (not gross builds)
+current,2020,2025,wind_net_additions_gw__mean_annual,GW/yr,0.16,6,6,100,2020,2025,,,mean of observed annual NET additions (not gross builds)
+current,2020,2025,total_renewable_net_additions_gw__mean_annual,GW/yr,3.34,6,6,100,2020,2025,,,mean of observed annual NET additions (not gross builds)
+current,2020,2025,renewable_share_pct__ols_slope,pp/yr,0.729290891286,6,6,100,,,,,OLS on observed years; R2=0.959; DW=1.84; descriptive only

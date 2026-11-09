@@ -1,0 +1,184 @@
+{
+  "stages": {
+    "process": {
+      "run_timestamp_utc": "2026-11-09T16:41:43+00:00",
+      "producing_script": "src/korea2035/cli.py process",
+      "git_revision": "no-commit",
+      "python": "3.11.13",
+      "validation_status": "pending validation",
+      "inputs": [
+        {
+          "path": "data/raw/ember/release_generation_yearly_global__08932763076f.csv",
+          "sha256": "08932763076fa781634371dd1b75d8156f76592710c7e984836ed56a663d5688"
+        },
+        {
+          "path": "data/raw/kpx/original_exports/kpx_020702_capacity_by_energy__64b66d0146d0.html",
+          "sha256": "64b66d0146d0db886c985e3a150f7d2693ee7c3c92d07d89874dda17618d5873"
+        },
+        {
+          "path": "data/raw/kpx/original_exports/kpx_060101_generation_by_source__e67665b3e911.html",
+          "sha256": "e67665b3e9110d09a289c7ac845f9eb8d9fd7ea6784dfdc81f2483e0ac356587"
+        },
+        {
+          "path": "data/raw/kpx/original_exports/kpx_060102_generation_by_energy__0b33b5ec30e1.html",
+          "sha256": "0b33b5ec30e1a9024d977f5b04dc5ede1bdb5f79d07fb6d7feb8838a8de23507"
+        },
+        {
+          "path": "data/raw/kpx/kpx_generation_by_energy_2000_2025.csv",
+          "sha256": "80cd989c6d6c828cf1f21be927fbf38196637de53af58ec4905974a2bd24187c"
+        },
+        {
+          "path": "data/raw/kpx/kpx_generation_by_source_2000_2025.csv",
+          "sha256": "18bf439823a49d0561f7b381b4199add8f36a877ec0b348ae6976eca3d1703b5"
+        },
+        {
+          "path": "data/raw/kpx/kpx_capacity_by_energy_2000_2025.csv",
+          "sha256": "4735cb21a4a25573e3c029b2e10f8ef9fbd7ac6ce5179b2a3ad0fd6e881ed5b1"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data/processed/korea_generation_2000_2025.csv",
+          "sha256": "2acba30780a97c20de077b746786c07c578db3d788fddae9352408b34811259c"
+        },
+        {
+          "path": "results/tables/generation_totals_audit.csv",
+          "sha256": "3111f903578a0cf80d97bc554ae4650fb45b20f08013552ac5e599e634cfc2e7"
+        },
+        {
+          "path": "data/supplemental_pre2000/ember_generation_pre2000.csv",
+          "sha256": "42ff54e31bd934e1732d4d4566848dd9b5a259ea54cf052266c423356a090064"
+        },
+        {
+          "path": "data/processed/korea_capacity_2000_2025.csv",
+          "sha256": "75d32ba5311d687915f483fee13db9dba824c1bb85f3ad8e6c0d232e6ca5bd05"
+        },
+        {
+          "path": "data/supplemental_pre2000/capacity_pre2000.csv",
+          "sha256": "0e8dd4d6e7c9516519c8cbbe277d2dced9adfd329049d7cfa606cb57c8bf7b21"
+        },
+        {
+          "path": "data/processed/korea_historical_baseline_2000_2025.csv",
+          "sha256": "78596c330f2f6d05ee0544d6d78499182a19726302dd6896f7c3feb96feb5ec3"
+        },
+        {
+          "path": "data/processed/cross_source_discrepancies.csv",
+          "sha256": "e779f241ff28d70db2d7b71eaeadc16903972b97998e94cb316488dce9c18336"
+        }
+      ]
+    },
+    "windows": {
+      "run_timestamp_utc": "2026-11-09T16:41:47+00:00",
+      "producing_script": "src/korea2035/cli.py windows",
+      "git_revision": "no-commit",
+      "python": "3.11.13",
+      "validation_status": "derived from validated baseline",
+      "inputs": [
+        {
+          "path": "data/processed/korea_historical_baseline_2000_2025.csv",
+          "sha256": "78596c330f2f6d05ee0544d6d78499182a19726302dd6896f7c3feb96feb5ec3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "results/window_comparison.csv",
+          "sha256": "7db5aa629ebd20f3c2417c6fcd5e8d5c6bb1338b907e92f127e7e52aa4793a9f"
+        },
+        {
+          "path": "results/tables/trend_regression.csv",
+          "sha256": "1548db232e640b416876932e87266df67dfe4da07c3440500272cb3b64f1dc7a"
+        }
+      ]
+    },
+    "figures": {
+      "run_timestamp_utc": "2026-11-09T16:41:51+00:00",
+      "producing_script": "src/korea2035/figures.py",
+      "git_revision": "no-commit",
+      "python": "3.11.13",
+      "validation_status": "observed data only",
+      "inputs": [
+        {
+          "path": "data/processed/korea_historical_baseline_2000_2025.csv",
+          "sha256": "78596c330f2f6d05ee0544d6d78499182a19726302dd6896f7c3feb96feb5ec3"
+        },
+        {
+          "path": "results/window_comparison.csv",
+          "sha256": "7db5aa629ebd20f3c2417c6fcd5e8d5c6bb1338b907e92f127e7e52aa4793a9f"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "results/figures/fig1_total_vs_renewable_generation.png",
+          "sha256": "704f15ae9dcd3207fab1245f143acceabc43610e7c4ea84915b5c6a354a474c0"
+        },
+        {
+          "path": "results/figures/fig1_total_vs_renewable_generation.svg",
+          "sha256": "5c97094ca626eade8f27c9fb6bd7e4781b373af0fce6b9c1e796e8c7451ff500"
+        },
+        {
+          "path": "results/figures/fig2_renewable_generation_share.png",
+          "sha256": "9ab118483fbdfce2dc36b73459ece44e43fda01e545fd0e8c748c44289825ec2"
+        },
+        {
+          "path": "results/figures/fig2_renewable_generation_share.svg",
+          "sha256": "f07e97c0f44b4cb424f7323ad5ea86aa7bfbb5cd2c1f72349fb7c40280bd4c4a"
+        },
+        {
+          "path": "results/figures/fig3_solar_wind_capacity.png",
+          "sha256": "ff23d85550ef65375826c089a79b9e57272b28b442227da1517fa52b7114d44a"
+        },
+        {
+          "path": "results/figures/fig3_solar_wind_capacity.svg",
+          "sha256": "bc5251a8eec78b7f9664af2c93e7bd0b5e567e7ce5e86e871e80d21e381277f4"
+        },
+        {
+          "path": "results/figures/fig4_solar_wind_net_additions.png",
+          "sha256": "5e64ed7c280668c7001409be65a438dc8cf40ba3222973fa800237304866809d"
+        },
+        {
+          "path": "results/figures/fig4_solar_wind_net_additions.svg",
+          "sha256": "8ca2e611ae1b4454288f3921343723def32b15a0c676691f20a02b719b475d05"
+        },
+        {
+          "path": "results/figures/fig5_window_comparison.png",
+          "sha256": "1b118c4e1a5c5d9a9fb34add3ee272508ff23d5e5dc2ce707244127d96a3e868"
+        },
+        {
+          "path": "results/figures/fig5_window_comparison.svg",
+          "sha256": "da757ba217e3dcf3810306d530328fe7633ec55b1c057f22f050ad11e4be83e6"
+        }
+      ]
+    },
+    "validate": {
+      "run_timestamp_utc": "2026-11-09T16:42:52+00:00",
+      "producing_script": "src/korea2035/validation",
+      "git_revision": "no-commit",
+      "python": "3.11.13",
+      "validation_status": "PARTIAL",
+      "inputs": [
+        {
+          "path": "data/processed/korea_generation_2000_2025.csv",
+          "sha256": "2acba30780a97c20de077b746786c07c578db3d788fddae9352408b34811259c"
+        },
+        {
+          "path": "data/processed/korea_capacity_2000_2025.csv",
+          "sha256": "75d32ba5311d687915f483fee13db9dba824c1bb85f3ad8e6c0d232e6ca5bd05"
+        },
+        {
+          "path": "data/processed/korea_historical_baseline_2000_2025.csv",
+          "sha256": "78596c330f2f6d05ee0544d6d78499182a19726302dd6896f7c3feb96feb5ec3"
+        },
+        {
+          "path": "data/processed/cross_source_discrepancies.csv",
+          "sha256": "e779f241ff28d70db2d7b71eaeadc16903972b97998e94cb316488dce9c18336"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "results/validation_report.md",
+          "sha256": "901390098c2bae0df806dd511eb0f31f2013212b32a58199ebefc5797bf8e286"
+        }
+      ]
+    }
+  }
+}

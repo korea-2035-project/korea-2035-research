@@ -1,0 +1,12 @@
+{
+  "url": "https://epsis.kpx.or.kr/epsisnew/selectEkfaFclFesGrid.do?locale=eng&menuId=020702",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "retrieved_at_utc": "2026-11-09T14:33:11+00:00",
+  "menu_id": "020702",
+  "note": "Official EPSIS page HTML stored unmodified; table data are embedded in page script.",
+  "original_filename": "kpx_020702_capacity_by_energy.html",
+  "archived_filename": "kpx_020702_capacity_by_energy__64b66d0146d0.html",
+  "sha256": "64b66d0146d0db886c985e3a150f7d2693ee7c3c92d07d89874dda17618d5873",
+  "bytes": 599846
+}

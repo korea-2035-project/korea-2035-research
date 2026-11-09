@@ -1,0 +1,37 @@
+# --- Python / environments ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+build/
+dist/
+
+# --- Credentials / private machine configuration ---
+*.pem
+*.key
+secrets*
+config/local.yaml
+
+# --- Publisher original files: kept LOCAL for audit, not in Git history ---
+# Ember is CC-BY-4.0 but the global CSV is ~16 MB; it is excluded as a large artefact.
+# IRENA and KPX redistribution rights are not yet verified -> excluded until confirmed.
+data/raw/ember/*
+!data/raw/ember/.gitkeep
+!data/raw/ember/*.meta.json
+data/raw/irena/*
+!data/raw/irena/.gitkeep
+!data/raw/irena/*.meta.json
+data/raw/kpx/original_exports/*
+!data/raw/kpx/original_exports/.gitkeep
+!data/raw/kpx/original_exports/*.meta.json
+# KPX consolidated CSVs are derived from KPX originals (redistribution unverified)
+data/raw/kpx/*.csv
+
+# --- OS ---
+.DS_Store
+# KPX-derived pre-2000 supplement (redistribution unverified)
+data/supplemental_pre2000/kpx_*

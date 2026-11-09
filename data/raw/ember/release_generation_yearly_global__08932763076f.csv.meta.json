@@ -1,0 +1,15 @@
+{
+  "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+  "discovery": "discovered",
+  "http_status": 200,
+  "content_type": "text/csv;charset=utf-8",
+  "last_modified": "Tue, 03 Nov 2026 19:06:27 GMT",
+  "etag": "\"6e372c1233bd953975ed5adb88cb9d6a\"",
+  "retrieved_at_utc": "2026-11-09T14:29:08+00:00",
+  "schema": "wide_generation_yearly",
+  "note": "Body stored exactly as delivered after HTTP transfer decoding (gzip transport).",
+  "original_filename": "release_generation_yearly_global.csv",
+  "archived_filename": "release_generation_yearly_global__08932763076f.csv",
+  "sha256": "08932763076fa781634371dd1b75d8156f76592710c7e984836ed56a663d5688",
+  "bytes": 16120810
+}

@@ -1,0 +1,27 @@
+<html><!-- SYNTHETIC_TEST_ONLY: imitates EPSIS page structure, invented numbers -->
+<script>
+var layout = '<DataGridColumn dataField="genName" headerText="Classification"/>\
+<DataGridColumnGroup headerText="Hydro">\
+ <DataGridColumn dataField="c1" headerText="General" formatter="{numfmt}"/>\
+ <DataGridColumn dataField="c2" headerText="Pumped-Storage" formatter="{numfmt}"/>\
+</DataGridColumnGroup>\
+<DataGridColumn dataField="c13" headerText="Nuclear" formatter="{numfmt}"/>\
+<DataGridColumn dataField="c17" headerText="Total" formatter="{numfmt}"/>';
+if($("#srchDate option:selected").val()=="2019"){
+  idx = "1"; genName = "총      계";
+  if("총      계"=="양수") genName="Pumped-Storage";
+  c1 = "10"; c2 = "5"; c13 = "100"; c17 = "1,115";
+  gridData.push({"idx":idx,"genName":genName,"c1":c1,"c2":c2,"c13":c13,"c17":c17});
+}
+if($("#srchDate option:selected").val()=="2019"){
+  idx = "2"; genName = "풍력Wind";
+  c1 = "0"; c2 = "0"; c13 = "0"; c17 = "7";
+  gridData.push({"idx":idx,"genName":genName,"c1":c1,"c2":c2,"c13":c13,"c17":c17});
+}
+if($("#srchDate option:selected").val()=="2020"){
+  idx = "1"; genName = "양수";
+  c1 = ""; c2 = "6"; c13 = "0"; c17 = "6";
+  gridData.push({"idx":idx,"genName":genName,"c1":c1,"c2":c2,"c13":c13,"c17":c17});
+}
+</script>
+<p class="unit">(Unit : GWh)</p></html>

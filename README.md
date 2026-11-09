@@ -12,7 +12,7 @@ and no PyPSA modelling; those belong to later phases.
 |---|---|
 | Data acquisition | **Complete.** Ember generation (2000–2025), IRENA installed capacity (official statistics extract 2026 H1, 2000–2025) and KPX validation tables (by-energy detail 2018–2025 only) are archived and verified. |
 | Integrity checks | 0 fail. Warnings are listed in the report. |
-| Open issues | 2, recorded in `config/study.yaml → open_issues`. They are not resolved by the data retrieval: (1) the Ember 2025 solar generation value may be provisional; (2) Ember bioenergy generation is 33–54% above KPX. |
+| Open issues | 2, recorded in `config/study.yaml → open_issues`. They are not resolved by the data retrieval: (1) Ember 2025 solar generation growth (~1%) is inconsistent with IRENA capacity growth (+13.7%), cause not established; (2) Ember bioenergy generation is 33–54% above KPX. |
 
 Readiness becomes `COMPLETE` only after both open issues are resolved, or explicitly accepted with
 a documented reason. See `results/validation_report.md` for the full status.
@@ -161,8 +161,9 @@ The repository is local only. Nothing has been pushed or published, and no DOI e
 ## Read the limitations
 
 See `research/data_methodology.md`, §5:
-- The 2025 Ember solar value may be provisional. The indicative solar capacity factor falls to
-  15.2% in 2025, against 17–18% in 2018–2024.
+- Ember 2025 solar generation growth (~1%) is inconsistent with IRENA capacity growth (+13.7%);
+  the cause is not established. The indicative solar capacity factor falls to 15.2% in 2025,
+  against 17–18% in 2018–2024.
 - Ember and KPX bioenergy differ materially.
 - KPX-by-energy tables are utility-only (self-generation excluded).
 - OLS trends and capacity factors are descriptive and are not forecasts or model inputs.

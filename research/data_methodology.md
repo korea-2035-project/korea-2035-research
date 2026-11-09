@@ -136,8 +136,8 @@ Solar, average-capacity method:
 - 2018–2024: 17.0–18.3%;
 - 2025: **15.2%**.
 
-The 2025 drop is consistent with the open issue that Ember's 2025 solar generation may be
-provisional (§5).
+The 2025 drop reflects the open issue that Ember's 2025 solar generation growth (~1%) is
+inconsistent with IRENA capacity growth (+13.7%); the cause is not established (§5).
 
 ## 5. Cross-source findings (`data/processed/cross_source_discrepancies.csv`)
 
@@ -149,7 +149,7 @@ provisional (§5).
 | Hydro (excl. pumped storage) | 2018–2025 | Identical | Confirms Ember excludes pumped storage |
 | Wind | 2018–2025 | ≈ −0.3% (2024: −9.6%) | 2024 gap is unexplained and flagged |
 | Solar | 2018–2024 | KPX 12–19% lower | KPX excludes self-generation and behind-the-meter PV; Ember includes an estimate |
-| Solar | **2025** | **KPX = Ember (37.87 vs 37.86 TWh)** | **Caution:** Ember's 2025 solar grows only 1% on 2024 although capacity rose 3.7 GW. The 2025 Ember value may be provisional or narrower in scope, which would understate the 2025 share. Re-check against a later Ember release. |
+| Solar | **2025** | **KPX = Ember (37.87 vs 37.86 TWh)** | **Caution:** Ember's 2025 solar grows only 1% on 2024 although IRENA capacity rose 3.7 GW (+13.7%). The cause is not established; no independent evidence shows the value to be provisional. Documented as a research limitation; re-checked against later releases. |
 | Bioenergy | 2018–2025 | KPX 33–54% lower | **Unresolved.** Possible causes: co-firing, waste, fuel cells or self-generation in Ember's KOR series. Requires Ember methodology review. |
 | Capacity: Ember vs IRENA (solar, wind, hydro) | 2010–2025 | Within ±0.9% (larger % only for tiny pre-2010 values, e.g. 4 MW vs 0.00 GW) | Ember's capacity equals IRENA's rounded to 0.01 GW. The former interim series was effectively IRENA at lower precision. |
 | Capacity: Ember vs IRENA (bioenergy) | 2000–2025 | Ember 2–33% lower | Different bioenergy scope. Total renewable is 0.3–7.0% lower. |

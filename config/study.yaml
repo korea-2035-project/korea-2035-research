@@ -34,11 +34,12 @@ capacity_factor_screen:
 open_issues:
   - id: ember_2025_solar_generation
     status: open
-    title: "Ember 2025 solar generation possibly provisional"
+    title: "Ember 2025 solar generation growth inconsistent with IRENA capacity growth"
     detail: >-
-      Ember KOR solar generation grows only ~1% in 2025 while IRENA reports +3.7 GW (+13.7%) of
-      solar capacity; Ember and KPX 2025 solar agree although KPX is 12-19% below Ember in
-      2018-2024. Re-check against the next Ember release before using 2025 solar in Phase 2.
+      Ember 2025 solar generation growth (~1%) inconsistent with IRENA capacity growth (+13.7%,
+      +3.7 GW); cause not established. Ember and KPX 2025 solar agree although KPX is 12-19%
+      below Ember in 2018-2024. No independent evidence currently shows the 2025 value to be
+      provisional; documented as a research limitation and re-checked against later releases.
   - id: bioenergy_ember_vs_kpx
     status: open
     title: "Ember bioenergy generation 33-54% above KPX (2018-2025)"

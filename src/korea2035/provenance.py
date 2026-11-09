@@ -151,15 +151,35 @@ def current_source(path: Path, source_id: str) -> dict[str, str] | None:
 
 
 # ---------------------------------------------------------------- output manifest
+# Files the pipeline itself rewrites on every run (timestamps); they must not mark the
+# code/data revision as dirty, otherwise every manifest stage records '+dirty'.
+RUN_METADATA_PATHS = frozenset({
+    "results/download_status.json", "results/output_manifest.json",
+    "results/validation_report.md", "results/tests_last_run.txt",
+})
+
+
+def git_dirty_paths(root: Path) -> list[str] | None:
+    """Uncommitted paths other than pipeline run metadata (None if git is unavailable)."""
+    try:
+        st = subprocess.run(["git", "-C", str(root), "status", "--porcelain"],
+                            capture_output=True, text=True, timeout=10)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if st.returncode != 0:
+        return None
+    paths = [line[3:].strip().strip('"') for line in st.stdout.splitlines() if line.strip()]
+    return sorted(p for p in paths if p not in RUN_METADATA_PATHS)
+
+
 def git_revision(root: Path) -> str:
     try:
         rev = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"],
                              capture_output=True, text=True, timeout=10)
-        dirty = subprocess.run(["git", "-C", str(root), "status", "--porcelain"],
-                               capture_output=True, text=True, timeout=10)
         if rev.returncode != 0:
             return "no-commit"
-        return rev.stdout.strip() + ("+dirty" if dirty.stdout.strip() else "")
+        dirty = git_dirty_paths(root)
+        return rev.stdout.strip() + ("+dirty" if dirty else "")
     except (OSError, subprocess.SubprocessError):
         return "unavailable"
 
@@ -183,6 +203,7 @@ def update_output_manifest(root: Path, manifest_path: Path, stage: str,
         "run_timestamp_utc": utc_now(),
         "producing_script": script,
         "git_revision": git_revision(root),
+        "git_dirty_paths": git_dirty_paths(root) or [],
         "python": sys.version.split()[0],
         "validation_status": validation_status,
         "inputs": [{"path": rel(p), "sha256": sha256_file(p)} for p in inputs if Path(p).exists()],

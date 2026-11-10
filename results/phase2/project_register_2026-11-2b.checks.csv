@@ -1,0 +1,52 @@
+check,register_value,audit_value,audit_source,matches
+overview_rows,372,372,before_after.audited_unique_records,True
+overview_unique_ids,372,372,one row per canonical id,True
+overview_confirmed_mw,85920.685,85920.68500000001,before_after.confirmed_mw,True
+overview_roles_confirmed_only,True,True,projects.role,True
+capacity_decomposition_max_abs_error,0.0,0.0,additive identity,True
+all_records_rows,386,386,projects.csv,True
+all_records_buckets_sum_to_nameplate,0.0,0.0,four buckets,True
+pipeline_offshore_wind,40878.2,40878.2,unresolved_identity_sensitivity.confirmed_pipeline_mw,True
+unallocated_offshore_wind,9200.0,9200.0,unresolved_identity_sensitivity,True
+op_verified_offshore_wind,291.78,291.78,operational_vs_additional,True
+op_tracker_offshore_wind,0.0,0.0,operational_vs_additional,True
+confirmed_unique_offshore_wind,69148.98,69148.98000000001,before_after.confirmed_mw,True
+identity_offshore_wind,69148.98,69148.98,operational + pipeline + terminal = confirmed unique,True
+excluded_duplicates_offshore_wind,35.0,35.0,before_after.excluded_duplicate_mw,True
+pipeline_onshore_wind,4330.005,4330.005,unresolved_identity_sensitivity.confirmed_pipeline_mw,True
+unallocated_onshore_wind,0.0,0.0,unresolved_identity_sensitivity,True
+op_verified_onshore_wind,746.4,746.4,operational_vs_additional,True
+op_tracker_onshore_wind,779.2,779.2,operational_vs_additional,True
+confirmed_unique_onshore_wind,6880.405,6880.405,before_after.confirmed_mw,True
+identity_onshore_wind,6880.405,6880.405,operational + pipeline + terminal = confirmed unique,True
+excluded_duplicates_onshore_wind,46.0,46.0,before_after.excluded_duplicate_mw,True
+pipeline_solar_utility,3238.0,3238.0,unresolved_identity_sensitivity.confirmed_pipeline_mw,True
+unallocated_solar_utility,0.0,0.0,unresolved_identity_sensitivity,True
+op_verified_solar_utility,224.4,224.4,operational_vs_additional,True
+op_tracker_solar_utility,1985.9,1985.9,operational_vs_additional,True
+confirmed_unique_solar_utility,7491.3,7491.3,before_after.confirmed_mw,True
+identity_solar_utility,7491.3,7491.3,operational + pipeline + terminal = confirmed unique,True
+excluded_duplicates_solar_utility,24.2,24.2,before_after.excluded_duplicate_mw,True
+pipeline_wind_unknown,2000.0,2000.0,unresolved_identity_sensitivity.confirmed_pipeline_mw,True
+unallocated_wind_unknown,0.0,0.0,unresolved_identity_sensitivity,True
+confirmed_unique_wind_unknown,2400.0,2400.0,before_after.confirmed_mw,True
+identity_wind_unknown,2400.0,2400.0,operational + pipeline + terminal = confirmed unique,True
+excluded_duplicates_wind_unknown,0.0,0.0,before_after.excluded_duplicate_mw,True
+wind_unclassified_mw,2400.0,2400.0,kept separate,True
+duplicates_total,105.2,105.2,duplicates_removed,True
+partial_G100000920953_operating,5.7,5.7,partial_commissioning,True
+partial_G100000920953_unresolved,359.1,359.1,partial_commissioning,True
+scenario_incl_secondary_press_accelerated,7949.1,7949.1,annual_additions named,True
+scenario_incl_secondary_press_central,5001.1,5001.1,annual_additions named,True
+scenario_incl_secondary_press_conservative,749.1,749.1,annual_additions named,True
+scenario_incl_tracker_accelerated,37884.6,37884.600000000006,annual_additions named,True
+scenario_incl_tracker_central,6201.6,6201.6,annual_additions named,True
+scenario_incl_tracker_conservative,1949.6,1949.6,annual_additions named,True
+scenario_primary_verified_accelerated,1874.1,1874.1,annual_additions named,True
+scenario_primary_verified_central,749.1,749.1,annual_additions named,True
+scenario_primary_verified_conservative,749.1,749.1,annual_additions named,True
+scenario_projects_confirmed_only,True,True,scenario_project_assignments,True
+top50_denominator,50446.204999999994,50446.204999999994,unresolved_identity_sensitivity,True
+top50_share_le_100,True,True,shares,True
+research_contains_not_yet_searched,True,True,published_information_audit,True
+research_not_yet_searched_count,70,70,published_information_audit,True

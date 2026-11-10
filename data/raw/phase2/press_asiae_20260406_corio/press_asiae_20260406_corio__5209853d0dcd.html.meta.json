@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://v.daum.net/v/20260406102323579",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:27:39+00:00",
+  "original_filename": "press_asiae_20260406_corio.html",
+  "archived_filename": "press_asiae_20260406_corio__5209853d0dcd.html",
+  "sha256": "5209853d0dcd39be2c889c27222f0afdf9ca514715a0dcbd7844180bb18e4e2b",
+  "bytes": 96574
+}

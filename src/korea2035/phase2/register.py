@@ -96,7 +96,9 @@ def delivery_label(r: dict, partial: dict | None = None) -> tuple[str, str, int]
                 "remaining commissioning period unresolved", 5)
     term = r.get("terminal_state") if pd.notna(r.get("terminal_state")) else r.get("tracker_terminal")
     if pd.notna(term) and str(term):
-        src = "official evidence" if pd.notna(r.get("terminal_state")) else "tracker status"
+        tb = r.get("terminal_basis")
+        src = ((f"{tb} evidence" if isinstance(tb, str) and tb else "official evidence") if pd.notna(r.get("terminal_state"))
+               else "tracker status")
         return "cancelled", f"{term} ({src})", -1
     if bool(r.get("operational_by_2025_verified")):
         return "operational", "operational by end-2025 (official/developer evidence)", 6
@@ -167,6 +169,13 @@ def load_inputs(cfg, p2) -> dict[str, Any]:
               "duplicates_removed", "published_information_audit", "unresolved_identity_sensitivity", "operational_vs_additional",
               "capacity_revisions", "auction_matching", "adjustment_ledger"):
         inp[t] = rd(A / f"{t}.csv")
+    B = R / "phase2b"
+    inp["phase2b"] = ({t: rd(B / f"{t}.csv") for t in ("project_classification", "before_after_vs_audit", "identity_revalidation",
+                                                       "evidence_recovery_log", "scenario_evidence_breakdown",
+                                                       "excluded_discontinued_sensitivity", "evidence_improvement",
+                                                       "capacity_before_after_by_status", "unresolved_issue_register")}
+                      if B.exists() else None)
+    inp["evidence_cutoff"] = p2["snapshot"].get("evidence_search_cutoff", "")
     reg = read_csv(cfg["root"] / p2["paths"]["phase2_register"])
     man = read_csv(cfg["root"] / p2["paths"]["manual_sources"])
     inp["decisions"] = read_csv(cfg["root"] / p2["paths"]["evidence_dir"] / ".." / "identity_decisions.csv")
@@ -384,11 +393,23 @@ def _base_frame(inp) -> pd.DataFrame:
             row[f"source_link_{i + 1}_label"] = lk[i][0] if i < len(lk) else ""
         row["decision_id"] = r["decision_id"] if pd.notna(r["decision_id"]) else ""
         rows.append(row)
-    return pd.DataFrame(rows)
+    df = pd.DataFrame(rows)
+    if inp.get("phase2b") is not None:
+        pc = inp["phase2b"]["project_classification"][["project_key", "delivery_verification", "delivery_evidence_class",
+                                                        "delivery_evidence_id", "development_status", "developer_withdrawal",
+                                                        "award_offtake_status", "financing_status", "other_delivery_evidence"]]
+        df = df.merge(pc.rename(columns={"project_key": "canonical_project_id"}), on="canonical_project_id", how="left")
+    for c in ("delivery_verification", "delivery_evidence_class", "delivery_evidence_id", "development_status", "developer_withdrawal",
+              "award_offtake_status", "financing_status", "other_delivery_evidence"):
+        if c not in df:
+            df[c] = ""
+    return df
 
 
 OVERVIEW_COLS = ["canonical_project_id", "canonical_group", "project_name_en", "project_name_ko", "technology", "province",
-                 "developer_owner", "identity", "evidence", "delivery", "delivery_basis", "latest_status_summary", "status_as_of",
+                 "developer_owner", "identity", "evidence", "delivery", "delivery_basis", "delivery_verification",
+                 "delivery_evidence_class", "delivery_evidence_id", "development_status", "developer_withdrawal",
+                 "award_offtake_status", "financing_status", "other_delivery_evidence", "latest_status_summary", "status_as_of",
                  "status_as_of_basis", "nameplate_mw", "confirmed_counted_mw", "verified_operational_2025_mw",
                  "tracker_reported_operational_2025_mw", "verified_post2025_mw", "conditional_prospective_mw",
                  "of_which_commissioning_period_unresolved_mw", "terminal_mw", "prospective_basis", "construction", "permitting",
@@ -500,7 +521,7 @@ def research_table(inp, base: pd.DataFrame) -> pd.DataFrame:
     df = df.sort_values(["impact_tier", "maturity_score", "capacity_affected_mw", "canonical_project_id"],
                         ascending=[True, False, False, True], kind="stable").reset_index(drop=True)
     df.insert(0, "priority_rank", range(1, len(df) + 1))
-    df.insert(1, "in_103_not_yet_searched", df["canonical_project_id"].isin(nys))
+    df.insert(1, "material_project_not_yet_searched", df["canonical_project_id"].isin(nys))
     return df
 
 
@@ -603,7 +624,7 @@ def build(inp) -> dict[str, list[tuple[str, list[str], pd.DataFrame]]]:
                                                     "(6 operational ... 1 early development, 0 unknown, -1 cancelled), then capacity affected.",
                                                     "scenario_impact_mw = MW whose inclusion or year in a 2026-2035 scenario rests on tracker status, a tracker "
                                                     "target year or a lead-time assumption.",
-                                                    f"{int(res['in_103_not_yet_searched'].sum())} of the listed projects are material projects not yet searched."], res)]
+                                                    f"{int(res['material_project_not_yet_searched'].sum())} of the listed projects are material projects not yet searched."], res)]
 
     ch = inp["ch"].merge(inp["P"][["project_key", "project_name"]], on="project_key", how="left")
     urls = _url_map(inp)
@@ -697,6 +718,28 @@ def build(inp) -> dict[str, list[tuple[str, list[str], pd.DataFrame]]]:
         ("Tracker evidence summarised per project (GEM Global Wind/Solar Power Tracker, Feb 2026, CC BY 4.0)", [], gem)]
 
     sheets["9 Summary Dashboard"] = dashboard(inp, base, pipe)
+    if inp.get("phase2b") is not None:
+        B = inp["phase2b"]
+        imp = B["evidence_improvement"]
+        gain = pd.DataFrame([
+            {"measure": "prospective MW with improved PROJECT verification", "mw": imp.loc[imp["project_evidence_improved"], "prospective_mw_after"].sum(),
+             "projects": int(imp["project_evidence_improved"].sum())},
+            {"measure": "prospective MW with improved DELIVERY verification", "mw": imp.loc[imp["delivery_evidence_improved"], "prospective_mw_after"].sum(),
+             "projects": int(imp["delivery_evidence_improved"].sum())},
+            {"measure": "prospective MW newly excluded (evidenced discontinuation)", "mw": imp.loc[imp["newly_excluded"], "prospective_mw_before"].sum(),
+             "projects": int(imp["newly_excluded"].sum())}])
+        sheets["10 Phase 2B Changes"] = [
+            ("Phase 2B evidence gained (project verification and delivery verification reported separately; not additive)",
+             common_note + [f"Evidence search and retrieval cutoff: {inp['evidence_cutoff']}. The 2026-11-30 data-freeze date is a target, "
+                            "not a completed freeze. A lost award/REC contract is not by itself a cancellation."], gain),
+            ("Developments excluded from standard scenarios (evidenced discontinuation; sensitivity only)", [], B["excluded_discontinued_sensitivity"]),
+            ("Identity decisions revalidated", [], B["identity_revalidation"]),
+            ("Confirmed capacity before/after by status", [], B["capacity_before_after_by_status"]),
+            ("Project-level changes against the previous snapshot", [], B["before_after_vs_audit"]),
+            ("Scenario evidence breakdown (project verification / delivery verification / COD category each sum to the total)", [],
+             B["scenario_evidence_breakdown"]),
+            ("Evidence recovery log", [], B["evidence_recovery_log"]),
+            ("Unresolved-issue register", [], B["unresolved_issue_register"])]
     return {"_base": base, "_pipe": pipe, "_research": res, "sheets": sheets}
 
 
@@ -819,7 +862,7 @@ def checks(inp, built) -> pd.DataFrame:
     pub = inp["published_information_audit"]
     nys = set(pub.loc[(pub[PUB_COLS] == "not_yet_searched").any(axis=1), "project_key"])
     chk("research_contains_not_yet_searched", nys <= set(res["canonical_project_id"]), True, "published_information_audit")
-    chk("research_not_yet_searched_count", int(res["in_103_not_yet_searched"].sum()), len(nys), "published_information_audit")
+    chk("research_not_yet_searched_count", int(res["material_project_not_yet_searched"].sum()), len(nys), "published_information_audit")
     return pd.DataFrame(out)
 
 

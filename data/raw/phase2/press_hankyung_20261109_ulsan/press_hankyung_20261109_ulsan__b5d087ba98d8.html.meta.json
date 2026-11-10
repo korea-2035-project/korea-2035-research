@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://hankyung.com/article/2026110957211",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": "Tue, 10 Nov 2026 10:25:15 GMT",
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:27:34+00:00",
+  "original_filename": "press_hankyung_20261109_ulsan.html",
+  "archived_filename": "press_hankyung_20261109_ulsan__b5d087ba98d8.html",
+  "sha256": "b5d087ba98d84a1f6c720170d4f4d4fd5ecf43af6068fd856128497df59872b9",
+  "bytes": 99208
+}

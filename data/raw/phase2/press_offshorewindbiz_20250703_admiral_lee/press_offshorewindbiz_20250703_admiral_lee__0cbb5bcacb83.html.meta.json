@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.offshorewind.biz/2025/07/03/deep-wind-receives-first-electricity-business-licence-for-offshore-wind-project-in-south-korea",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": "W/\"17jkcfm4yyy27fw\"",
+  "retrieved_at_utc": "2026-11-10T10:32:04+00:00",
+  "original_filename": "press_offshorewindbiz_20250703_admiral_lee.html",
+  "archived_filename": "press_offshorewindbiz_20250703_admiral_lee__0cbb5bcacb83.html",
+  "sha256": "0cbb5bcacb83dec1cc852c59cf807e0e408fdd098f45bfbe030357737bed62b6",
+  "bytes": 102993
+}

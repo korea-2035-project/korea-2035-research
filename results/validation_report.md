@@ -1,6 +1,6 @@
 # Phase 1 validation report
 
-_Generated 2026-11-10T09:37:13+00:00 · git b6b67f879c4d854fe2c04e30538b972f98c9197c+dirty_
+_Generated 2026-11-10T10:53:16+00:00 · git fa45f85d469657dd718608bdf4b453fbbcaa566c+dirty_
 
 ## Readiness: **READY WITH OPEN DISCREPANCIES**
 
@@ -192,9 +192,9 @@ Ember generation ÷ primary capacity. End-of-year = G·1000/(C_t·h); average = 
 ## 8. Automated tests
 
 ```
-........................................................................ [ 94%]
-....                                                                     [100%]
-76 passed in 22.54s
+........................................................................ [ 75%]
+.......................                                                  [100%]
+95 passed in 26.75s
 (exit code 0)
 
 ```

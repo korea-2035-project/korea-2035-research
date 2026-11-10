@@ -1,0 +1,4 @@
+source_key,project_key,decision,basis,decided_by,decision_date
+GENCO:datagokr_ewp_renewables:row104,G100000800924,no_match_possible_duplicate,EWP '신안자라리태양광' 24.2 MW (Anjwa-myeon) may be part of GEM Anjwa-Do solar farm 96 MW (2020); not merged - overlap of up to 24.2 MW possible,curation,2026-11-09
+GENCO:datagokr_jejuenergy_plants:row1,G100000901185,no_match_possible_duplicate,Jeju Energy '동복북촌풍력발전단지' 30 MW (2015) may be GEM 'Jeju Island wind farm' 30 MW (2014); not merged - overlap of up to 30 MW possible,curation,2026-11-09
+GENCO:datagokr_jejuenergy_plants:row2,G100000901102,no_match_possible_duplicate,Jeju Energy '가시리풍력발전단지' 15 MW (2012) vs GEM Gasiri wind farm phase 1 10 MW (2013): capacity and year differ; not merged - overlap of up to 10 MW possible,curation,2026-11-09

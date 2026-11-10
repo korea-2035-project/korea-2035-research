@@ -28,7 +28,13 @@ from .sources import registered
 DISCOVERY_COLUMNS = ["source_id", "published_name", "technology", "capacity_mw", "date_value", "date_kind",
                      "decision", "target_keys", "basis"]
 IDENTITY_COLUMNS = ["decision_id", "decision", "record_keys", "group_id", "anchor_key", "relation", "bound_low_mw",
-                    "bound_high_mw", "evidence_ids", "basis", "decided_by", "decision_date"]
+                    "bound_high_mw", "evidence_ids", "basis", "decided_by", "decision_date", "decision_status", "supersedes"]
+
+
+def active_decisions(idd: pd.DataFrame) -> pd.DataFrame:
+    """Curated decisions in force (superseded rows are preserved in the file for the audit trail)."""
+    st = idd["decision_status"].fillna("").astype(str) if "decision_status" in idd else pd.Series("", index=idd.index)
+    return idd[st.isin(["", "active"])]
 NAME_COLS = ("발전소명", "사업명", "시설명")
 
 
@@ -121,7 +127,8 @@ def _split(s: Any) -> list[str]:
 
 
 def apply_identity(cfg, p2, P: pd.DataFrame, ledger: pd.DataFrame) -> dict[str, pd.DataFrame]:
-    idd = read_csv(p2path(cfg, p2, "evidence_dir").parent / "identity_decisions.csv", IDENTITY_COLUMNS).fillna("")
+    idd_all = read_csv(p2path(cfg, p2, "evidence_dir").parent / "identity_decisions.csv", IDENTITY_COLUMNS).fillna("")
+    idd = active_decisions(idd_all)
     P = P.copy()
     P["role"] = "asset_phase"
     P["canonical_group"] = P["parent_project_id"].fillna(P["project_key"])
@@ -499,7 +506,11 @@ def build_outputs(cfg, p2, out, ida, disc_log, P_scen, P_ops, res, ledger) -> di
     dups = dups[["project_key", "project_name", "technology", "capacity_mw", "excluded_mw", "anchor_key", "decision_id", "evidence_ids", "basis"]]
     new = adj[adj["adjustment_type"] == "new_project"].merge(
         P[["project_key", "project_name", "technology", "capacity_mw", "evidence_level", "status_summary", "source_classes"]], on=["project_key", "technology"])
-    pub = published_info(cfg, p2, P, res["milestones"], res["commissioning_history"], res["costs"], ledger, set(a_cfg.get("searched_projects", [])))
+    searched = set(a_cfg.get("searched_projects", []))
+    log2b = p2path(cfg, p2, "evidence_dir").parent / "phase2b_search_log.csv"
+    if (p2.get("phase2b") or {}).get("enabled") and log2b.exists():
+        searched |= {k for s in read_csv(log2b)["project_key"].fillna("") for k in str(s).split("|") if k.startswith(("G1", "GENCO:", "NEW:"))}
+    pub = published_info(cfg, p2, P, res["milestones"], res["commissioning_history"], res["costs"], ledger, searched)
     fields = list(PUB_FIELDS)
     pub_sum = pd.DataFrame([{"field": f, **pub[f].value_counts().to_dict()} for f in fields]).fillna(0) if len(pub) else pd.DataFrame()
     conf = P[P["role"].isin(["asset_phase", "asset_phase_partial"])]
@@ -572,9 +583,12 @@ def checks(cfg, p2, out) -> list:
     res.append(Check("audit_discovery_records_located", "pass" if bad.empty else "fail",
                      f"{len(dl)} discovery records located by name with capacity check; problems: {bad['published_name'].tolist()[:5] or 'none'}"))
     missing = []
-    for d in read_csv(p2path(cfg, p2, "evidence_dir").parent / "identity_decisions.csv", IDENTITY_COLUMNS).fillna("").to_dict("records"):
+    strict = bool(p2.get("phase2b", {}).get("enabled"))
+    for d in active_decisions(read_csv(p2path(cfg, p2, "evidence_dir").parent / "identity_decisions.csv", IDENTITY_COLUMNS).fillna("")).to_dict("records"):
         if not d["basis"]:
             missing.append(f"{d['decision_id']}:no basis")
+        if strict and not _split(d["evidence_ids"]):
+            missing.append(f"{d['decision_id']}:no evidence id cited")
         for e in _split(d["evidence_ids"]):
             if not any(i.startswith(e) for i in led_ids):
                 missing.append(f"{d['decision_id']}:{e}")

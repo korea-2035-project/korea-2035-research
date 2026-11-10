@@ -3,9 +3,26 @@
 # Evidence (facts) never lives here: it lives in the evidence ledger (data/phase2/evidence/).
 
 snapshot:
-  id: "2026-11-audit"                # audit snapshot; the 2026-11 baseline (commit b6b67f8) is preserved untouched
-  data_freeze_date: "2026-11-30"     # target cut-off (future at build time); not a collection date
-  description: "November 2026 coverage, verification and double-counting audit of the 2026-11 snapshot"
+  id: "2026-11-2b"                   # Phase 2B evidence strengthening; 2026-11 and 2026-11-audit are preserved untouched
+  data_freeze_date: "2026-11-30"     # TARGET cut-off only (still in the future); NOT a completed historical freeze
+  evidence_search_cutoff: "2026-11-10"   # actual date of the last evidence search and retrieval for this snapshot
+  description: "Phase 2B targeted evidence strengthening of the 2026-11-audit snapshot"
+
+# Phase 2B (approved plan with refinements M1-M3)
+phase2b:
+  enabled: true
+  compare_snapshot: "2026-11-audit"
+  # projects targeted by priority (P3 advanced tracker/press-only; P4 largest tracker-only early stage)
+  p3_targets: [G100000920896, G100001055656, G100000901040, G100000811018, G100000811023, G100000811031, G100000900973,
+               G100000920880, G100000920941, G100000920942, G100000901276, G100000920962, G100000900970, G100000901299,
+               G100001055596, G100001055642]
+  p4_targets: [G100000901080, G100000927442, G100000927445, G100000927565, G100000901076, G100000920963, G100000920883,
+               G100001055142, G100000927571, G100000920938, G100000920843, G100000927761, G100001022919, G100000901042,
+               G100000901116, G100000920881]
+  # scan criterion d: developers with a REPORTED Korean exit, pause or review (search log S2B-001..010)
+  developer_exit_reported: [Equinor, Corio, Macquarie, RWE, Northland, "Ørsted"]
+  # searched, but no exit/pause report found (not used as a criterion)
+  developer_exit_searched_not_found: [BP, Shell, Hexicon, Mainstream, Iberdrola]
 
 # Coverage / double-counting audit (approved plan with corrections C1-C5, S1-S3, F1-F2)
 audit:

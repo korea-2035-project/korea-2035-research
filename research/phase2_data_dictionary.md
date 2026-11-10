@@ -127,3 +127,26 @@ fails if any figure differs from the audit tables.
 | 7 Duplicates Umbrellas Overlap | Record / group / programme | Original MW against counted, excluded, potential and unallocated MW; the curated decision with its evidence; unresolved groups; umbrella programmes; duplicates |
 | 8 Sources and Evidence | Source / evidence row | Source register (URL, publisher, dates, licence, SHA-256); every non-tracker evidence row; GEM evidence summarised per project |
 | 9 Summary Dashboard | Technology and other cuts | Separate capacity concepts (never cross-added); before/after by status; evidence quality, evidence level and delivery stage; scenario-eligible named additions; umbrella programmes; reconciliation checks |
+
+## Phase 2B snapshot `2026-11-2b`
+
+These tables are in `results/phase2/2026-11-2b/phase2b/` (methodology §12). `projects.csv` gains
+`terminal_basis`, `terminal_evidence_id` and `tracker_floor_capped_by`.
+
+| File | Grain | Contents |
+|---|---|---|
+| `evidence_recovery_log.csv` | Search | The Phase 2B search log, with the number of evidence rows added |
+| `evidence_added.csv` | Evidence row | Every `M-2B-*` row, with publication and retrieval dates and its quote |
+| `project_classification.csv` | Record | Identity role and buckets, status class, `project_verification`, `delivery_verification` (+ class and evidence ID), `development_status`, `developer_withdrawal`, `award_offtake_status`, `financing_status`, other delivery evidence |
+| `before_after_vs_audit.csv` | Changed record | Before and after for role, status class, terminal state, project and delivery verification, buckets, tracker floor and scenario MW (per basis × scenario), with the Phase 2B evidence IDs |
+| `capacity_before_after_by_status.csv` | Technology × status class | Confirmed MW and records, `2026-11-audit` against `2026-11-2b` |
+| `identity_revalidation.csv` | Revised decision | Old and new decision and evidence; MW in each bucket before and after |
+| `status_conflict_scan.csv` | Scenario record matching a criterion | Criteria: (a) negative milestone, (b) stale tracker status with no other evidence, (c) award later contradicted, (d) developer exit or pause reported. Gives search outcomes and the Phase 2B outcome |
+| `advanced_project_verification.csv` / `early_stage_verification.csv` | P3 / P4 target | Milestone grid (`evidenced (class, id)` / `contradicted` / `searched_not_found` / `restricted` / `not_searched`), status dimensions, latest non-tracker evidence date; P4 adds active-since-2025, distinctness and the `no_current_evidence` flag |
+| `scenario_evidence_breakdown.csv` | Basis × scenario × technology | Total named additions 2026–2035; `proj:*`, `deliv:*` and `cod:*` groups (each sums to the total); excluded MW (discontinued by official/developer/press basis, tracker-terminal, unresolved identity, umbrella); change against `2026-11-audit` |
+| `excluded_discontinued_sensitivity.csv` | Newly terminal project | MW, terminal state and basis; scenario MW and year it had in `2026-11-audit` |
+| `evidence_improvement.csv` | Prospective record | Prospective MW before and after; project and delivery verification before and after; flags `project_evidence_improved`, `delivery_evidence_improved`, `delivery_milestone_gained`, `newly_excluded` |
+| `unresolved_issue_register.csv` | Open issue | Category, MW at stake, what it affects, `material_for_2035`, next action, evidence |
+
+The register `results/phase2/project_register_2026-11-2b.xlsx` adds the delivery-verification and
+status-dimension columns, and a tenth sheet, "10 Phase 2B Changes".

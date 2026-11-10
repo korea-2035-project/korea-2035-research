@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.asiae.co.kr/en/article/2024062409212870677",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:31:58+00:00",
+  "original_filename": "press_asiae_20240624_gsdangjin.html",
+  "archived_filename": "press_asiae_20240624_gsdangjin__5e0fc7f11841.html",
+  "sha256": "5e0fc7f118416234bff75b480f6f74977d4dbc4580bce4723bc87bdfe54ff1d1",
+  "bytes": 61174
+}

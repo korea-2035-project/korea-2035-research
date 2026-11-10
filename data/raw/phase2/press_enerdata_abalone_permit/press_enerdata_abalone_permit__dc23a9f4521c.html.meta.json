@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.enerdata.net/publications/daily-energy-news/15-gw-abalone-offshore-project-south-korea-secures-permit.html",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": "Tue, 10 Nov 2026 10:32:04 GMT",
+  "http_etag": "\"1794306724-gzip\"",
+  "retrieved_at_utc": "2026-11-10T10:32:05+00:00",
+  "original_filename": "press_enerdata_abalone_permit.html",
+  "archived_filename": "press_enerdata_abalone_permit__dc23a9f4521c.html",
+  "sha256": "dc23a9f4521c45115a2532ad41be8a8371868fa8a57b3dfe15b452c3752d6811",
+  "bytes": 94255
+}

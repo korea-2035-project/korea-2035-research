@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.heraldk.com/article/2026012120374209520",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:27:39+00:00",
+  "original_filename": "press_heraldk_20260121_ulsan.html",
+  "archived_filename": "press_heraldk_20260121_ulsan__0ded7e1a7e12.html",
+  "sha256": "0ded7e1a7e12640a1369a66483d7bff611eb8327240b2939d2c2d1de9703c1e1",
+  "bytes": 73346
+}

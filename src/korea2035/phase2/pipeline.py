@@ -109,8 +109,12 @@ def run(cfg, write: bool = True) -> dict[str, Any]:
         "commissioning_windows": p3.commissioning_windows(assigned),
         "uncertainty_register": p3.uncertainty_register(p2, gen, sc["rates"], rc["reconcile_2025"], ledger),
         "generation_inputs/capacity_trajectories": traj, **{f"generation_inputs/{k}": v for k, v in gen.items()}}
+    out["ledger_resolved"] = ledger
     if audit_on:
         out["audit"] = audit.build_outputs(cfg, p2, out, ida, disc_log, P, P_ops, res, ledger)
+        if bool((p2.get("phase2b") or {}).get("enabled")):
+            from . import phase2b
+            out["phase2b"] = phase2b.build(cfg, p2, out)
     checks = validation.run_checks(cfg, p2, out)
     out["checks"] = checks
     out["readiness"] = validation.readiness(checks, out["dependencies"])
@@ -147,6 +151,13 @@ def _write(cfg, p2, out: dict[str, Any], ledger: pd.DataFrame) -> list:
         for k, v in out["audit"].items():
             tables[r / "audit" / f"{k}.csv"] = v
         audit_report = _audit.report(cfg, p2, out)
+    b_reports = {}
+    if "phase2b" in out:
+        from . import phase2b as _p2b
+        for k, v in out["phase2b"].items():
+            tables[r / "phase2b" / f"{k}.csv"] = v
+        b_reports = {r / "phase2b" / "phase2b_report.md": _p2b.report(cfg, p2, out),
+                     r / "phase2b" / "phase3_readiness.md": _p2b.readiness_report(cfg, p2, out)}
     for p, df in tables.items():
         paths.append(write_csv(df, p))
     rp = r / "phase2_validation_report.md"
@@ -157,6 +168,9 @@ def _write(cfg, p2, out: dict[str, Any], ledger: pd.DataFrame) -> list:
                               "src/korea2035/phase2/pipeline.py", out["readiness"][0])
     rp.write_text(report_text, encoding="utf-8")
     paths.append(rp)
+    for bp, txt in b_reports.items():
+        bp.write_text(txt, encoding="utf-8")
+        paths.append(bp)
     if audit_report is not None:
         ap = r / "audit" / "audit_report.md"
         ap.write_text(audit_report, encoding="utf-8")

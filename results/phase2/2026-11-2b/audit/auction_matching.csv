@@ -1,0 +1,6 @@
+round_year,official_offshore_awarded_mw,projects_matched,matched_project_keys,sum_award_mw_documented,sum_award_mw_documented_note,sum_current_db_mw,gap_official_minus_db_mw,awards_later_contradicted
+2022,99,0,,0,NA if any matched project lacks a documented award MW,0,99,
+2023,1431,5,G100000901055|G100000901299|G100000920941|G100000920942|G100000920953,NA,NA if any matched project lacks a documented award MW,1430.8,0.2,
+2024,1886,5,G100000900973|G100000900975|G100000900976|G100000920935|G100000920955,1886,NA if any matched project lacks a documented award MW,1890,-4,G100000920935
+2025,689,4,G100000900970|G100000901017|G100000901019|G100000901079,679,NA if any matched project lacks a documented award MW,685,4,
+2026,1786,5,G100000901276|G100000920880|G100000920962|G100001055596|G100001055642,1786,NA if any matched project lacks a documented award MW,1751,35,

@@ -29,7 +29,17 @@ SECONDARY = {"secondary_press", "academic"}
 STAGE_OF_MILESTONE = {"licence": 1, "eia": 2, "construction_plan_approval": 3, "auction_award": 3,
                       "grid_connection": 2, "financing_fid": 4, "construction_start": 5, "cod": 6}
 NEGATIVE_VALUES = {"failed", "contradicted", "withdrawn", "revoked", "terminated", "rejected"}
-TERMINAL_VALUES = {"cancelled", "shelved", "retired", "withdrawn", "revoked"}
+TERMINAL_VALUES = {"cancelled", "shelved", "retired", "withdrawn", "revoked",
+                   # Phase 2B: explicit project discontinuation (development status / developer withdrawal)
+                   "discontinued_reported", "abandoned", "licence_returned"}
+# statuses that neither establish nor clear a terminal state (informational; partner exits, pauses, delays)
+NEUTRAL_STATUS_VALUES = {"partner_withdrawn", "stalled", "paused_reported", "delayed", "suspended_reported",
+                         "continuation_under_review"}
+# evidence fields that carry project-level status (award/offtake invalidation is NOT a status: it is a
+# negative auction_award milestone and never terminal by itself)
+STATUS_FIELDS = ("project_status", "development_status", "developer_withdrawal")
+# later dated non-tracker statements of the current development stage cap the tracker stage floor
+STAGE_CAP_VALUES = {"early_development": 1, "permitting": 2}
 NON_PROJECT_PREFIXES = ("ROUND:", "POLICY:", "REG:", "CONSTRAINT:", "EXCLUDED:", "GROUP:")
 CROSSWALK_COLUMNS = ["source_key", "project_key", "decision", "basis", "decided_by", "decision_date"]
 
@@ -188,7 +198,8 @@ def build(cfg, p2, led: dict[str, Any]) -> dict[str, pd.DataFrame]:
         gem_status = gem_status.iloc[0] if len(gem_status) else np.nan
         gem_asof = st.loc[st["field"] == "gem_status", "date_value"]
         genco_asof = st.loc[st["field"] == "genco_listed_status_as_of", "date_value"]
-        off_status = st[(st["field"] == "project_status") & st["source_class"].isin(VERIFYING | SECONDARY)]
+        off_status = st[st["field"].isin(STATUS_FIELDS) & st["source_class"].isin(VERIFYING | SECONDARY)]
+        stage_caps = st[(st["field"] == "development_stage_reported") & st["source_class"].isin(VERIFYING | SECONDARY)]
         gsa = pd.to_numeric(d.loc[d["field"] == "gem_start_year_actual", "value"], errors="coerce")
         gse = pd.to_numeric(d.loc[d["field"] == "gem_start_year_expected", "value"], errors="coerce")
         rows.append({"project_key": key, "project_name": name, "name_local": name_ko, "technology": tech,
@@ -199,7 +210,8 @@ def build(cfg, p2, led: dict[str, Any]) -> dict[str, pd.DataFrame]:
                      "genco_reference_date": genco_asof.max() if len(genco_asof) else np.nan,
                      "official_status_statements": "; ".join(f"{r['value']} ({r['date_value']}, {r['evidence_id']})"
                                                              for r in off_status.to_dict("records")),
-                     "_off_status": off_status[["value", "date_value", "evidence_id"]].to_dict("records"),
+                     "_off_status": off_status[["value", "date_value", "evidence_id", "source_class", "field"]].to_dict("records"),
+                     "_stage_caps": stage_caps[["value", "date_value", "evidence_id"]].to_dict("records"),
                      "tracker_start_year": gsa.iloc[0] if len(gsa) else np.nan,
                      "tracker_expected_year": gse.iloc[0] if len(gse) else np.nan,
                      "source_classes": ";".join(sorted(classes)), "n_evidence": len(d)})
@@ -241,12 +253,28 @@ def classify(p2, projects: pd.DataFrame, milestones: pd.DataFrame, freeze: str) 
         terminal = g.get("terminal", "")
         # official/secondary terminal statements override if dated after the latest positive milestone
         last_pos = max((_date_key(x) for x in pos["date"]), default="")
-        off_terminal = ""
+        off_terminal, run = "", []  # run: terminal statements since the last clearing statement
         for s in sorted(r["_off_status"], key=lambda x: _date_key(x["date_value"])):
-            if str(s["value"]).lower() in TERMINAL_VALUES and _date_key(s["date_value"]) >= last_pos:
-                off_terminal = str(s["value"]).lower()
-            elif str(s["value"]).lower() not in TERMINAL_VALUES and _date_key(s["date_value"]) >= last_pos:
-                off_terminal = ""
+            v = str(s["value"]).lower()
+            if v in NEUTRAL_STATUS_VALUES:
+                continue
+            if v in TERMINAL_VALUES and _date_key(s["date_value"]) >= last_pos:
+                off_terminal = v
+                run.append(s)
+            elif v not in TERMINAL_VALUES and _date_key(s["date_value"]) >= last_pos:
+                off_terminal, run = "", []
+        # basis = strongest source class among the terminal statements in force (official > developer > press)
+        rank = {"primary_official": 0, "developer": 1, "secondary_press": 2, "academic": 3}
+        best = min(run, key=lambda x: rank.get(str(x.get("source_class", "")), 9)) if off_terminal and run else None
+        term_basis = str(best.get("source_class", "")) if best else ""
+        term_eid = str(best.get("evidence_id", "")) if best else ""
+        # dated non-tracker stage statements made after the tracker status date cap the tracker floor
+        cap_eid = ""
+        gem_key = _date_key(r.get("gem_status_as_of") or "")
+        for c in sorted(r.get("_stage_caps", []), key=lambda x: _date_key(x["date_value"])):
+            cap = STAGE_CAP_VALUES.get(str(c["value"]).lower())
+            if cap is not None and _date_key(c["date_value"]) >= gem_key and stage_floor and stage_floor > cap:
+                stage_floor, cap_eid = cap, str(c["evidence_id"])
         cod = pos[pos["milestone"] == "cod"]
         cod_date = max((_date_key(x) for x in cod["date"]), default="")
         operational_verified = bool(cod_date) and cod_date[:4] <= "2025"
@@ -275,13 +303,15 @@ def classify(p2, projects: pd.DataFrame, milestones: pd.DataFrame, freeze: str) 
         out.append({**r, "verified_cod_year": int(cod_date[:4]) if cod_date else np.nan,
                     "stage_evidenced": stage_v or np.nan, "stage_verified_primary": stage_strict or np.nan,
                     "stage_tracker_floor": stage_floor or np.nan, "tracker_terminal": terminal or np.nan,
-                    "terminal_state": off_terminal or np.nan, "operational_by_2025_verified": operational_verified,
+                    "terminal_state": off_terminal or np.nan, "terminal_basis": term_basis or np.nan,
+                    "terminal_evidence_id": term_eid or np.nan, "tracker_floor_capped_by": cap_eid or np.nan,
+                    "operational_by_2025_verified": operational_verified,
                     "operational_by_2025_tracker": str(r["gem_status"]) == "operating",
                     "evidence_level": level, "status_summary": status,
                     "milestones_evidenced": ";".join(sorted(set(pos["milestone"]))),
                     "milestones_contradicted": ";".join(sorted(set(neg["milestone"]))),
                     "milestones_missing": ";".join(m for m in MILESTONES if m not in set(pos["milestone"]))})
-    df = pd.DataFrame(out).drop(columns=["_off_status"])
+    df = pd.DataFrame(out).drop(columns=["_off_status", "_stage_caps"], errors="ignore")
     return df
 
 

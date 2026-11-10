@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://news.mtn.co.kr/news-detail/2025042318220390402",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:31:50+00:00",
+  "original_filename": "press_mtn_20250423_yeonggwang_yaksu.html",
+  "archived_filename": "press_mtn_20250423_yeonggwang_yaksu__6e10e6d9f936.html",
+  "sha256": "6e10e6d9f936d1cac6885ea97f01000f18a06629231cfade7e54d93a0949593d",
+  "bytes": 108673
+}

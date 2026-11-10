@@ -1,0 +1,11 @@
+field,not_yet_searched,searched_not_found,evidenced,publicly_available_not_yet_captured,unresolved,outdated
+commissioning_dates,70,46,7,0,0,0
+licence,70,48,5,0,0,0
+eia,70,53,0,0,0,0
+grid_connection,70,53,0,0,0,0
+auction_award_offtake,70,35,18,0,0,0
+financing_fid,70,50,2,1,0,0
+construction_start,70,48,4,0,1,0
+cost_budget,70,47,6,0,0,0
+cancellation_suspension,70,47,4,2,0,0
+actual_cod,36,48,24,1,0,14

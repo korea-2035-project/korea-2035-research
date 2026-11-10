@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.mt.co.kr/industry/2026/04/20/2026041721091447967",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": "Sun, 19 Apr 2026 21:29:48 GMT",
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:32:06+00:00",
+  "original_filename": "press_mt_20260420_incheon.html",
+  "archived_filename": "press_mt_20260420_incheon__de4f2b670603.html",
+  "sha256": "de4f2b670603f2397c33236b6ba44cec0a6cb1d78db601d7b97029f8b05dc7fe",
+  "bytes": 90284
+}

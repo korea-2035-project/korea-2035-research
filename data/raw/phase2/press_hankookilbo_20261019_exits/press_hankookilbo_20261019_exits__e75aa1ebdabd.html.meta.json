@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.hankookilbo.com/news/article/A2026101513130002306",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:27:34+00:00",
+  "original_filename": "press_hankookilbo_20261019_exits.html",
+  "archived_filename": "press_hankookilbo_20261019_exits__e75aa1ebdabd.html",
+  "sha256": "e75aa1ebdabd32a9e631076b4c93cacd9e2389fa22f5b9e470e0cf531180957e",
+  "bytes": 174811
+}

@@ -295,3 +295,90 @@ never searched is never reported as absent.
   - KEPCO project-level grid status;
   - DART;
   - the KWEIA list.
+
+## 12. Phase 2B targeted evidence strengthening (snapshot `2026-11-2b`)
+
+Phase 2B uses the project register's priorities to strengthen the evidence before Phase 3.
+- **Code:** `src/korea2035/phase2/phase2b.py`.
+- **Outputs:** `results/phase2/2026-11-2b/phase2b/`, which holds `phase2b_report.md` and `phase3_readiness.md`.
+- **Protected snapshots:** `2026-11-audit` and its register are preserved. A check
+  (`phase2b_previous_snapshots_unchanged`) compares them against `data/phase2/phase2b_baseline_hashes.csv`.
+
+### 12.1 Evidence cutoff
+- `snapshot.evidence_search_cutoff` (2026-11-10) is the actual date of the last search and retrieval.
+- `data_freeze_date` (2026-11-30) is a future target, not a completed freeze.
+- Every new source has its own publication date (`manual_sources.csv`) and retrieval date (source register `access_date`).
+- A check fails if any new evidence is dated after the cutoff. Including later information needs an explicitly documented refresh.
+
+### 12.2 Separate status dimensions
+These are recorded as dated, sourced evidence fields:
+- `development_status`: active, discontinued_reported, licence_returned, sale_sought, stalled, continuation_under_review, reinstated;
+- `developer_withdrawal`: withdrawn, or partner_withdrawn;
+- `development_stage_reported`;
+- auction award or offtake: the existing `auction_award` milestone. A failed award is a negative milestone;
+- financing: the `financing_fid` milestone, plus `financing_arranger_mandate` and `fid_target`.
+
+**Rules:**
+- A project becomes terminal, and is excluded from all standard scenarios, only through an explicit
+  discontinuation, cancellation, abandonment, withdrawal or licence return.
+- Statements from the press count, labelled `terminal_basis = secondary_press`.
+- Only a later documented continuation clears the terminal state (`active`, `reinstated`, `sale_sought`).
+- Neutral statements neither set nor clear it: partner exits, pauses, stalls, delays, "continuation under review".
+- An invalidated award or REC contract only supersedes the award milestone. The project then loses its
+  auction-backed eligibility, and its development status is assessed separately.
+- `terminal_basis` reports the strongest class among the terminal statements in force (official > developer > press).
+- A dated non-tracker statement of the current stage, made after the tracker status date, caps the tracker's
+  stage floor. For example, "EIA in progress" caps a tracker "construction" status at stage 2.
+- Excluded MW is reported in `excluded_discontinued_sensitivity.csv` together with the scenario MW it had in
+  `2026-11-audit`.
+
+### 12.3 Project verification and delivery verification
+Both classifications are mutually exclusive per project, so MW aggregates without double counting.
+
+**Project verification:**
+- official or developer verified;
+- corroborated secondary evidence;
+- tracker-only;
+- unresolved.
+
+**Delivery verification** is the highest independently documented, non-contradicted step:
+1. construction (or COD);
+2. financing/FID;
+3. auction award or signed offtake;
+4. permitting and grid approvals (licence, EIA, grid connection, construction-plan approval, public-waters permit);
+5. early-stage evidence only;
+6. no sufficiently verified delivery milestone.
+
+EPC contracts, joint-development agreements, financing-arranger mandates and FID targets are reported but do
+not raise the category.
+
+**Commissioning-year categories:**
+
+| Category | Meaning |
+|---|---|
+| `actual_cod` | Verified COD |
+| `documented_target_cod` | Non-tracker target |
+| `tracker_target_cod` | GEM expected year |
+| `model_assigned_year` | Lead-time assumption |
+
+`scenario_evidence_breakdown.csv` gives all three classifications for each basis × scenario × technology. Each
+group sums to the scenario total.
+
+Scenario inclusion still follows the approved conditional rules. MW admitted only on an award or a licence is a
+conditional allocation, not evidence of commissioning by 2035.
+
+### 12.4 Revalidated identity decisions
+`identity_decisions.csv` is versioned with `decision_status` and `supersedes`. Original rows are kept as
+`superseded`, and only `active` rows apply.
+
+Every active decision must cite at least one evidence ID; this is enforced when `phase2b.enabled`. The MW effect
+of each revision is in `identity_revalidation.csv`.
+
+### 12.5 Search log
+`data/phase2/phase2b_search_log.csv` records, for every search:
+- the question and query;
+- the sources checked;
+- the outcome (found / searched_not_found / conflicting / insufficient / restricted);
+- the evidence IDs.
+
+Sources refusing automated access (HTTP 403/400) are recorded as `restricted` and not used.

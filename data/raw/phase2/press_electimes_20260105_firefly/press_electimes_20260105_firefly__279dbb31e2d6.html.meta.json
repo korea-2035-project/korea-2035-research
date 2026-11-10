@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.electimes.com/news/articleView.html?idxno=363758",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:27:36+00:00",
+  "original_filename": "press_electimes_20260105_firefly.html",
+  "archived_filename": "press_electimes_20260105_firefly__279dbb31e2d6.html",
+  "sha256": "279dbb31e2d6a69a2bdbde3008bfba254920ef36519bee8df20c45c739c7f8c0",
+  "bytes": 190388
+}

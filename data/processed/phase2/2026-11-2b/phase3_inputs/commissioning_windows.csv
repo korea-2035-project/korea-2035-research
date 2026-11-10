@@ -1,0 +1,194 @@
+evidence_basis,project_key,project_name,technology,capacity_mw,earliest_year_accelerated,central_year,latest_year_conservative,included_in,cod_basis,evidence_level,uncertainty_flags
+incl_secondary_press,G100000900970,Handong Pyongdae Offshore wind farm,offshore_wind,105,2028,2030,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000900973,Taean wind farm,offshore_wind,504,2030,2030,NA,accelerated;central,evidence_target_year,discovered,target_from_secondary_press
+incl_secondary_press,G100000900975,Anma-Do Offshore wind farm [phase 1],offshore_wind,226,2027,2029,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000900976,Anma-Do Offshore wind farm [phase 2],offshore_wind,306,2027,2029,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000901017,Aphae wind farm [phase 1],offshore_wind,84,2028,2030,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000901019,Dadaepo wind farm,offshore_wind,96,2028,2030,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000901055,Sinan Wui wind farm,offshore_wind,390,2029,2029,2029,accelerated;central;conservative,evidence_target_year,milestone_verified,
+incl_secondary_press,G100000901079,Southwest Offshore wind farm [phase 2],offshore_wind,400,2028,2030,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000901276,Incheon Ongjin Offshore wind farm,offshore_wind,256,2029,2031,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000901299,Jeonbuk Gochang Offshore wind farm,offshore_wind,76,2026,2028,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000920880,Haeuli Floating Offshore Wind Power [phase 2],offshore_wind,495,2029,2031,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000920941,Wandogeumil Offshore wind farm [phase 1],offshore_wind,200,2026,2028,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000920942,Wandogeumil Offshore wind farm [phase 2],offshore_wind,400,2026,2028,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100000920953,Yeonggwang Nakwol offshore wind power generation project,offshore_wind,359.1,2026,2026,2026,accelerated;central;conservative,evidence_target_year,milestone_verified,allocation_assumption:commissioning_period_unresolved_mw;target_from_secondary_press
+incl_secondary_press,G100000920955,Yeonggwang Yawol Offshore wind farm,offshore_wind,104,2029,2029,NA,accelerated;central,evidence_target_year,existence_verified,
+incl_secondary_press,G100000920962,Yeosu Geum Odo Offshore wind farm,offshore_wind,152,2030,2030,NA,accelerated;central,evidence_target_year,discovered,target_from_secondary_press
+incl_secondary_press,G100000927445,Admiral Lee Offshore wind farm,offshore_wind,1500,2030,NA,NA,accelerated,scenario_lead_time_assumption,discovered,lead_time_from_licence
+incl_secondary_press,G100000927565,Hanbando offshore wind farm,offshore_wind,1125,2030,NA,NA,accelerated,scenario_lead_time_assumption,milestone_verified,lead_time_from_licence
+incl_secondary_press,G100001055596,Yeonggwang Hanbit offshore wind farm,offshore_wind,344,2029,2031,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100001055642,Haesong offshore wind farm [phase 3],offshore_wind,504,2029,2031,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_secondary_press,G100001055656,Shinan Hugwang offshore wind farm,offshore_wind,323,2030,NA,NA,accelerated,scenario_lead_time_assumption,discovered,lead_time_from_licence
+incl_tracker,G100000801059,Dangjin Yeomhae Farmland solar farm [phase 1],solar_utility,50,2026,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000801507,Saemangeum Floating solar farm [phase 1],solar_utility,300,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000811018,GS Dangjin solar farm [phase 1],solar_utility,120,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000811019,GS Dangjin solar farm [phase 2],solar_utility,50,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000811023,Jeungdo Light and Solar power project,solar_utility,100,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000811024,Jeungdo solar farm,solar_utility,36,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000811031,Sumang Solar Power Plant,solar_utility,100,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000834880,Shindasan Energy solar farm,solar_utility,90,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000834888,Taean Hatdeolwon solar farm,solar_utility,60,2026,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000834890,Wonho Lee Floating solar farm,solar_utility,43,2026,2027,2028,accelerated;central;conservative,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000834892,Yeonggwang Green Solar Power Plant,solar_utility,90,2026,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000900970,Handong Pyongdae Offshore wind farm,offshore_wind,105,2028,2028,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000900973,Taean wind farm,offshore_wind,504,2029,2029,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000900975,Anma-Do Offshore wind farm [phase 1],offshore_wind,226,2029,2029,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000900976,Anma-Do Offshore wind farm [phase 2],offshore_wind,306,2029,2029,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000901017,Aphae wind farm [phase 1],offshore_wind,84,2028,2028,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000901019,Dadaepo wind farm,offshore_wind,96,2028,2028,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000901023,Yeosu Samsan wind farm [phase 1],offshore_wind,320,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901025,Yeongwang Yawol wind farm [phase 1],offshore_wind,104,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901026,Yeongwang Yawol wind farm [phase 2],offshore_wind,10,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901040,Donghae 1 wind farm,offshore_wind,200,2030,NA,NA,accelerated,tracker_target_year,existence_verified,
+incl_tracker,G100000901045,Cheongsapo wind farm,offshore_wind,40,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000901053,Haenam Maewol Offshore wind farm,offshore_wind,96,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000901054,Yangyang Suri wind farm,onshore_wind,94,2027,2027,2027,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000901055,Sinan Wui wind farm,offshore_wind,390,2028,2028,2028,accelerated;central;conservative,tracker_target_year,milestone_verified,
+incl_tracker,G100000901063,Wando Kolon Global wind farm,offshore_wind,400,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901065,Sinan (KEPCO) wind farm [phase 1],offshore_wind,408,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901076,Boryeong wind farm,offshore_wind,1000,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901077,Mundo Offshore wind farm [phase 1],offshore_wind,400,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000901078,Mundo Offshore wind farm [phase 2],offshore_wind,440,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000901079,Southwest Offshore wind farm [phase 2],offshore_wind,400,2031,2031,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000901080,Southwest Offshore wind farm [phase 3],offshore_wind,2000,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901104,Eouido wind farm,offshore_wind,99,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000901114,Donghae White Heron wind farm [phase 1],offshore_wind,495,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901115,Donghae White Heron wind farm [phase 2],offshore_wind,495,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901116,Donghae White Heron wind farm [phase 3],offshore_wind,510,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901132,Donghae KF wind farm [phase 1],offshore_wind,400,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901133,Donghae KF wind farm [phase 2],offshore_wind,400,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901134,Donghae KF wind farm [phase 3],offshore_wind,450,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000901209,Yukbaeksan wind farm,onshore_wind,33,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000901276,Incheon Ongjin Offshore wind farm,offshore_wind,256,2029,2031,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_tracker,G100000901299,Jeonbuk Gochang Offshore wind farm,offshore_wind,76,2028,2028,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000901482,Shinan Eoul Offshore wind farm,offshore_wind,99,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920841,Ansan Pungdo Offshore wind farm,offshore_wind,200,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920843,Bobae Jindo Offshore wind farm,offshore_wind,690,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920845,Bonghwa wind farm,onshore_wind,45,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920846,Cheongsong Bunam wind farm,onshore_wind,42,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920847,Cheongsong Myeonbongsan Wind Power Plant,onshore_wind,42,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000920848,Chuncheon Noratjae wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920855,Gampo Find Green wind farm,onshore_wind,50,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920857,Gangneung Sanseongwoori wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920858,Gangneung (Dongkuk S&C) wind farm,onshore_wind,84,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920859,Gangwon Goseong wind farm,onshore_wind,333,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920860,Geoje wind farm,onshore_wind,40,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920861,Geomundo Offshore wind farm,offshore_wind,504,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920864,Gogunsan wind farm,onshore_wind,90,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920865,Goheung Sisan Offshore wind farm,offshore_wind,352,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920866,Goheung wind farm,onshore_wind,54,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920868,Gokseong Green wind farm,onshore_wind,42,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920871,Gullupdo Offshore wind farm,offshore_wind,255,2030,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920872,Gunghang Offshore wind farm,offshore_wind,240,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920875,Haegi Cheongsapo Offshore wind farm,offshore_wind,40,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920876,Haenam Biryongsan wind farm,onshore_wind,32,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920879,Haeuli Floating Offshore Wind Power [phase 1],offshore_wind,495,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920880,Haeuli Floating Offshore Wind Power [phase 2],offshore_wind,495,2028,2028,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000920881,Haeuli Floating Offshore Wind Power [phase 3],offshore_wind,510,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920882,Hongcheon Wayari Onshore wind farm,onshore_wind,38,2026,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920883,Incheon offshore wind farm [phase 1],offshore_wind,800,2030,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920884,Jaeun Resident wind farm,onshore_wind,29,2027,2028,2030,accelerated;central;conservative,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920887,Jeogu wind farm,onshore_wind,36,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920888,Jeollanam-do Sinan Offshore wind farm,offshore_wind,300,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920889,Jeongseon Baekjeon 2 wind farm,onshore_wind,39,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920890,Jeongseon Baekjeon wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920891,Jeongseon Beolmunjae wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920892,Jeongseon Gasan wind farm,onshore_wind,36,2027,2027,2027,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000920893,Jeonnam (SK E&C) wind farm [phase 2],offshore_wind,399,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920894,Jeonnam (SK E&C) wind farm [phase 3],offshore_wind,399,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920896,Jwasari Offshore wind farm,offshore_wind,360,2031,2031,2031,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000920897,Maenggoldo Offshore wind farm [phase 1],offshore_wind,300,2026,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920898,Maenggoldo Offshore wind farm [phase 2],offshore_wind,300,2026,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920899,Maewolhae Offshore wind farm,offshore_wind,96,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920901,Munmubaram wind farm [phase 1],offshore_wind,375,2030,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920905,Naehyun wind farm,onshore_wind,71.4,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920906,Nambu wind farm,onshore_wind,85,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920907,Namhae Mangunsan wind farm,onshore_wind,36,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920912,Pohang Cheongheung wind power generation project,onshore_wind,70,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920913,Pohang Homigot wind farm,onshore_wind,66,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920914,Punggok wind farm,onshore_wind,99,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920917,Pyeongchang Soksa wind farm,onshore_wind,40,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920919,Samcheok Cheonbong wind farm,onshore_wind,139,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920920,Samcheok Dogye wind farm,onshore_wind,50,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920922,Samcheok Naebongsan wind farm,onshore_wind,30.4,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920923,Samcheok Nogok wind farm,onshore_wind,84,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920924,Samcheok wind farm,onshore_wind,201,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920925,Sancheong Duncheolsan wind farm,onshore_wind,37,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920927,Sinaneo offshore wind farm,offshore_wind,99,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920929,Southeast Coast Float Offshore wind farm,offshore_wind,136,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920931,Taebaek Geumdae Eco wind farm,onshore_wind,111,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920932,Taebaek Hanbaek wind farm,onshore_wind,40,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920933,Uiseong wind power generation project,onshore_wind,78,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920937,Ulsan Offshore Floating wind farm [phase 1],offshore_wind,375,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920938,Ulsan Offshore Floating wind farm [phase 2],offshore_wind,750,2033,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920941,Wandogeumil Offshore wind farm [phase 1],offshore_wind,200,2026,2026,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000920942,Wandogeumil Offshore wind farm [phase 2],offshore_wind,400,2026,2026,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100000920943,Yanggu Green wind farm,onshore_wind,40,2026,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920945,Yeongcheon wind farm,onshore_wind,37.2,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920946,Yeongdeok Dongdaesan wind farm,onshore_wind,27,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920948,Yeongdeok Namjeong wind farm,onshore_wind,56,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920949,Yeongdeok No. 1 wind farm,onshore_wind,77,2027,2027,2027,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000920950,Yeongdeok No. 2 wind farm,onshore_wind,93.2,2030,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920951,Yeonggwang Chilsan Offshore wind farm,offshore_wind,160,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920952,Yeonggwang Duwoori Offshore wind farm,offshore_wind,50,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920953,Yeonggwang Nakwol offshore wind power generation project,offshore_wind,359.1,2026,2026,2026,accelerated;central;conservative,tracker_target_year,milestone_verified,allocation_assumption:commissioning_period_unresolved_mw
+incl_tracker,G100000920955,Yeonggwang Yawol Offshore wind farm,offshore_wind,104,2029,2029,NA,accelerated;central,evidence_target_year,existence_verified,
+incl_tracker,G100000920956,Yeongil Wind Power Plant,onshore_wind,53,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920957,Yeongwol Guryong wind farm,onshore_wind,60,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920958,Yeongwol Samdongsan wind farm,onshore_wind,30.4,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920959,Yeongwol wind farm,onshore_wind,46,2027,2028,2030,accelerated;central;conservative,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000920962,Yeosu Geum Odo Offshore wind farm,offshore_wind,152,2030,2030,NA,accelerated;central,evidence_target_year,discovered,target_from_secondary_press
+incl_tracker,G100000920963,Yeosu Gwangpyeong offshore wind power generation project,offshore_wind,809,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920964,Yeosu Samsan Offshore wind farm,offshore_wind,216,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000920967,Yongyumuuijawol Offshore wind farm,offshore_wind,320,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927442,Abalone offshore wind farm,offshore_wind,1500,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927445,Admiral Lee Offshore wind farm,offshore_wind,1500,2030,NA,NA,accelerated,scenario_lead_time_assumption,discovered,lead_time_from_licence
+incl_tracker,G100000927477,Bonghwa Uguchi-ri wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927546,Gimcheon wind farm,onshore_wind,26,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100000927562,Haeje wind farm,onshore_wind,22,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927565,Hanbando offshore wind farm,offshore_wind,1125,2030,NA,NA,accelerated,scenario_lead_time_assumption,milestone_verified,lead_time_from_licence
+incl_tracker,G100000927571,Hexicon Pohang offshore wind farm,offshore_wind,800,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927577,Hongcheon Yuljeon wind farm,onshore_wind,68.2,2026,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927598,Jeongseon Sindong wind farm,onshore_wind,23,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927599,Jeongseonnamsa wind farm,onshore_wind,20,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927683,Pohang Bihak wind farm,onshore_wind,90,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927696,Samcheok Cheolma wind farm,onshore_wind,72,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927698,Samcheok Geundeok wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927700,Samcheok Maemakjae wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927701,Samcheok Pyeongsan wind farm,onshore_wind,20,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927702,Samcheok Sanyang wind farm,onshore_wind,40,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927720,Taebaek Geumbong wind farm [phase 1],onshore_wind,28,2027,2028,2030,accelerated;central;conservative,scenario_lead_time_assumption,existence_verified,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927739,Uljin Gilgok wind farm,onshore_wind,61,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927755,Yeongdeok Mundeungsan Mountain wind farm,onshore_wind,45,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927756,Yeongdeok Yeonghae wind farm,onshore_wind,18,2028,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927758,Yeongwol Jeopsan wind farm,onshore_wind,36,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100000927759,Yeosu Dado Offshore wind farm [phase 1],offshore_wind,256,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927760,Yeosu Dado Offshore wind farm [phase 2],offshore_wind,376,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100000927761,Yeosu Dado Offshore wind farm [phase 3],offshore_wind,640,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001022917,Yeosu Mundo Offshore wind farm,offshore_wind,400,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001022918,Yeosu Mundo 2 Offshore wind farm,offshore_wind,440,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001022919,Oebyeongdo Offshore wind farm,offshore_wind,517.1,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001022920,Goseong Ganseong wind farm,onshore_wind,21,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001022921,Inje Myeongdangsan wind farm,onshore_wind,31.5,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001022922,Pohang Eco Land wind farm,onshore_wind,96.6,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001022923,Goheung Donggang wind farm,onshore_wind,52,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001023082,Goheung Hamil Solar Power Plant,solar_utility,98,2031,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001023084,Green Tech City solar farm [phase 1],solar_utility,33,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100001023085,Green Tech City solar farm [phase 2],solar_utility,33,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100001054923,Munmubaram wind farm [phase 3],offshore_wind,375,2030,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001055142,Incheon offshore wind farm [phase 2],offshore_wind,800,2028,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100001055350,Hajang 5 wind farm,onshore_wind,13.5,2026,2026,2026,accelerated;central;conservative,tracker_target_year,discovered,
+incl_tracker,G100001055393,Gangneung wind farm,onshore_wind,40,2029,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001055422,Jindo-gun Sopo-ri solar farm [phase 1],solar_utility,68,2033,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001055423,Jindo-gun Sopo-ri solar farm [phase 2],solar_utility,32,2033,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001055427,Dongjin wind farm,onshore_wind,31,2027,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001055428,Gyeongju Dasan wind farm,onshore_wind,21,2027,NA,NA,accelerated,scenario_lead_time_assumption,discovered,anchor_tracker_status_date;lead_time_from_gem_stage_floor
+incl_tracker,G100001055596,Yeonggwang Hanbit offshore wind farm,offshore_wind,344,2029,2029,NA,accelerated;central,tracker_target_year,discovered,
+incl_tracker,G100001055598,Yeonggwang Gaki offshore wind farm,offshore_wind,400,2033,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001055599,Goheung Tanggeonyeo offshore wind farm,offshore_wind,160,2034,NA,NA,accelerated,tracker_target_year,discovered,
+incl_tracker,G100001055642,Haesong offshore wind farm [phase 3],offshore_wind,504,2029,2031,NA,accelerated;central,scenario_lead_time_assumption,discovered,lead_time_from_auction_award
+incl_tracker,G100001055656,Shinan Hugwang offshore wind farm,offshore_wind,323,2030,NA,NA,accelerated,scenario_lead_time_assumption,discovered,lead_time_from_licence
+primary_verified,G100000901055,Sinan Wui wind farm,offshore_wind,390,2029,2029,2029,accelerated;central;conservative,evidence_target_year,milestone_verified,
+primary_verified,G100000920953,Yeonggwang Nakwol offshore wind power generation project,offshore_wind,359.1,2027,2028,2029,accelerated;central;conservative,scenario_lead_time_assumption,milestone_verified,allocation_assumption:commissioning_period_unresolved_mw;lead_time_from_construction_start
+primary_verified,G100000927565,Hanbando offshore wind farm,offshore_wind,1125,2030,NA,NA,accelerated,scenario_lead_time_assumption,milestone_verified,lead_time_from_licence

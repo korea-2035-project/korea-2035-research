@@ -98,7 +98,7 @@ def test_register_reconciles_with_audit(built):
     assert ck["matches"].all(), ck[~ck["matches"]].to_dict("records")
     ov = built["sheets"]["1 Project Overview"][0][2]
     assert len(ov) == 372 and ov["canonical_project_id"].is_unique
-    assert ov["confirmed_counted_mw"].sum() == pytest.approx(85920.685, abs=0.05)
+    assert ov["confirmed_counted_mw"].sum() == pytest.approx(built["inp"]["before_after"]["confirmed_mw"].sum(), abs=1e-6)
     assert set(ov["identity"]) == {"confirmed unique"}
 
 
@@ -137,7 +137,8 @@ def test_top50_shares_and_tracker_only_list(built):
     t50, share, trk = top[0][2], top[1][2].set_index("measure"), top[2][2]
     assert len(t50) == 50 and t50["pipeline_mw"].is_monotonic_decreasing
     assert share.at["Top 25", "share_of_confirmed_pipeline_pct"] < share.at["Top 50", "share_of_confirmed_pipeline_pct"] <= 100
-    assert share.at["All confirmed non-terminal pipeline", "pipeline_mw"] == pytest.approx(52696.2, abs=0.05)
+    sens = built["inp"]["unresolved_identity_sensitivity"]
+    assert share.at["All confirmed non-terminal pipeline", "pipeline_mw"] == pytest.approx(sens["confirmed_pipeline_mw"].sum(), abs=1e-6)
     pipe = built["_pipe"].set_index("canonical_project_id")
     assert pipe.loc[trk["canonical_project_id"], "tracker_only"].all()
     wu = t50[t50["technology"].str.startswith("wind - type unclassified")]
@@ -146,7 +147,8 @@ def test_top50_shares_and_tracker_only_list(built):
 
 def test_research_sheet_covers_unsearched_projects_and_ranks(built):
     res = built["_research"]
-    assert int(res["in_103_not_yet_searched"].sum()) == 103
+    pub = built["inp"]["published_information_audit"]
+    assert int(res["material_project_not_yet_searched"].sum()) == int((pub[register.PUB_COLS] == "not_yet_searched").any(axis=1).sum())
     assert res["priority_rank"].tolist() == list(range(1, len(res) + 1))
     assert res["impact_tier"].is_monotonic_increasing
     assert res["first_document_to_search"].astype(bool).all()
@@ -161,7 +163,7 @@ def test_workbook_written_with_nine_sheets_and_reproducible(built, tmp_path):
         register.write(p, built["sheets"], as_of, built["checks"])
         paths.append(p)
     wbs = [load_workbook(p, read_only=True) for p in paths]
-    assert len(wbs[0].sheetnames) == 9
+    assert len(wbs[0].sheetnames) == (10 if built["inp"].get("phase2b") is not None else 9)
     for name in wbs[0].sheetnames:
         a = [tuple(r) for r in wbs[0][name].iter_rows(values_only=True)]
         b = [tuple(r) for r in wbs[1][name].iter_rows(values_only=True)]

@@ -851,6 +851,670 @@
           "sha256": "d41b29427aec1f0c364dd5dffa78cac08ca7d7c8acbbaa0730d5f026809bf990"
         }
       ]
+    },
+    "phase2:2026-11-2b": {
+      "run_timestamp_utc": "2026-11-10T10:56:33+00:00",
+      "producing_script": "src/korea2035/phase2/pipeline.py",
+      "git_revision": "fa45f85d469657dd718608bdf4b453fbbcaa566c+dirty",
+      "git_dirty_paths": [
+        "README.md",
+        "config/phase2.yaml",
+        "data/phase2/dependencies.csv",
+        "data/phase2/evidence/manual_evidence.csv",
+        "data/phase2/evidence/manual_sources.csv",
+        "data/phase2/identity_decisions.csv",
+        "data/phase2/phase2b_baseline_hashes.csv",
+        "data/phase2/phase2b_search_log.csv",
+        "data/phase2/sources_phase2.csv",
+        "data/processed/phase2/2026-11-2b/",
+        "data/raw/phase2/dev_equinor_south_korea_page/",
+        "data/raw/phase2/dev_oceanwinds_hanbando_licence/",
+        "data/raw/phase2/press_asiae_20240624_gsdangjin/",
+        "data/raw/phase2/press_asiae_20260406_corio/",
+        "data/raw/phase2/press_asiae_20260708_taean/",
+        "data/raw/phase2/press_asiae_20260721_hugwang/",
+        "data/raw/phase2/press_edaily_20260409_exits/",
+        "data/raw/phase2/press_electimes_20260105_firefly/",
+        "data/raw/phase2/press_enerdata_abalone_permit/",
+        "data/raw/phase2/press_hankookilbo_20261019_exits/",
+        "data/raw/phase2/press_hankyung_20260312_haeuli/",
+        "data/raw/phase2/press_hankyung_20261109_ulsan/",
+        "data/raw/phase2/press_heraldk_20260121_ulsan/",
+        "data/raw/phase2/press_heraldk_20260616_wandogeumil/",
+        "data/raw/phase2/press_jjan_20260707_gunsan_eocheongdo/",
+        "data/raw/phase2/press_mt_20260420_incheon/",
+        "data/raw/phase2/press_mtn_20250423_yeonggwang_yaksu/",
+        "data/raw/phase2/press_newstomato_20181030_saemangeum/",
+        "data/raw/phase2/press_offshorewindbiz_20250703_admiral_lee/",
+        "data/raw/phase2/press_ulsanmaeil_20260114_graywhale/",
+        "research/phase2_data_dictionary.md",
+        "research/phase2_methodology.md",
+        "results/phase2/2026-11-2b/",
+        "results/phase2/project_register_2026-11-2b.checks.csv",
+        "results/phase2/project_register_2026-11-2b.xlsx",
+        "src/korea2035/phase2/audit.py",
+        "src/korea2035/phase2/phase2b.py",
+        "src/korea2035/phase2/pipeline.py",
+        "src/korea2035/phase2/projects.py",
+        "src/korea2035/phase2/register.py",
+        "src/korea2035/phase2/validation.py",
+        "tests/test_phase2_register.py",
+        "tests/test_phase2b.py"
+      ],
+      "python": "3.11.13",
+      "validation_status": "PARTIAL",
+      "inputs": [
+        {
+          "path": "data/phase2/sources_phase2.csv",
+          "sha256": "db6a6e3b0ee5edd4aa17ef957d9269c60c48c2c2ed578f960b7455c3eff48b77"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_ewp_renewables/datagokr_ewp_renewables__9e4669937a28.csv",
+          "sha256": "9e4669937a281dcbd13e1c0cfc9e2ffe18637f9b765dc9c41e6efe37b05d7ae5"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_gangwon_licences/datagokr_gangwon_licences__e00a774c74c1.csv",
+          "sha256": "e00a774c74c17d0ec4e2c5ef30a1e991214408e04fab125f987b0875f069e914"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_gyeongju_licences/datagokr_gyeongju_licences__a0293b67956e.csv",
+          "sha256": "a0293b67956e2dad68a5230f48bd6a526c7ab201b83161fa525f074f6585f607"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_jeju_wind_status/datagokr_jeju_wind_status__1f9081235fd0.csv",
+          "sha256": "1f9081235fd0716a7c05e6c3bf48fd0fb447fe4efa8479fd96bac6f44734b57d"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_jejuenergy_plants/datagokr_jejuenergy_plants__f074e7ea6e8f.csv",
+          "sha256": "f074e7ea6e8fd23ffb4d61839a962e6279a3972d7b896d261da9922fb5456766"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_khnp_major_projects/datagokr_khnp_major_projects__c3faef02635d.csv",
+          "sha256": "c3faef02635dff523ad4be3712e8665cfe0269428b56ba8f1a6b302200268055"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_khnp_operating_renewables/datagokr_khnp_operating_renewables__fe6c39ee3feb.csv",
+          "sha256": "fe6c39ee3febd5267a23f254c37c54f9c19cee4bfe0823560be3717524b9ab0c"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_koen_group_facilities/datagokr_koen_group_facilities__b409f60d6ef2.csv",
+          "sha256": "b409f60d6ef2df7697e0d86129aece210becdc2bf0b694877ab6cd94f2ffac94"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_koen_renewables/datagokr_koen_renewables__9e76ce708069.csv",
+          "sha256": "9e76ce708069c1c4d1ac788ce9677210a8bd2a0e191e29f330ddd4cf52f04be3"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_komipo_renewables/datagokr_komipo_renewables__6e4d78feee33.csv",
+          "sha256": "6e4d78feee339b8a75378ece983eba34a63aa51a1c6ff8c7e0b8ad139153afa0"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_kospo_development_plan/datagokr_kospo_development_plan__399c2a353f2f.csv",
+          "sha256": "399c2a353f2f04172330fb8a6f55933e224de94fb86138d36cb7f197fbced06a"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_kospo_renewable_facilities/datagokr_kospo_renewable_facilities__5b2eb5c1bf21.csv",
+          "sha256": "5b2eb5c1bf211a4041b0a287038017fd51ce5e4c651e0f4bc8cf4bb57adcafa2"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_kospo_wind_operation/datagokr_kospo_wind_operation__0dbff7d0573d.csv",
+          "sha256": "0dbff7d0573d19bc7dff6777d0caa5a577b851a1b1f3381d9442de40ab533b32"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_kowepo_renewables/datagokr_kowepo_renewables__f75897dddae3.csv",
+          "sha256": "f75897dddae3c576a869b2b2f3018452d39bb66ed9ec83e7ade29f7ba3579ea1"
+        },
+        {
+          "path": "data/raw/phase2/datagokr_kowepo_wind/datagokr_kowepo_wind__abdcb871a204.csv",
+          "sha256": "abdcb871a204bee2e695722046d37ef32ce31349737707413b623df9ee63642d"
+        },
+        {
+          "path": "data/raw/phase2/dev_equinor_south_korea_page/dev_equinor_south_korea_page__ba0d1c9cce3f.html",
+          "sha256": "ba0d1c9cce3f7475ab0afd48d55967ea256f17338fa33e338db789276c5ac1dd"
+        },
+        {
+          "path": "data/raw/phase2/dev_oceanwinds_hanbando_licence/dev_oceanwinds_hanbando_licence__2265268946fd.html",
+          "sha256": "2265268946fdf9543e8b3eb4d7bb7b02d82c954792c9cee966b81bb3945f0b0e"
+        },
+        {
+          "path": "data/raw/phase2/developer_cip_vena_taean_2025/developer_cip_vena_taean_2025__15054a3fa411.html",
+          "sha256": "15054a3fa411598b4d0d13ef3957e1d35ef290f5f2ec106e1029190b3c5f4eb2"
+        },
+        {
+          "path": "data/raw/phase2/gem_gspt_2026_02/Global-Solar-Power-Tracker-February-2026__99f44fd162fa.xlsx",
+          "sha256": "99f44fd162faff436cbc7c1edf7a8a486c4e32746a9786778362ca4688d39959"
+        },
+        {
+          "path": "data/raw/phase2/gem_gwpt_2026_02/Global-Wind-Power-Tracker-February-2026__5d828a1b5d9a.xlsx",
+          "sha256": "5d828a1b5d9a2b862aa009c23639e05fb2b3e0ad14baf0c8c9b83cc115a43210"
+        },
+        {
+          "path": "data/raw/phase2/kea_nre_statistics_2024_summary_pdf/kea_2024_summary_pdf__b7469df4b962.pdf",
+          "sha256": "b7469df4b9627a9cdcfae788352ceb934e691190c57a1943a2b758297abc7fbe"
+        },
+        {
+          "path": "data/raw/phase2/kea_nre_statistics_2024_table1/kea_2024_table1__328ff7e0b8ad.xlsx",
+          "sha256": "328ff7e0b8adecc2603449e8091f12db29e23b613b8ce54b13403570cf7fcf26"
+        },
+        {
+          "path": "data/raw/phase2/kea_nre_statistics_2024_table3/kea_2024_table3__0daba4007eb1.xlsx",
+          "sha256": "0daba4007eb113d9148f7b98baa3553ab3d611a95ce7e53a371ab9611bcf18e1"
+        },
+        {
+          "path": "data/raw/phase2/law_owsa_current_text/law_owsa_current_text__afbbf6354a4d.html",
+          "sha256": "afbbf6354a4d7993247587941df5c776c496b55e4cad44852508cae436b02af9"
+        },
+        {
+          "path": "data/raw/phase2/mcee_pr_20260630_offshore_auction/mcee_pr_20260630_offshore_auction__5c189bf007e8.pdf",
+          "sha256": "5c189bf007e8846d174f5f9c134ca89c74eab4335a71975c67de49196179258f"
+        },
+        {
+          "path": "data/raw/phase2/mcee_pr_20260716_sinanwui_construction/mcee_pr_20260716_sinanwui_construction__636e52e5d085.pdf",
+          "sha256": "636e52e5d0857089a2219a77b729a110ce31ae8d9ae629be6ccb8a04bc83ba87"
+        },
+        {
+          "path": "data/raw/phase2/mcee_pr_20260929_grid_innovation/mcee_pr_20260929_grid_innovation__c90d78464ed4.pdf",
+          "sha256": "c90d78464ed4cd9b83abb69a879403d8ce01ad9c80b3855d69db16f4032e60d0"
+        },
+        {
+          "path": "data/raw/phase2/mcee_pr_20261030_offshore_auction_notice/mcee_pr_20261030_offshore_auction_notice__4a5cf6762d15.pdf",
+          "sha256": "4a5cf6762d152f65b98ca0b3941c53c9ca62d9689a31eeb0e2a25843c005c5d1"
+        },
+        {
+          "path": "data/raw/phase2/motie_11th_bp_annex_pdf/motie_11th_bp_annex_pdf__023736c53f6f.pdf",
+          "sha256": "023736c53f6f6abdb253f8c1744f15dbe1752f77cfdf6e9175953a6b35cc9f29"
+        },
+        {
+          "path": "data/raw/phase2/motie_11th_bp_reference_pdf/motie_11th_bp_reference_pdf__07ff6ad765ba.pdf",
+          "sha256": "07ff6ad765ba616caae02c5742f438757755c2f68a0cbe370a09e1a903e5e4fe"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20180719_tamra_visit/motie_pr_20180719_tamra_visit__6982e510ff10.html",
+          "sha256": "6982e510ff104c3a28c38ba2121557dbc8ea6aed29f2db178e41e6bb0c0ea342"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20231220_wind_auction/motie_pr_20231220_wind_auction__52d59b5621ca.html",
+          "sha256": "52d59b5621ca79e58096ea7c5342795ac13f9593dc0c2f1fddab1eb51092e7ab"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20241219_wind_auction/motie_pr_20241219_wind_auction__422703a344ff.html",
+          "sha256": "422703a344ff2719c192873f3d660a75db0dc8c9c84067f75849fd2d228fdbf0"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20250212_jeonbuk_cluster/motie_pr_20250212_jeonbuk_cluster__9949cbc3563e.html",
+          "sha256": "9949cbc3563ed86f55223b74c2f8df43829e39a32726b3faddb1125ac45d0fc3"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20250221_11th_basic_plan/motie_pr_20250221_11th_basic_plan__5362fa040d10.html",
+          "sha256": "5362fa040d108bc39b3f4a5d56f5724b29c0e48885cddb6d55eb48d2407acbac"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20250318_owsa_cabinet/motie_pr_20250318_owsa_cabinet__2805a151e5b5.html",
+          "sha256": "2805a151e5b52687a768aee763c83fa231d5ab636d494993ae9a0a65b0218539"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20250422_shinan_cluster/motie_pr_20250422_shinan_cluster__014a61b11b3c.html",
+          "sha256": "014a61b11b3ce2def8aea22146206f60ae27d20fdda9f5d852150b7f7ca30839"
+        },
+        {
+          "path": "data/raw/phase2/motie_pr_20250901_offshore_auction/motie_pr_20250901_offshore_auction__b0f206b823bd.html",
+          "sha256": "b0f206b823bde6cf53e13dce204ce46d22076b0364f6c10b83c8737211360292"
+        },
+        {
+          "path": "data/raw/phase2/press_asiae_20240624_gsdangjin/press_asiae_20240624_gsdangjin__5e0fc7f11841.html",
+          "sha256": "5e0fc7f118416234bff75b480f6f74977d4dbc4580bce4723bc87bdfe54ff1d1"
+        },
+        {
+          "path": "data/raw/phase2/press_asiae_20251210_nakwol/press_asiae_20251210_nakwol__45699db19bb0.html",
+          "sha256": "45699db19bb092586b266d5a7abfb71ae0b6b1566cf9988c9c8b2240b6e44f10"
+        },
+        {
+          "path": "data/raw/phase2/press_asiae_20260406_corio/press_asiae_20260406_corio__5209853d0dcd.html",
+          "sha256": "5209853d0dcd39be2c889c27222f0afdf9ca514715a0dcbd7844180bb18e4e2b"
+        },
+        {
+          "path": "data/raw/phase2/press_asiae_20260708_taean/press_asiae_20260708_taean__547442314a7d.html",
+          "sha256": "547442314a7d88bdebc86e6c41dd5fc3452d855a902e0b0ec2b426ccd96c49c9"
+        },
+        {
+          "path": "data/raw/phase2/press_asiae_20260721_hugwang/press_asiae_20260721_hugwang__9fa08abcb54c.html",
+          "sha256": "9fa08abcb54c09a7b6e94d111ce5c34e3761a340a2d521aae05934475f900487"
+        },
+        {
+          "path": "data/raw/phase2/press_asiatoday_20260630_awards/press_asiatoday_20260630_awards__8de1d4d1edda.html",
+          "sha256": "8de1d4d1edda8df21e6c140b6dd2c64f4bdae60391b2f27281bd805b37b272b2"
+        },
+        {
+          "path": "data/raw/phase2/press_ceoscore_20251211_jeonnam1/press_ceoscore_20251211_jeonnam1__f38c2b2aabc4.html",
+          "sha256": "f38c2b2aabc48a2905b2b2c74e0953ae098fe022463f359a0494c5268cf1f6a9"
+        },
+        {
+          "path": "data/raw/phase2/press_edaily_20260409_exits/press_edaily_20260409_exits__f66632c28573.html",
+          "sha256": "f66632c28573aeeab69b04e9137e5cda2d82e420db5360ddc94f7de23e052294"
+        },
+        {
+          "path": "data/raw/phase2/press_electimes_20260105_firefly/press_electimes_20260105_firefly__279dbb31e2d6.html",
+          "sha256": "279dbb31e2d6a69a2bdbde3008bfba254920ef36519bee8df20c45c739c7f8c0"
+        },
+        {
+          "path": "data/raw/phase2/press_enerdata_abalone_permit/press_enerdata_abalone_permit__dc23a9f4521c.html",
+          "sha256": "dc23a9f4521c45115a2532ad41be8a8371868fa8a57b3dfe15b452c3752d6811"
+        },
+        {
+          "path": "data/raw/phase2/press_energydaily_20260630_awards/press_energydaily_20260630_awards__32bd93405f0b.html",
+          "sha256": "32bd93405f0b4aead0274bc19311c7738d2905fdf03dbd1d7c8539936a821499"
+        },
+        {
+          "path": "data/raw/phase2/press_etnews_20260929_honam_grid/press_etnews_20260929_honam_grid__dfa8ef7e454e.html",
+          "sha256": "dfa8ef7e454ecf92f76a1053e0a8e133023aea25854a76d74d34ca88023c6b2c"
+        },
+        {
+          "path": "data/raw/phase2/press_etoday_hanwha_sinanwui_award/press_etoday_hanwha_sinanwui_award__928ac1179e81.html",
+          "sha256": "928ac1179e8114af317bd2ee80964af1a9ce5b155987a0e8dcfc99407e72eb43"
+        },
+        {
+          "path": "data/raw/phase2/press_fnnews_20261020_hanlim/press_fnnews_20261020_hanlim__6d698b5d4b13.html",
+          "sha256": "6d698b5d4b13a152458ce90e643f5da19f0e1fa114e2dba9a0506b8605b7f61b"
+        },
+        {
+          "path": "data/raw/phase2/press_hankookilbo_20261019_exits/press_hankookilbo_20261019_exits__e75aa1ebdabd.html",
+          "sha256": "e75aa1ebdabd32a9e631076b4c93cacd9e2389fa22f5b9e470e0cf531180957e"
+        },
+        {
+          "path": "data/raw/phase2/press_hankyung_20250521_jeonnam1/press_hankyung_20250521_jeonnam1__4978a437da2f.html",
+          "sha256": "4978a437da2fdf0b9bf70eecce58ca9eeaaa1a1d7698f2d51c6edb7255c18c12"
+        },
+        {
+          "path": "data/raw/phase2/press_hankyung_20260312_haeuli/press_hankyung_20260312_haeuli__75127cdc6339.html",
+          "sha256": "75127cdc633980e3d939fad560b3e88958da9b03c419aae46318d8a64074b345"
+        },
+        {
+          "path": "data/raw/phase2/press_hankyung_20261109_ulsan/press_hankyung_20261109_ulsan__b5d087ba98d8.html",
+          "sha256": "b5d087ba98d84a1f6c720170d4f4d4fd5ecf43af6068fd856128497df59872b9"
+        },
+        {
+          "path": "data/raw/phase2/press_heraldk_20260121_ulsan/press_heraldk_20260121_ulsan__0ded7e1a7e12.html",
+          "sha256": "0ded7e1a7e12640a1369a66483d7bff611eb8327240b2939d2c2d1de9703c1e1"
+        },
+        {
+          "path": "data/raw/phase2/press_heraldk_20260616_wandogeumil/press_heraldk_20260616_wandogeumil__46735428bfba.html",
+          "sha256": "46735428bfba3ff2fdaae05c69c2d1bca2c9c99540296971ef3b59cf1689aa43"
+        },
+        {
+          "path": "data/raw/phase2/press_jjan_20260707_gunsan_eocheongdo/press_jjan_20260707_gunsan_eocheongdo__04702642da7c.html",
+          "sha256": "04702642da7cd1ef853ee037c9d215b59c28dbc8582d8f47b508049eeb696d2c"
+        },
+        {
+          "path": "data/raw/phase2/press_meconomy_2023_awards/press_meconomy_2023_awards__4784dc09c69b.html",
+          "sha256": "4784dc09c69b1d8abd6d21ea35ab7756d9b619ae2ebbc5c5c6ae89ba0216a3f3"
+        },
+        {
+          "path": "data/raw/phase2/press_metroseoul_20231227_awards/press_metroseoul_20231227_awards__6a658e1977b2.html",
+          "sha256": "6a658e1977b2f8f055839e9889eda845b7ce4484b85a8559bd180f5fcfad2210"
+        },
+        {
+          "path": "data/raw/phase2/press_metroseoul_20251113_komipo/press_metroseoul_20251113_komipo__f7b049e503e9.html",
+          "sha256": "f7b049e503e974c01ff8b45199dcb42067654ad74e8a63d0354c7dee33614b7c"
+        },
+        {
+          "path": "data/raw/phase2/press_metroseoul_20261002_nakwol/press_metroseoul_20261002_nakwol__cf17de852028.html",
+          "sha256": "cf17de852028efe9c8853a2a0606a43f00419a2e99981776ebfccd60d7b0436a"
+        },
+        {
+          "path": "data/raw/phase2/press_mt_20201025_southwest/press_mt_20201025_southwest__136fbe35a5d6.html",
+          "sha256": "136fbe35a5d61997c8ea72015a6c0c1e68e81475ef3574f9c46db9b2a8d49020"
+        },
+        {
+          "path": "data/raw/phase2/press_mt_20260420_incheon/press_mt_20260420_incheon__de4f2b670603.html",
+          "sha256": "de4f2b670603f2397c33236b6ba44cec0a6cb1d78db601d7b97029f8b05dc7fe"
+        },
+        {
+          "path": "data/raw/phase2/press_mtn_20250423_yeonggwang_yaksu/press_mtn_20250423_yeonggwang_yaksu__6e10e6d9f936.html",
+          "sha256": "6e10e6d9f936d1cac6885ea97f01000f18a06629231cfade7e54d93a0949593d"
+        },
+        {
+          "path": "data/raw/phase2/press_mtn_20260630_hanbit_haesong/press_mtn_20260630_hanbit_haesong__d71817b9bc21.html",
+          "sha256": "d71817b9bc210fd8da2cfb67dc3fbb2127a81f258f59dda81544a4023362d77a"
+        },
+        {
+          "path": "data/raw/phase2/press_newsis_20210205_sinan82/press_newsis_20210205_sinan82__204ef0b0480c.html",
+          "sha256": "204ef0b0480cc5ad9b4be5c34819c1e62aacdc840710dd95fa70d74cf9134c6e"
+        },
+        {
+          "path": "data/raw/phase2/press_newstomato_20181030_saemangeum/press_newstomato_20181030_saemangeum__b297bc8be764.html",
+          "sha256": "b297bc8be7641fd829d2b6ddc6195c2124bff127c4f04589736d06025eb7c457"
+        },
+        {
+          "path": "data/raw/phase2/press_newstomato_nakwol/press_newstomato_nakwol__faa9f32931ae.html",
+          "sha256": "faa9f32931ae7200fbcb7a6b15106a859829deefafbc2da21ae44efc602f8920"
+        },
+        {
+          "path": "data/raw/phase2/press_offshorewindbiz_20250703_admiral_lee/press_offshorewindbiz_20250703_admiral_lee__0cbb5bcacb83.html",
+          "sha256": "0cbb5bcacb83dec1cc852c59cf807e0e408fdd098f45bfbe030357737bed62b6"
+        },
+        {
+          "path": "data/raw/phase2/press_offshorewindbiz_20250903_awards/press_offshorewindbiz_20250903_awards__33821e119987.html",
+          "sha256": "33821e119987405526324dcb7ab724908659feb3e6dd89698c22d3962ee5951d"
+        },
+        {
+          "path": "data/raw/phase2/press_riviera_2024_awards/press_riviera_2024_awards__a1b216d3cc49.html",
+          "sha256": "a1b216d3cc4949b6c6f99425cdc050d253046840030113052ef9ca11dad40ea7"
+        },
+        {
+          "path": "data/raw/phase2/press_seoul_20160929_tamra/press_seoul_20160929_tamra__918e913a67f7.html",
+          "sha256": "918e913a67f7c3e6c4b1ca57a268de38dc8faa9db9880f786d58341460872b1d"
+        },
+        {
+          "path": "data/raw/phase2/press_seoul_20260702_geumodo/press_seoul_20260702_geumodo__cca933ff943e.html",
+          "sha256": "cca933ff943ec30e4bc1b60e70571bf65cd970bf804956c81bd1437fafc4ab48"
+        },
+        {
+          "path": "data/raw/phase2/press_smarttoday_gangwon_repowering/press_smarttoday_gangwon_repowering__bbb1b6e7920f.html",
+          "sha256": "bbb1b6e7920f5ffff2f5ea1c6704c62710cdfb5260ec9a31c1a5f5e5dca987c3"
+        },
+        {
+          "path": "data/raw/phase2/press_smarttoday_nakwol_commercial/press_smarttoday_nakwol_commercial__8bdc17a16348.html",
+          "sha256": "8bdc17a163484375a3e258bfaa6b92d74caf2123875669ae808578630c7e0c05"
+        },
+        {
+          "path": "data/raw/phase2/press_tf_owsa_planned_siting/press_tf_owsa_planned_siting__6fd5d992efbd.html",
+          "sha256": "6fd5d992efbde0e20fa273afe40e61f10642354adcf85f2e4e4be3ef8246dea7"
+        },
+        {
+          "path": "data/raw/phase2/press_tgs4c_firefly_backing/press_tgs4c_firefly_backing__4ff7eb83d434.html",
+          "sha256": "4ff7eb83d434a251dea1bd8b9b52d5fc4eb41400d3c7e6bdbe9fb40d40781005"
+        },
+        {
+          "path": "data/raw/phase2/press_twig24_20251210_nakwol/press_twig24_20251210_nakwol__a93e0a2f2bed.html",
+          "sha256": "a93e0a2f2bede98025c433e575fe32354fc8fcf20b223ebe148f06bb45b90b76"
+        },
+        {
+          "path": "data/raw/phase2/press_ulsanmaeil_20260114_graywhale/press_ulsanmaeil_20260114_graywhale__7422fc44a5f4.html",
+          "sha256": "7422fc44a5f4710a014ba57475ed1cd2b111f7fc92276151c546fa7597c7d455"
+        },
+        {
+          "path": "data/raw/phase2/press_usjournal_haeuli2/press_usjournal_haeuli2__70bed558f5ed.html",
+          "sha256": "70bed558f5ed84e7c5557d6ea2660e4b8a4e3ebbc704337acafd635641e0a159"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "data/processed/phase2/2026-11-2b/evidence_ledger.csv",
+          "sha256": "340b6482bf6a892d27ffdd237bd6eaf30084ae4c241e1cd04b9d1eaa9fa14bb9"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/projects.csv",
+          "sha256": "dd4902bc281b687c6aebc5986a5cca7dff3a9d7df64f769bc10420118f31b232"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/milestones.csv",
+          "sha256": "90fe11030bad7fde7377200be1e4241d027062916e3f13fc7a560b4e137dc8d1"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/commissioning_history.csv",
+          "sha256": "b54084e653389fa37d201e02c45f336b82336e7344f3429929cbc8a795e8d67b"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/capacity_history.csv",
+          "sha256": "1a2e5e5675f236d88d796a905a8af83a643e9600625598f184c991d277ee8da3"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/project_costs.csv",
+          "sha256": "a242c3429416e05ce7974ae8894d0b4c9cdaba3b2598d34b7f0b2ae518f7831c"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/auction_prices.csv",
+          "sha256": "8ab1b2a44d9fd08a3c68ebf917be566db82c1ba2c0243de2e43c28fd80d981b1"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/dedup_review_queue.csv",
+          "sha256": "9d50c4eef778f4d8244414992bed76d0d5e5132aeb404392f67946703004cff5"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/possible_duplicates.csv",
+          "sha256": "1f3c6b1dbcc205c541c51b7a396d23d37f99c6d26d5af9d3ecc197b142334dce"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/solar_small_scale_cohorts.csv",
+          "sha256": "bc622b888fe9801f8583799d049867de2f5e2a3cd0f97c15156ae207a9df7b26"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/scenario_project_assignments.csv",
+          "sha256": "ad68197f36120ba20e08bda8a3f5a55616173ccf0fa3a380ab160dce0da633c6"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/annual_additions_2026_2035.csv",
+          "sha256": "2fd9a562015fa55089ce02a708210de8ddb40163fe859cd5be3657c01431e1ee"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/reconcile_2025.csv",
+          "sha256": "6c2e2544a3fbd178fd8f7767317093655e8372f88429eb6875c0edc9819be2cf"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/policy_references.csv",
+          "sha256": "5d1d59e01b1aa609752e906eccb875483b519b448c04fa136b4c43f50695e497"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/regulatory_versions.csv",
+          "sha256": "9d344901db2871f738f161726bd9ad25247aefa1367f34584d4598bde792a727"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/auction_rounds.csv",
+          "sha256": "6a25aacf7fb0ae36c8d27d423f931a1ce6deb21330a40f10462ba52cdc9aed06"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/project_delivery_evidence_matrix.csv",
+          "sha256": "898a156d57e18d8082e781caf087b389aede3e32fdb4f5939e1b6aa511c05d3d"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/coverage_by_technology.csv",
+          "sha256": "8998f124a8bfeac8f5598dcf6c212de672955f3ef3481ce299e0befea310ea1c"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/delivery_timelines.csv",
+          "sha256": "84f860d15e87952839e462b3174f438725466ff61481248e97158983104b09d5"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/quote_verification.csv",
+          "sha256": "8f1417a59b776225e07f94bdbbf7f3ae5117c353acb275a0afab3364db23a931"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase3_suitability.csv",
+          "sha256": "bfe6d5c313ba3e716bb65d64912ec3683be4dd161d7a4d7b761e66c5dd4e0b9f"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/genco_date_quality.csv",
+          "sha256": "ef1ed1cc690ab4f78712548d9e867b7d1d73f7f335a4b3236fcc859b4b46ecb1"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/historical_vs_prospective_rates.csv",
+          "sha256": "6bc78243807da10028aa0a1d58018d24429bd51cf08342071a308cfe3b78d50d"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/panel_technology_year.csv",
+          "sha256": "4972a675a6df3cd91ef104320844946766586d9d9b0816aaa695b47942a4791b"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/capacity_layers.csv",
+          "sha256": "8c75ae365b72ce0c9137c9c1fc0b262627035b0f5ea0b7060ab581087cc636e8"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/commissioning_windows.csv",
+          "sha256": "1590cc71086b2839dcf01169ad6746c21dabee27cdf5f4acfe88b914368f38e7"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/uncertainty_register.csv",
+          "sha256": "64521e055b69c923f1679112ff2e0f8cc94dcf671171397397e411eb35061b22"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/generation_inputs/capacity_trajectories.csv",
+          "sha256": "47cb2efbcf54364be53cff3935caa0b32ff9bca80133f09b570ab3878a015f38"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/generation_inputs/cf_assumptions.csv",
+          "sha256": "72c9005e07ff08200f5cab93aa215f0adfd4fcf6f1083bf2b4775880f39d9671"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/generation_inputs/demand_scenarios.csv",
+          "sha256": "0f6088a5db8f28a4f8e6fcbc362bd942103a194de72e7e6205fb666e7542bf51"
+        },
+        {
+          "path": "data/processed/phase2/2026-11-2b/phase3_inputs/generation_inputs/curtailment_assumptions.csv",
+          "sha256": "72bac48a96f28c885a85a32d67148e08667649cae32fa46f4fe95665e479125b"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/baseline_inventory.csv",
+          "sha256": "7dcd8c3dfa86ef01ad46f5b6ee4b9687faca4ab915a731bc5e6ece9cc57ce5ee"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/adjustment_ledger.csv",
+          "sha256": "21d56c6f5bd4e01ed4fe3938d3f11f9a4b555e92e99ee5ebb11996bed9b8fcf6"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/reconciliation_by_technology.csv",
+          "sha256": "1bfe56da4af3ea16db757c96dc93decac0b10fe86f0b17e1e28e37b71f3ba150"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/reconciliation_by_group.csv",
+          "sha256": "22b773e7a784fdc1c068af302b7a6ae038533f909d22b722dabb7156f1179df2"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/before_after.csv",
+          "sha256": "8438d1808ab05a369fad1bc8daadce61c765e66d901a378c47277cfe769b63ed"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/duplicates_removed.csv",
+          "sha256": "13ff0944873ab31592a16ec9cac5f45e5bfc25ed1a9c1cc34a4f0616cf547f23"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/new_projects.csv",
+          "sha256": "a2301122fa2a3071d50fed7a706258c2bebaf723492196575bc5f3774a7166bb"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/unresolved_identities.csv",
+          "sha256": "5b1b2b38cd38839d7f7eeb334fe96d250cbbf9ba5bdc1e06f36ce82ec19af31f"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/unresolved_identity_sensitivity.csv",
+          "sha256": "a4af629305f838dca881c1037cd394849a3bbeb3b72399f1bd4f81e933f262fa"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/umbrella_programmes.csv",
+          "sha256": "e845b9029de22ad538727a35ee385d1209ff25b343dda63a6a1f6e6cda7a89fc"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/umbrella_relationships.csv",
+          "sha256": "176fefb225fc9441a268f1146b08c84612625460ffff36b616a5cac96fad2d9a"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/partial_commissioning.csv",
+          "sha256": "d7ba69210b48e748431549434afe3193c9d74ebc1d1808392691760667f35568"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/auction_matching.csv",
+          "sha256": "bfe43e4fc2749435ddb1e290513303ec179383c4ed7da4969509936dc0cf0ecd"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/capacity_revisions.csv",
+          "sha256": "746b680eebc66c3d58f64a9ec6621662fa773266671a07100d16727b096e7796"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/published_information_audit.csv",
+          "sha256": "549adc64d2c5132d173fcf6460b401e9256458d1f3e298644464cf67d1b08088"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/published_information_summary.csv",
+          "sha256": "73343c38101aa45c493000e038973dc3fe2e5bb12c15d69922402a98bdcaeab9"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/verification_coverage.csv",
+          "sha256": "56e3a179c70a53abad40dc0cad98abf0c9a69561c1db7c5742141500710d75b3"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/operational_vs_additional.csv",
+          "sha256": "55715a41eed1cbdc0948a706b1380e524e0ddbe35f1278e70381197bab783a28"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/scenario_changes.csv",
+          "sha256": "472afac8a430cdf8c30c3423be084563df2af3e97a1b21887e4ad78435063ccf"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/source_search_log.csv",
+          "sha256": "ef18426080a322cbb867aed55a7f409a7280e417ceb39d1a37358da58cbb49c0"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/discovery_log.csv",
+          "sha256": "5cd6ddcf2758389a30662b2798d2354b03378882eb249d96e3b1f0f1706b42dc"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/jeju_official_list_reconciliation.csv",
+          "sha256": "c46ff7898bbdd2eccc15a52e1c9e7b5dc7fae2b3c2058cba6d7823487920e173"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/national_wind_benchmark.csv",
+          "sha256": "ec695fdd34db44ded6d8397ad8c2b9b2417f4227fa5b8a114497e1b51917a33e"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/solar_cohort_boundary.csv",
+          "sha256": "f2439de2e92155212c07be976e9d2d59145d51255a027f3bf1e29db502bc5f03"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/audit/solar_cohorts_flagged.csv",
+          "sha256": "d41b29427aec1f0c364dd5dffa78cac08ca7d7c8acbbaa0730d5f026809bf990"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/evidence_recovery_log.csv",
+          "sha256": "86ee965b74372ab867f3d583b7ef75b1c8612e04a9ae41c4f8aa0cf8a3a7b07a"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/evidence_added.csv",
+          "sha256": "e03c6065893384d64e5e43a14fc132405e3de52b884e5e37eca5fd14e4514171"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/project_classification.csv",
+          "sha256": "71beec58a1bd665e50d078d39e3f096eb81e0b27a494b620143ce9842f34a6f1"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/before_after_vs_audit.csv",
+          "sha256": "dfa4bf8d92b4e13ec51d906ead3834f2d1407c705ec0620335b6bfea6e92d42b"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/identity_revalidation.csv",
+          "sha256": "c3c06b464f67463addad262ed2f70f4c177f3fa9a63978aa5800e77557b641f9"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/status_conflict_scan.csv",
+          "sha256": "259a798bd73038103c96e559b2e3f6b3819e7df1d9c82bf36d34f492c3da85ad"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/advanced_project_verification.csv",
+          "sha256": "fa6fada6b4ea7ecd7242fddfd0755b6b419a4bf1efa22ecee65e4c6da12132a1"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/early_stage_verification.csv",
+          "sha256": "653069f3f0a88288207fd90dc67068aa89591a6c5e887ef8e57cc9fc05c7b533"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/scenario_evidence_breakdown.csv",
+          "sha256": "cddd0238b25c557687f7bf20f2a37564d9616d8f0637cfd6b2031d007d25b535"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/excluded_discontinued_sensitivity.csv",
+          "sha256": "6e358fb757273e51c058cea1566a2f0d1eae6b17757087ae6c17a55ca5649f4e"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/evidence_improvement.csv",
+          "sha256": "8880d74cb8267d1b4a1f520010fd26b603710c545b06e53240d9584797dabd9d"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/capacity_before_after_by_status.csv",
+          "sha256": "50e862f9a3ac4b4f7b0a466eec7c8fcf2bcc39098cd7ab9ca2fff516d8e96408"
+        },
+        {
+          "path": "results/phase2/2026-11-2b/phase2b/unresolved_issue_register.csv",
+          "sha256": "93f3aeace0580c482045581c888e16f7d5eed3df752af198c989a398031b5a2a"
+        }
+      ]
     }
   }
 }

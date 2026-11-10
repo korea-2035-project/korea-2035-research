@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.oceanwinds.com/news/uncategorized/ocean-winds-secures-electricity-business-license-for-1125mw-hanbando-offshore-wind-project/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:32:04+00:00",
+  "original_filename": "dev_oceanwinds_hanbando_licence.html",
+  "archived_filename": "dev_oceanwinds_hanbando_licence__2265268946fd.html",
+  "sha256": "2265268946fdf9543e8b3eb4d7bb7b02d82c954792c9cee966b81bb3945f0b0e",
+  "bytes": 121968
+}

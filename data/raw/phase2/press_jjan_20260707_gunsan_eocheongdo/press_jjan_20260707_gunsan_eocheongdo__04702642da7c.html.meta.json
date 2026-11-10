@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.jjan.kr/articleAmp/20260707500070",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:31:49+00:00",
+  "original_filename": "press_jjan_20260707_gunsan_eocheongdo.html",
+  "archived_filename": "press_jjan_20260707_gunsan_eocheongdo__04702642da7c.html",
+  "sha256": "04702642da7cd1ef853ee037c9d215b59c28dbc8582d8f47b508049eeb696d2c",
+  "bytes": 10122
+}

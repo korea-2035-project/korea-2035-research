@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.heraldk.com/article/2026061621131376529",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-10T10:32:01+00:00",
+  "original_filename": "press_heraldk_20260616_wandogeumil.html",
+  "archived_filename": "press_heraldk_20260616_wandogeumil__46735428bfba.html",
+  "sha256": "46735428bfba3ff2fdaae05c69c2d1bca2c9c99540296971ef3b59cf1689aa43",
+  "bytes": 71638
+}

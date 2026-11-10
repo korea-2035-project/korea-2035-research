@@ -1,0 +1,7 @@
+series,year,value,unit,basis,evidence_id
+11th_basic_plan_total_generation_twh,2023,588,TWh,official plan figure (policy reference),M-BP-G2023
+11th_basic_plan_total_generation_twh,2030,642.6,TWh,official plan figure (policy reference),M-BP-G2030
+11th_basic_plan_total_generation_twh,2038,704.5,TWh,official plan figure (policy reference),M-BP-G2038
+11th_basic_plan_renewable_generation_twh,2030,120.9,TWh,official plan figure (policy reference),M-BP-R2030
+11th_basic_plan_renewable_generation_twh,2038,205.7,TWh,official plan figure (policy reference),M-BP-R2038
+11th_basic_plan_total_generation_twh,2035,681.2875,TWh,ASSUMPTION: linear interpolation between official 2030 and 2038 plan values,

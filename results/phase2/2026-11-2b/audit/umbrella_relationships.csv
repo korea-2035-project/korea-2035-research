@@ -1,0 +1,66 @@
+programme_id,project_key,project_name,capacity_mw,relationship,basis
+UMB-SINAN-8.2GW,G100000901055,Sinan Wui wind farm,390,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000901062,Sinan Jeungdo wind farm,33,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000901065,Sinan (KEPCO) wind farm [phase 1],408,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000901104,Eouido wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000901113,Jeonnam (SK E&C) wind farm [phase 1],96,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000901482,Shinan Eoul Offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000901484,Sinan Daegwang wind farm,400,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000901695,Cheinsaeoui Offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000920888,Jeollanam-do Sinan Offshore wind farm,300,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000920893,Jeonnam (SK E&C) wind farm [phase 2],399,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000920894,Jeonnam (SK E&C) wind farm [phase 3],399,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000920927,Sinaneo offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000927712,Sinan - UTOP offshore wind farm,400,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100000927713,Sinan Imja offshore wind farm,200,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100001055347,Sinan-gun wind project [phase 1],420,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100001055348,Sinan-gun wind project [phase 2],990,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100001055349,Sinan-gun wind project [phase 3],1800,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SINAN-8.2GW,G100001055656,Shinan Hugwang offshore wind farm,323,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SAEMANGEUM-1GW,G100000920864,Gogunsan wind farm,90,candidate,same sea area / county by name and GEM location; membership not documented
+UMB-SAEMANGEUM-1GW,G100000920918,Saemangeum Offshore Wind Power Plant,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901055,Sinan Wui wind farm,390,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901062,Sinan Jeungdo wind farm,33,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901065,Sinan (KEPCO) wind farm [phase 1],408,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901104,Eouido wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901113,Jeonnam (SK E&C) wind farm [phase 1],96,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901482,Shinan Eoul Offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901484,Sinan Daegwang wind farm,400,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000901695,Cheinsaeoui Offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000920888,Jeollanam-do Sinan Offshore wind farm,300,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000920893,Jeonnam (SK E&C) wind farm [phase 2],399,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000920894,Jeonnam (SK E&C) wind farm [phase 3],399,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000920927,Sinaneo offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000927712,Sinan - UTOP offshore wind farm,400,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100000927713,Sinan Imja offshore wind farm,200,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100001055347,Sinan-gun wind project [phase 1],420,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100001055348,Sinan-gun wind project [phase 2],990,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100001055349,Sinan-gun wind project [phase 3],1800,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:sinan_8.2gw_programme,G100001055656,Shinan Hugwang offshore wind farm,323,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901055,Sinan Wui wind farm,390,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901062,Sinan Jeungdo wind farm,33,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901065,Sinan (KEPCO) wind farm [phase 1],408,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901104,Eouido wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901113,Jeonnam (SK E&C) wind farm [phase 1],96,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901482,Shinan Eoul Offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901484,Sinan Daegwang wind farm,400,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000901695,Cheinsaeoui Offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000920888,Jeollanam-do Sinan Offshore wind farm,300,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000920893,Jeonnam (SK E&C) wind farm [phase 2],399,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000920894,Jeonnam (SK E&C) wind farm [phase 3],399,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000920927,Sinaneo offshore wind farm,99,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000927712,Sinan - UTOP offshore wind farm,400,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100000927713,Sinan Imja offshore wind farm,200,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100001055347,Sinan-gun wind project [phase 1],420,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100001055348,Sinan-gun wind project [phase 2],990,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100001055349,Sinan-gun wind project [phase 3],1800,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:shinan_cluster_zone,G100001055656,Shinan Hugwang offshore wind farm,323,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000900856,Southwest Offshore wind farm [phase 1 (Demonstration)],60,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000901060,Gunsan wind farm [phase 2],1600,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000901061,Gunsan wind farm [phase 1 (Demonstration)],110,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000901079,Southwest Offshore wind farm [phase 2],400,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000901080,Southwest Offshore wind farm [phase 3],2000,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000901299,Jeonbuk Gochang Offshore wind farm,76,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000927481,Buan - GCR offshore wind farm,180,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000927548,Gochang offshore wind farm [phase 1],220,candidate,same sea area / county by name and GEM location; membership not documented
+POLICY:jeonbuk_cluster_zone,G100000927549,Gochang offshore wind farm [phase 2],300,candidate,same sea area / county by name and GEM location; membership not documented

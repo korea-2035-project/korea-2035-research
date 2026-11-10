@@ -148,6 +148,15 @@ The audit tables and `audit_report.md` are in `results/phase2/2026-11-audit/audi
 §11 explains them. The curated decisions are in `data/phase2/identity_decisions.csv` and
 `data/phase2/discovery_records.csv`.
 
+**Phase 2B (snapshot `2026-11-2b`).** Phase 2B is targeted evidence strengthening with an evidence cutoff
+of 2026-11-10:
+- project status is kept separate from award/offtake status;
+- project verification is kept separate from delivery verification;
+- identity decisions are versioned.
+
+Outputs, including `phase3_readiness.md`, are in `results/phase2/2026-11-2b/phase2b/`. The method is in
+methodology §12.
+
 **Project register.** Running `python scripts/build_project_register.py` writes
 `results/phase2/project_register_2026-11-audit.xlsx`. This nine-sheet workbook lists the projects
 themselves, built from the audited snapshot. Its dashboard figures are reconciled with the audit

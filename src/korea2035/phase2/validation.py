@@ -89,6 +89,9 @@ def run_checks(cfg, p2, out: dict[str, Any]) -> list[Check]:
     if "audit" in out:
         from . import audit as _audit
         ch.extend(_audit.checks(cfg, p2, out))
+    if "phase2b" in out:
+        from . import phase2b as _p2b
+        ch.extend(_p2b.checks(cfg, p2, out))
     dep = out["dependencies"]
     outst = dep[dep["status"] != "received"]
     ch.append(Check("manual_dependencies", "warn" if len(outst) else "pass",

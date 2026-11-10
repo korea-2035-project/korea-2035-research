@@ -1,0 +1,340 @@
+technology,year,period,evidence_basis,scenario,additions_mw,source,phase3_suitability
+offshore_wind,2013,historical,observed,observed,0,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2014,historical,observed,observed,5.5,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2015,historical,observed,observed,0,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2016,historical,observed,observed,30,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2017,historical,observed,observed,5,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2018,historical,observed,observed,27.5,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2019,historical,observed,observed,0,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2020,historical,observed,observed,63,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2021,historical,observed,observed,0,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2022,historical,observed,observed,7,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2023,historical,observed,observed,3,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2024,historical,observed,observed,100,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,2025,historical,observed,observed,0,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+offshore_wind,max_2018_2025,historical_summary,observed,observed,100,derived from IRENA,unsuitable_pending_resolution
+offshore_wind,mean_2021_2025,historical_summary,observed,observed,22,derived from IRENA,unsuitable_pending_resolution
+onshore_wind,2001,historical,observed,observed,8,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2002,historical,observed,observed,4,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2003,historical,observed,observed,12,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2004,historical,observed,observed,-7,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2005,historical,observed,observed,153,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2006,historical,observed,observed,6,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2007,historical,observed,observed,3,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2008,historical,observed,observed,105,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2009,historical,observed,observed,35,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2010,historical,observed,observed,34,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2011,historical,observed,observed,52,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2012,historical,observed,observed,68,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2013,historical,observed,observed,91,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2014,historical,observed,observed,56.5,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2015,historical,observed,observed,208,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2016,historical,observed,observed,152,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2017,historical,observed,observed,103.411,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2018,historical,observed,observed,131.733,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2019,historical,observed,observed,191.224,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2020,historical,observed,observed,88.539,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2021,historical,observed,observed,63.709,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2022,historical,observed,observed,229.845,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2023,historical,observed,observed,215.759,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2024,historical,observed,observed,-3.59,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,2025,historical,observed,observed,189.5,IRENA 2026 H1 extract (Phase 1),suitable
+onshore_wind,max_2018_2025,historical_summary,observed,observed,229.845,derived from IRENA,suitable
+onshore_wind,mean_2021_2025,historical_summary,observed,observed,139.0446,derived from IRENA,suitable
+solar_utility,2001,historical,observed,observed,1,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2002,historical,observed,observed,0,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2003,historical,observed,observed,1,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2004,historical,observed,observed,3,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2005,historical,observed,observed,5,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2006,historical,observed,observed,22,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2007,historical,observed,observed,45,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2008,historical,observed,observed,276,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2009,historical,observed,observed,167,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2010,historical,observed,observed,127,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2011,historical,observed,observed,84,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2012,historical,observed,observed,304,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2013,historical,observed,observed,520,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2014,historical,observed,observed,879,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2015,historical,observed,observed,1029,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2016,historical,observed,observed,871,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2017,historical,observed,observed,1295.473,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2018,historical,observed,observed,2067.97,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2019,historical,observed,observed,3145.924,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2020,historical,observed,observed,3908.226,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2021,historical,observed,observed,3149.523,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2022,historical,observed,observed,2619.984,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2023,historical,observed,observed,3003.117,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2024,historical,observed,observed,3152.037,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,2025,historical,observed,observed,3666.11,IRENA 2026 H1 extract (Phase 1),unsuitable_pending_resolution
+solar_utility,max_2018_2025,historical_summary,observed,observed,3908.226,derived from IRENA,unsuitable_pending_resolution
+solar_utility,mean_2021_2025,historical_summary,observed,observed,3118.1542,derived from IRENA,unsuitable_pending_resolution
+offshore_wind,2026,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,primary_verified,conservative,749.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,primary_verified,conservative,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,primary_verified,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,primary_verified,central,359.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,primary_verified,central,390,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,primary_verified,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,primary_verified,central,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,primary_verified,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,primary_verified,accelerated,359.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,primary_verified,accelerated,390,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,primary_verified,accelerated,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,primary_verified,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,incl_secondary_press,conservative,359.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,incl_secondary_press,conservative,390,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,incl_secondary_press,conservative,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,incl_secondary_press,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,incl_secondary_press,central,359.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,incl_secondary_press,central,676,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,incl_secondary_press,central,1530,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,incl_secondary_press,central,837,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,incl_secondary_press,central,1599,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,incl_secondary_press,central,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,incl_secondary_press,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,incl_secondary_press,accelerated,1035.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,incl_secondary_press,accelerated,532,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,incl_secondary_press,accelerated,685,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,incl_secondary_press,accelerated,2597,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,incl_secondary_press,accelerated,152,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,incl_secondary_press,accelerated,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,incl_secondary_press,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,incl_tracker,conservative,359.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,incl_tracker,conservative,390,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,incl_tracker,conservative,200,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,incl_tracker,conservative,360,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,incl_tracker,conservative,323,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,incl_tracker,conservative,81.5,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,incl_tracker,conservative,207,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,incl_tracker,conservative,103,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,incl_tracker,conservative,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,incl_tracker,conservative,2373.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,incl_tracker,conservative,2010.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,incl_tracker,conservative,1967.984,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,incl_tracker,central,959.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,incl_tracker,central,1246,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,incl_tracker,central,1484,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,incl_tracker,central,675,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,incl_tracker,central,1520,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,incl_tracker,central,81.5,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,incl_tracker,central,207,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,incl_tracker,central,103,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,incl_tracker,central,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,incl_tracker,central,3310.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,incl_tracker,central,2947.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,incl_tracker,central,2904.117,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2026,prospective,incl_tracker,accelerated,1559.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2027,prospective,incl_tracker,accelerated,414,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2028,prospective,incl_tracker,accelerated,17235,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2029,prospective,incl_tracker,accelerated,4179,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2030,prospective,incl_tracker,accelerated,3162,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2031,prospective,incl_tracker,accelerated,6900.1,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2032,prospective,incl_tracker,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2033,prospective,incl_tracker,accelerated,1150,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2034,prospective,incl_tracker,accelerated,160,Phase 2 conditional scenarios,unsuitable_pending_resolution
+offshore_wind,2035,prospective,incl_tracker,accelerated,0,Phase 2 conditional scenarios,unsuitable_pending_resolution
+onshore_wind,2026,prospective,incl_tracker,accelerated,227.7,Phase 2 conditional scenarios,suitable
+onshore_wind,2027,prospective,incl_tracker,accelerated,2119.6,Phase 2 conditional scenarios,suitable
+onshore_wind,2028,prospective,incl_tracker,accelerated,607.4,Phase 2 conditional scenarios,suitable
+onshore_wind,2029,prospective,incl_tracker,accelerated,972.5,Phase 2 conditional scenarios,suitable
+onshore_wind,2030,prospective,incl_tracker,accelerated,93.2,Phase 2 conditional scenarios,suitable
+onshore_wind,2031,prospective,incl_tracker,accelerated,52,Phase 2 conditional scenarios,suitable
+onshore_wind,2032,prospective,incl_tracker,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2033,prospective,incl_tracker,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2034,prospective,incl_tracker,accelerated,0,Phase 2 conditional scenarios,suitable
+onshore_wind,2035,prospective,incl_tracker,accelerated,0,Phase 2 conditional scenarios,suitable
+solar_utility,2026,prospective,incl_tracker,accelerated,4268.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2027,prospective,incl_tracker,accelerated,3685.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2028,prospective,incl_tracker,accelerated,4009.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2029,prospective,incl_tracker,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2030,prospective,incl_tracker,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2031,prospective,incl_tracker,accelerated,3717.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2032,prospective,incl_tracker,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2033,prospective,incl_tracker,accelerated,3719.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2034,prospective,incl_tracker,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution
+solar_utility,2035,prospective,incl_tracker,accelerated,3619.11,Phase 2 conditional scenarios,unsuitable_pending_resolution

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.newsis.com/view/NISX20210205_0001331868",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:05:02+00:00",
+  "original_filename": "press_newsis_20210205_sinan82.html",
+  "archived_filename": "press_newsis_20210205_sinan82__204ef0b0480c.html",
+  "sha256": "204ef0b0480cc5ad9b4be5c34819c1e62aacdc840710dd95fa70d74cf9134c6e",
+  "bytes": 171720
+}

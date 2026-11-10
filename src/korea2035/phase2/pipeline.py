@@ -8,7 +8,7 @@ import pandas as pd
 
 from .. import provenance as pv
 from ..settings import out_path
-from . import evidence, phase3_inputs as p3, projects, reconcile, scenarios, solar, validation
+from . import audit, evidence, phase3_inputs as p3, projects, reconcile, scenarios, solar, validation
 from .common import load_phase2, p2path, snap_dir, write_csv
 from .sources import load_dependencies
 
@@ -45,10 +45,22 @@ def _timelines(P: pd.DataFrame, ms: pd.DataFrame, ch: pd.DataFrame) -> pd.DataFr
 def run(cfg, write: bool = True) -> dict[str, Any]:
     p2 = load_phase2(cfg)
     led = evidence.build_ledger(cfg, p2)
+    audit_on = bool((p2.get("audit") or {}).get("enabled"))
+    disc_log = None
+    if audit_on:
+        disc_ev, disc_log = audit.discovery_evidence(cfg, p2)
+        led["ledger"] = pd.concat([led["ledger"], disc_ev], ignore_index=True)
     res = projects.build(cfg, p2, led)
-    P, ms, ch = res["projects"], res["milestones"], res["commissioning_history"]
-    rc = reconcile.reconcile_2025(cfg, p2, P)
-    sc = solar.cohorts(cfg, p2, P, rc["irena"])
+    P_all, ms, ch = res["projects"], res["milestones"], res["commissioning_history"]
+    ida = None
+    if audit_on:
+        ida = audit.apply_identity(cfg, p2, P_all, res["ledger_resolved"])
+        P_all = ida["projects"]
+        P_ops, P = audit.views(P_all, ida["partials"])
+    else:
+        P_ops = P = P_all
+    rc = reconcile.reconcile_2025(cfg, p2, P_ops)
+    sc = solar.cohorts(cfg, p2, P_ops, rc["irena"])
     assigned = scenarios.assign(p2, P, ms, ch)
     base = {t: float(rc["irena"].query("year == 2025 and technology == @t")["irena_mw"].iloc[0]) for t in scenarios.TECHS}
     an = scenarios.annual(p2, assigned, sc["rates"], base)
@@ -79,7 +91,7 @@ def run(cfg, write: bool = True) -> dict[str, Any]:
     traj = an["trajectories"]
     traj2035 = traj[traj["year"] == 2035].pivot_table(index=["evidence_basis", "scenario"], columns="technology",
                                                        values="cumulative_mw").reset_index()
-    out = {"ledger": led["ledger"], "register": led["register"], "genco_quality": led["genco_quality"], "projects": P,
+    out = {"ledger": led["ledger"], "register": led["register"], "genco_quality": led["genco_quality"], "projects": P_all,
            "milestones": ms, "commissioning_history": ch, "capacity_history": res["capacity_history"],
            "dedup_review_queue": res["dedup_review_queue"], "possible_duplicates": res["possible_duplicates"],
            "costs": res["costs"], "auction_prices": res["auction_prices"], "reconcile": rc["reconcile_2025"],
@@ -88,7 +100,7 @@ def run(cfg, write: bool = True) -> dict[str, Any]:
            "monotonic_issues": scenarios.monotonic_issues(assigned), "coverage": cov, "matrix": matrix,
            "matrix_summary": off.drop(columns=["project_key"]), "quote_verification": qv,
            "stage_table": stage_table,
-           "timelines": _timelines(P, ms, ch), "round_check": pd.DataFrame(rc_rows),
+           "timelines": _timelines(P_all, ms, ch), "round_check": pd.DataFrame(rc_rows),
            "dependencies": load_dependencies(cfg, p2)}
     out["phase3"] = {
         "historical_vs_prospective_rates": p3.historical_vs_prospective(cfg, rc["irena"], an["annual_additions"], rc["phase3_suitability"]),
@@ -97,6 +109,8 @@ def run(cfg, write: bool = True) -> dict[str, Any]:
         "commissioning_windows": p3.commissioning_windows(assigned),
         "uncertainty_register": p3.uncertainty_register(p2, gen, sc["rates"], rc["reconcile_2025"], ledger),
         "generation_inputs/capacity_trajectories": traj, **{f"generation_inputs/{k}": v for k, v in gen.items()}}
+    if audit_on:
+        out["audit"] = audit.build_outputs(cfg, p2, out, ida, disc_log, P, P_ops, res, ledger)
     checks = validation.run_checks(cfg, p2, out)
     out["checks"] = checks
     out["readiness"] = validation.readiness(checks, out["dependencies"])
@@ -127,6 +141,12 @@ def _write(cfg, p2, out: dict[str, Any], ledger: pd.DataFrame) -> list:
     }
     for k, v in out["phase3"].items():
         tables[d / "phase3_inputs" / f"{k}.csv"] = v
+    audit_report = None
+    if "audit" in out:
+        from . import audit as _audit
+        for k, v in out["audit"].items():
+            tables[r / "audit" / f"{k}.csv"] = v
+        audit_report = _audit.report(cfg, p2, out)
     for p, df in tables.items():
         paths.append(write_csv(df, p))
     rp = r / "phase2_validation_report.md"
@@ -137,4 +157,8 @@ def _write(cfg, p2, out: dict[str, Any], ledger: pd.DataFrame) -> list:
                               "src/korea2035/phase2/pipeline.py", out["readiness"][0])
     rp.write_text(report_text, encoding="utf-8")
     paths.append(rp)
+    if audit_report is not None:
+        ap = r / "audit" / "audit_report.md"
+        ap.write_text(audit_report, encoding="utf-8")
+        paths.append(ap)
     return paths

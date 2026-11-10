@@ -1,0 +1,42 @@
+source_id,published_name,located_row,capacity_check,decision,target_keys,dataset_reference_date,basis
+datagokr_kospo_renewable_facilities,한경풍력 2단계(5~9호기),2,ok,match,G100000900980,2026-03-31,KOSPO Hangyeong phase 2 15 MW = GEM Hangyeong wind farm phase 2 15 MW (Jeju)
+datagokr_kospo_renewable_facilities,성산풍력 1단계(1~6호기),3,ok,match,G100000900981,2026-03-31,KOSPO Seongsan phase 1 12 MW = GEM Seongsan wind farm phase 1 12 MW
+datagokr_kospo_renewable_facilities,태백풍력(1~9호기),5,ok,match,G100000900982,2026-03-31,KOSPO Taebaek 18 MW = GEM Taebaek wind farm 18 MW (2012)
+datagokr_kospo_renewable_facilities,창죽풍력(1~8호기),6,ok,match,G100000900955,2026-03-31,KOSPO Changjuk 16 MW = GEM Chankjuk wind farm 16 MW
+datagokr_kospo_renewable_facilities,평창풍력(1~15호기),7,ok,match,G100000901086,2026-03-31,KOSPO Pyeongchang 30 MW = GEM Pyeongchang wind farm 30 MW (2016)
+datagokr_kospo_renewable_facilities,정암풍력(1~14호기),8,ok,match,G100000901084,2026-03-31,KOSPO Jeongam 32.2 MW = GEM Jeongam wind farm 32 MW (2018)
+datagokr_kospo_renewable_facilities,한국해상풍력,9,ok,duplicate_listing,G100000900856,2026-03-31,"Fourth GENCO listing of the Southwest demonstration (also KOMIPO 60, KOEN 7.5 equity, KOWEPO 62.5): no additional asset"
+datagokr_kospo_renewable_facilities,귀네미풍력,10,ok,match,G100000901083,2026-03-31,KOSPO Gwinemi 19.8 MW = GEM Gwinemi wind farm 20 MW
+datagokr_kospo_renewable_facilities,금성산풍력,11,ok,match,G100000920862,2026-03-31,KOSPO Geumseongsan 51.7 MW = GEM Geumseongsan wind power plant 52 MW (local name 금성산풍력발전)
+datagokr_kospo_renewable_facilities,오미산풍력,12,ok,match,G100000920844,2026-03-31,"KOSPO Omisan 60.2 MW (completed 2024) = GEM Bonghwa Omisan 60.2 MW (local name 봉화 오미산 풍력발전소; GEM status construction -> status conflict, official completion year used)"
+datagokr_kospo_renewable_facilities,솔라시도,71,ok,match_project_total,G100000834884|G100000834885|G100000834886,2026-03-31,KOSPO Solaseado 98 MW = GEM Solaseado zones A+C+D (80.4 MW); remaining ~17.6 MW (zone not in GEM >=20 MW scope) recorded as unresolved component
+datagokr_kospo_renewable_facilities,조수리 태양광,69,ok,unit_inconsistency,,2026-03-31,699.78 in an MW column for a self-owned solar plant is implausible (likely kW); not added
+datagokr_kospo_renewable_facilities,켑코솔라(햇빛새싹발전)(~'21년),73,ok,portfolio,,2026-03-31,nationwide school-rooftop portfolio -> small-scale cohort
+datagokr_kospo_renewable_facilities,켑코솔라(햇빛새싹발전)(~'22년),74,ok,portfolio,,2026-03-31,nationwide school-rooftop portfolio -> small-scale cohort
+datagokr_kospo_development_plan,영광 야월 해상풍력,4,ok,match,G100000920955,2026-09-06,"KOSPO development plan: Yeonggwang Yawol offshore 104 MW, start 2026-09-30, completion 2029-09-30 = GEM Yeonggwang Yawol 104 MW"
+datagokr_kowepo_renewables,화순풍력,29,ok,match,G100000901088,2023-12-31,KOWEPO Hwasun 16 MW (2015-11) = GEM Hwasun wind farm 16 MW (2015)
+datagokr_kowepo_renewables,장흥풍력,53,ok,new_project,NEW:jangheung_wind,2023-12-31,"KOWEPO Jangheung wind 18 MW, completed 2021-09; no GEM record (GEM Jangheung records are <11 MW solar). KOEN group list (2019) states 20 MW -> capacity conflict"
+datagokr_koen_group_facilities,장흥 풍력,141,ok,match,NEW:jangheung_wind,2019-09-30,same asset as KOWEPO 장흥풍력 (capacity 20 vs 18 MW; 2019 list)
+datagokr_koen_group_facilities,화순 풍력,136,ok,match,G100000901088,2019-09-30,same asset as KOWEPO 화순풍력
+datagokr_koen_group_facilities,순천바랑산풍력,121,ok,new_project,NEW:suncheon_barangsan_wind,2019-09-30,KOMIPO Suncheon Barangsan onshore 60 MW in GENCO group facility list (2019-09-30); no GEM record. Status after 2019 unknown (outdated)
+datagokr_koen_group_facilities,완도신지풍력,120,ok,new_project,NEW:wando_sinji_wind,2019-09-30,KOMIPO Wando Sinji onshore 17.325 MW in GENCO group list (2019); no GEM record; status after 2019 unknown
+datagokr_koen_group_facilities,남정수상태양광,114,ok,new_project,NEW:namjeong_floating_solar,2019-09-30,KOMIPO Namjeong floating solar 25 MW in GENCO group list (2019); no GEM record (GEM 'Yeongdeok Namjeong' is a wind farm); status after 2019 unknown
+datagokr_koen_group_facilities,석문호수상태양광,116,ok,evidence_only,UG-SEOKMUN,2019-09-30,KOMIPO Seokmun Lake floating solar 80 MW (2019 list) vs GEM Seokmun Lake Floating 72 MW and GEM Seokmunho Floating 20 MW: identity unresolved
+datagokr_koen_group_facilities,제주 해상풍력,147,ok,unresolved_member,NEW:kowepo_jeju_offshore,2019-09-30,KOWEPO Jeju offshore 200 MW (2019 list) vs GEM Jeju Daejong wind farm 104 MW (cancelled): identity unresolved
+datagokr_koen_group_facilities,서남해 해상풍력,140,ok,duplicate_listing,G100000900856,2019-09-30,KOWEPO listing of the Southwest demonstration (62.5 vs 60 MW capacity conflict)
+datagokr_koen_group_facilities,서남해해상풍력,122,ok,duplicate_listing,G100000900856,2019-09-30,KOMIPO listing of the Southwest demonstration
+datagokr_koen_group_facilities,매봉산풍력 리파워링,110,ok,match,G100000901075,2019-09-30,KOMIPO Maebongsan repowering 18 MW = GEM Maebong Mountain wind farm RP1 17 MW (GEM: cancelled - inferred) -> status conflicting
+datagokr_koen_group_facilities,고속도로태양광,115,ok,portfolio,,2019-09-30,highway solar portfolio -> small-scale cohort
+datagokr_jeju_wind_status,김녕ㅇㅇ,2,ok,new_project,NEW:jeju_gimnyeong_11mw,2024-12-31,Official Jeju wind list (2024-12-31): 11 MW at Gujwa-eup Gimnyeong-ri (name masked); no GEM or GENCO record of this size there
+datagokr_jeju_wind_status,가시ㅇㅇ,6,ok,match,GENCO:datagokr_jejuenergy_plants:row2,2024-12-31,Jeju list Gasi-ri 15 MW = Jeju Energy 가시리풍력발전단지 15 MW
+datagokr_jeju_wind_status,동북ㅇㅇ,7,ok,match,GENCO:datagokr_jejuenergy_plants:row1,2024-12-31,"Jeju list Dongbok-ri 30 MW = Jeju Energy 동복북촌풍력발전단지 30 MW (distinct from GEM 'Jeju Island wind farm', which is located at Gasi-ri)"
+datagokr_jeju_wind_status,한경ㅇㅇ,9,ok,match_project_total,G100000900980,2024-12-31,"Jeju list Hangyeong 21 MW = GEM Hangyeong phase 2 15 MW + phase 1 (~6 MW, below scope)"
+datagokr_jeju_wind_status,성산ㅇㅇ,10,ok,match_project_total,G100000900981,2024-12-31,"Jeju list Seongsan 20 MW = GEM Seongsan phase 1 12 MW + phase 2 (~8 MW, below scope)"
+datagokr_jeju_wind_status,삼달ㅇㅇ,12,ok,match,G100000900935,2024-12-31,Jeju list Samdal 33 MW = GEM Samdal wind farm 33 MW
+datagokr_jeju_wind_status,가시ㅇㅇ#2,19,ok,match,G100000901185,2024-12-31,"Jeju list Gasi-ri 30 MW = GEM 'Jeju Island wind farm' 30 MW (exact coordinates 33.378N 126.728E, Gasi-ri)"
+datagokr_jeju_wind_status,김녕ㅇㅇ#3,20,ok,match,G100000901189,2024-12-31,Jeju list Gimnyeong 30 MW = GEM Gimnyeong wind farm 30 MW
+datagokr_jeju_wind_status,상명ㅇㅇ,21,ok,match,G100000901074,2024-12-31,Jeju list Sangmyeong 21 MW (Hallim-eup Geumak-ri) = GEM Jeju Sangmyung Wind Power 21 MW
+datagokr_jeju_wind_status,수망ㅇㅇ,22,ok,new_project,NEW:jeju_sumang_25mw,2024-12-31,Official Jeju list: 25.2 MW wind at Namwon-eup Sumang-ri (name masked); no GEM wind record there (GEM 'Sumang' is a 100 MW solar project)
+datagokr_jeju_wind_status,어음00,23,ok,match,G100000920886,2024-12-31,Jeju list Eoeum 21 MW = GEM Jeju Eum Wind Power 21 MW
+datagokr_jeju_wind_status,탐라ㅇㅇ,24,ok,match,G100000900979,2024-12-31,Jeju list Tamra 30 MW (Hangyeong-myeon Dumo-ri) = GEM Tamra Offshore 30 MW
+datagokr_jeju_wind_status,한림ㅇㅇ,25,ok,match,G100000900858,2024-12-31,Jeju list Hallim 100 MW offshore (Hallim-eup Suwon-ri waters) = GEM Jeju Hanlim 100 MW; listed by 2024-12-31

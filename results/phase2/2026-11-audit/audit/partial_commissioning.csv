@@ -1,0 +1,2 @@
+project_key,total_mw,operating_mw_2025_verified,commissioned_after_2025_verified_mw,commissioning_period_unresolved_mw,split_low_operating_2025_mw,split_high_operating_2025_mw,flag,evidence_ids,basis
+G100000920953,364.8,5.7,0,359.1,5.7,39.9,capacity_split_unresolved,M-AUD-NW-1|M-AUD-NW-2|M-NW-2,Nakwol: unit 1 (5.7 MW) in commercial operation from 2025-12-02; 7 units (39.9 MW) installed by end-Nov 2025 with commercial status unverified; 45 units in trial operation (Oct 2026) is not verified commissioning

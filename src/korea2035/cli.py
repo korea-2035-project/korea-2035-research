@@ -185,7 +185,8 @@ def cmd_p2_import(cfg, args) -> int:
 
 def cmd_p2_ingest(cfg, args) -> int:
     from .phase2 import sources as p2s
-    res = p2s.fetch_datagokr(cfg, refresh=args.refresh) + p2s.fetch_manual_sources(cfg, refresh=args.refresh)
+    res = (p2s.fetch_datagokr(cfg, refresh=args.refresh) + p2s.fetch_datagokr(cfg, refresh=args.refresh, group="audit_datasets")
+           + p2s.fetch_manual_sources(cfg, refresh=args.refresh))
     for r in res:
         if r["status"] != "cached" or args.verbose:
             print(f"  [{r['status']:>24}] {r['source_id']} {r.get('message', '')}")

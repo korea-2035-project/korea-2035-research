@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15003687/fileData.do",
+  "dataset_name": "한국남부발전(주)_에너지원별 신재생에너지 발전설비 현황_20260331",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:14+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_kospo_renewable_facilities.csv",
+  "archived_filename": "datagokr_kospo_renewable_facilities__5b2eb5c1bf21.csv",
+  "sha256": "5b2eb5c1bf211a4041b0a287038017fd51ce5e4c651e0f4bc8cf4bb57adcafa2",
+  "bytes": 4251
+}

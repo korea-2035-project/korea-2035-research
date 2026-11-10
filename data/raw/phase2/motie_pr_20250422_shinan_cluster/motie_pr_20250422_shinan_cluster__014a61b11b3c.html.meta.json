@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170440/view",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:11:13+00:00",
+  "original_filename": "motie_pr_20250422_shinan_cluster.html",
+  "archived_filename": "motie_pr_20250422_shinan_cluster__014a61b11b3c.html",
+  "sha256": "014a61b11b3ce2def8aea22146206f60ae27d20fdda9f5d852150b7f7ca30839",
+  "bytes": 117670
+}

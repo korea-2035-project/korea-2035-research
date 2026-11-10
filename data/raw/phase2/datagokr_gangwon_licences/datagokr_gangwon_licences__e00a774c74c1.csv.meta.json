@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15029869/fileData.do",
+  "dataset_name": "강원특별자치도_전기사업허가현황_20260630",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:01:05+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_gangwon_licences.csv",
+  "archived_filename": "datagokr_gangwon_licences__e00a774c74c1.csv",
+  "sha256": "e00a774c74c17d0ec4e2c5ef30a1e991214408e04fab125f987b0875f069e914",
+  "bytes": 155586
+}

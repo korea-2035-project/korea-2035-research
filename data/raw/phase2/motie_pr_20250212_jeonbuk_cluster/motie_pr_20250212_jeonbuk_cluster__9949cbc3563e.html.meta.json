@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170134/view",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:11:14+00:00",
+  "original_filename": "motie_pr_20250212_jeonbuk_cluster.html",
+  "archived_filename": "motie_pr_20250212_jeonbuk_cluster__9949cbc3563e.html",
+  "sha256": "9949cbc3563ed86f55223b74c2f8df43829e39a32726b3faddb1125ac45d0fc3",
+  "bytes": 114448
+}

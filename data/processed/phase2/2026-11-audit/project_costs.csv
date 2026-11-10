@@ -1,0 +1,9 @@
+project_key,cost_type,amount,currency,price_year,cost_scope,publication_date,source_class,evidence_id,notes
+G100000901055,announced_budget,3400000000000,KRW,,total project cost (총사업비),2026-07-16,primary_official,M-SW-4,'약' (approximately)
+G100000901055,financing_commitment,2890000000000,KRW,,debt (대출),2026-07-16,primary_official,M-SW-5,NA
+G100000901055,financing_commitment,510000000000,KRW,,equity (자기자본),2026-07-16,primary_official,M-SW-6,NA
+G100000920953,announced_budget,2300000000000,KRW,,total project cost (총사업비),2026-10-01,secondary_press,M-NW-5,NA
+G100000900858,announced_budget,630300000000,KRW,,total project cost (총사업비),2025-11-13,secondary_press,M-HL-4,NA
+G100000900979,actual_expenditure,165000000000,KRW,,"investment (투자액), basis not stated",2018-07-19,primary_official,M-TM-2,reported investment of a completed project; treated as actual expenditure as worded by the ministry
+G100000900856,actual_expenditure,371800000000,KRW,,project cost (사업비) invested,2020-10-25,secondary_press,M-SWD-1,NA
+G100000927542,financing_commitment,270000000000,KRW,,loan facility arranged (금융약정),2024-06-21,secondary_press,M-AUD-GW-2,NA

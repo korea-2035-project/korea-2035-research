@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.metroseoul.co.kr/article/20261002500264",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:05:08+00:00",
+  "original_filename": "press_metroseoul_20261002_nakwol.html",
+  "archived_filename": "press_metroseoul_20261002_nakwol__cf17de852028.html",
+  "sha256": "cf17de852028efe9c8853a2a0606a43f00419a2e99981776ebfccd60d7b0436a",
+  "bytes": 97373
+}

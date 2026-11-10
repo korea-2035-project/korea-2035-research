@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15110059/fileData.do",
+  "dataset_name": "한국남부발전(주)_국내 풍력사업 운영 현황_20251231",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:22+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_kospo_wind_operation.csv",
+  "archived_filename": "datagokr_kospo_wind_operation__0dbff7d0573d.csv",
+  "sha256": "0dbff7d0573d19bc7dff6777d0caa5a577b851a1b1f3381d9442de40ab533b32",
+  "bytes": 856
+}

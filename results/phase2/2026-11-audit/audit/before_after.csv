@@ -1,0 +1,15 @@
+technology,status,baseline_records,baseline_mw,audited_unique_records,confirmed_mw,potential_mw,excluded_duplicate_mw,unallocated_umbrella_mw
+offshore_wind,operational_2025,5,321.08,4,286.08,0,35,0
+offshore_wind,pipeline,99,43133.9,99,43133.9,0,0,0
+offshore_wind,status_unknown,0,0,0,0,200,0,0
+offshore_wind,terminal,59,36529,55,25729,1600,0,9200
+onshore_wind,operational_2025,46,1436.5,48,1525.6,0,25,0
+onshore_wind,pipeline,75,4320.6,73,4170.4,90,0,0
+onshore_wind,status_unknown,6,123.08,6,159.605,0,40.8,0
+onshore_wind,terminal,20,1023.8,20,1024.8,0,0,0
+solar_utility,operational_2025,28,2234.5,27,2210.3,0,24.2,0
+solar_utility,pipeline,20,3275,18,3183,92,0,0
+solar_utility,status_unknown,1,30,2,55,0,0,0
+solar_utility,terminal,18,2043,18,2043,0,0,0
+wind_unknown,pipeline,1,2000,1,2000,0,0,0
+wind_unknown,terminal,1,400,1,400,0,0,0

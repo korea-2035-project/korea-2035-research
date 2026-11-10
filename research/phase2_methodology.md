@@ -201,3 +201,97 @@ Every row carries the `phase3_suitability` flag for its technology.
 - **Dependencies.** KEA table 2 and the KEA 2025 statistics (scheduled December 2026) are outstanding, so national completeness is not established.
 - **Grid.** The Honam grid-constraint lifting (effective 2026-10-01) is officially announced, but its implementation is not independently verified. It is not applied to project timing; it is recorded in the uncertainty register.
 - **Offshore Wind Special Act.** The 2026-03-26 implementation date is supported only by a press report of the ministry announcement (`secondary_only_pending_primary`). The amended text in force from 2026-09-18 is verified at law.go.kr.
+
+## 11. Coverage, verification and double-counting audit (snapshot `2026-11-audit`)
+
+The audit re-runs the Phase 2 build as a separate snapshot, `2026-11-audit`. The `2026-11`
+baseline (commit `b6b67f8`) is preserved, and a check (`audit_baseline_2026_11_unchanged`)
+compares its 32 output files with the hashes in `data/phase2/audit_baseline_hashes.csv`. Code:
+`src/korea2035/phase2/audit.py`. Figures: `results/phase2/2026-11-audit/audit/audit_report.md`.
+
+### 11.1 Inputs added by the audit
+- **`data/phase2/discovery_records.csv`**: curated comparisons of 11 further data.go.kr datasets
+  (KOSPO, KOWEPO, KOEN group, KHNP, Jeju wind list, Gangwon and Gyeongju licences) against the
+  database. Each record is located in its archived dataset by published name (`#n` selects the
+  n-th occurrence). Its capacity is re-checked against the file. Only located and
+  capacity-matching records generate `structured:discovery` evidence.
+- **`data/phase2/identity_decisions.csv`**: one row per decision (`duplicate`,
+  `umbrella_programme`, `unresolved_group`, `partial_commissioning`), with a basis and the
+  evidence IDs it cites. A check fails if any cited evidence ID is absent from the ledger.
+- **`data/phase2/published_info_notes.csv`**: field statuses that cannot be derived from the ledger
+  (for example, `publicly_available_not_yet_captured`).
+
+### 11.2 Capacity concepts
+Every record's stated capacity is placed in exactly one bucket. This is enforced by a check.
+
+| Bucket | Meaning | Enters totals / scenarios? |
+|---|---|---|
+| `confirmed_mw` | Resolved unique asset phase (`asset_phase`, `asset_phase_partial`) | Yes |
+| `excluded_mw` | Record demonstrably duplicating another (`duplicate`); joins the anchor's canonical group | No |
+| `potential_mw` | Unresolved identity (`unresolved_member`) | No; only in `unresolved_identity_sensitivity` |
+| `unallocated_mw` | Umbrella programme capacity not allocated to verified constituents | No; only in `umbrella_programmes` and the sensitivity table |
+
+**Unresolved groups.**
+- A group carries lower and upper bounds only where evidence supports them. Otherwise it is
+  reported as `unresolved_unbounded_mw`.
+- Bounds are never summed with confirmed MW into a "maximum".
+
+**Umbrella programmes.**
+- These are GEM aggregate records and official programme announcements: cluster zones and the
+  Sinan 8.2 GW plan.
+- Each is preserved with its source.
+- Each candidate constituent's relationship is documented in `umbrella_relationships`. It is
+  `candidate` where membership is not documented.
+
+### 11.3 Partial commissioning
+A partially commissioned project has three buckets that sum to its total:
+- `operating_mw_2025_verified`: the documented minimum operating at 31 December 2025;
+- `commissioned_after_2025_verified_mw`: dated evidence only;
+- `commissioning_period_unresolved_mw`.
+
+The operational view (used for the IRENA reconciliation and the solar accounting) carries only
+the first bucket. The scenario view carries the other two. The unresolved part is flagged
+`allocation_assumption:commissioning_period_unresolved_mw`, so the same MW is never in both the
+2025 base and the additions.
+
+`split_low` and `split_high` give the documented minimum and maximum operating MW at end-2025.
+
+### 11.4 Reconciliation
+- `adjustment_ledger.csv` lists every record of the baseline and the audit. Each row gives its
+  canonical group, adjustment type, MW before and after, and the decision or evidence.
+- `reconciliation_by_technology.csv` checks the identity at technology level:
+
+  **baseline + Σ adjustments = audited confirmed MW**
+
+- `reconciliation_by_group.csv` repeats the reconciliation at canonical-group level.
+
+A balanced total does not prove the identities are correct. Unresolved overlaps remain listed
+with their potential impact.
+
+### 11.5 Solar boundary
+KEA's definitions of business-use (사업용) and self-use (자가용) were not found in the KEA
+documents checked. The boundary is therefore `unverified`:
+- no named-project capacity is subtracted from any KEA cohort;
+- the possible overlap is reported in `solar_cohort_boundary.csv`;
+- the IRENA–KEA gap is kept unchanged.
+
+### 11.6 Published-information audit
+Material projects are:
+- offshore projects with milestone evidence or tracker operation;
+- pipeline projects of at least 100 MW at stage 2 or above;
+- onshore and solar projects with milestone evidence.
+
+Each material project gets a status for ten fields: `evidenced`, `conflicting`, `outdated`,
+`searched_not_found`, `not_yet_searched`, or a curated note status. A field is
+`searched_not_found` only for projects listed in `audit.searched_projects`. A field that was
+never searched is never reported as absent.
+
+### 11.7 Limits of the audit
+- Discovery is limited to the sources in `source_search_log.csv`. Completeness of project
+  discovery is **not** claimed.
+- The following were not systematically searched:
+  - Electricity Regulatory Commission licence decisions;
+  - EIASS;
+  - KEPCO project-level grid status;
+  - DART;
+  - the KWEIA list.

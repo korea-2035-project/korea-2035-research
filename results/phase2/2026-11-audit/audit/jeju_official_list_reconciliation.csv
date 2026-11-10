@@ -1,0 +1,14 @@
+published_name,decision,target_keys,db_role_of_target,db_capacity_of_target,basis
+김녕ㅇㅇ,new_project,NEW:jeju_gimnyeong_11mw,asset_phase,11,Official Jeju wind list (2024-12-31): 11 MW at Gujwa-eup Gimnyeong-ri (name masked); no GEM or GENCO record of this size there
+가시ㅇㅇ,match,GENCO:datagokr_jejuenergy_plants:row2,asset_phase,15,Jeju list Gasi-ri 15 MW = Jeju Energy 가시리풍력발전단지 15 MW
+동북ㅇㅇ,match,GENCO:datagokr_jejuenergy_plants:row1,asset_phase,30,"Jeju list Dongbok-ri 30 MW = Jeju Energy 동복북촌풍력발전단지 30 MW (distinct from GEM 'Jeju Island wind farm', which is located at Gasi-ri)"
+한경ㅇㅇ,match_project_total,G100000900980,asset_phase,15,"Jeju list Hangyeong 21 MW = GEM Hangyeong phase 2 15 MW + phase 1 (~6 MW, below scope)"
+성산ㅇㅇ,match_project_total,G100000900981,asset_phase,12,"Jeju list Seongsan 20 MW = GEM Seongsan phase 1 12 MW + phase 2 (~8 MW, below scope)"
+삼달ㅇㅇ,match,G100000900935,asset_phase,33,Jeju list Samdal 33 MW = GEM Samdal wind farm 33 MW
+가시ㅇㅇ#2,match,G100000901185,asset_phase,30,"Jeju list Gasi-ri 30 MW = GEM 'Jeju Island wind farm' 30 MW (exact coordinates 33.378N 126.728E, Gasi-ri)"
+김녕ㅇㅇ#3,match,G100000901189,asset_phase,30,Jeju list Gimnyeong 30 MW = GEM Gimnyeong wind farm 30 MW
+상명ㅇㅇ,match,G100000901074,asset_phase,21,Jeju list Sangmyeong 21 MW (Hallim-eup Geumak-ri) = GEM Jeju Sangmyung Wind Power 21 MW
+수망ㅇㅇ,new_project,NEW:jeju_sumang_25mw,asset_phase,25.2,Official Jeju list: 25.2 MW wind at Namwon-eup Sumang-ri (name masked); no GEM wind record there (GEM 'Sumang' is a 100 MW solar project)
+어음00,match,G100000920886,asset_phase,21,Jeju list Eoeum 21 MW = GEM Jeju Eum Wind Power 21 MW
+탐라ㅇㅇ,match,G100000900979,asset_phase,30,Jeju list Tamra 30 MW (Hangyeong-myeon Dumo-ri) = GEM Tamra Offshore 30 MW
+한림ㅇㅇ,match,G100000900858,asset_phase,100.08,Jeju list Hallim 100 MW offshore (Hallim-eup Suwon-ri waters) = GEM Jeju Hanlim 100 MW; listed by 2024-12-31

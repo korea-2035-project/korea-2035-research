@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15083004/fileData.do",
+  "dataset_name": "한국서부발전(주)_신재생에너지사업현황_20231231",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:27+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_kowepo_renewables.csv",
+  "archived_filename": "datagokr_kowepo_renewables__f75897dddae3.csv",
+  "sha256": "f75897dddae3c576a869b2b2f3018452d39bb66ed9ec83e7ade29f7ba3579ea1",
+  "bytes": 4086
+}

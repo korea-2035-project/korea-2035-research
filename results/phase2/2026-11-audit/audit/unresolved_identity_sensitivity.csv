@@ -1,0 +1,5 @@
+technology,confirmed_pipeline_mw,unresolved_bounded_low_mw,unresolved_bounded_high_mw,unresolved_unbounded_mw,unresolved_unbounded_groups,unallocated_umbrella_mw_gem_records,note
+offshore_wind,43128.2,0,0,1800,UG-JEONBUK-SW|UG-JEJU-DAEJEONG,9200,never added to confirmed pipeline or any scenario; bounded ranges only where evidence supports them
+onshore_wind,4330.005,-8,90,0,,0,never added to confirmed pipeline or any scenario; bounded ranges only where evidence supports them
+solar_utility,3238,0,25.6,0,,0,never added to confirmed pipeline or any scenario; bounded ranges only where evidence supports them
+wind_unknown,2000,0,0,0,,0,never added to confirmed pipeline or any scenario; bounded ranges only where evidence supports them

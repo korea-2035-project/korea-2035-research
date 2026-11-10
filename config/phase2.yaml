@@ -3,9 +3,20 @@
 # Evidence (facts) never lives here: it lives in the evidence ledger (data/phase2/evidence/).
 
 snapshot:
-  id: "2026-11"                      # versioned snapshot; a refresh uses a new id and never overwrites
+  id: "2026-11-audit"                # audit snapshot; the 2026-11 baseline (commit b6b67f8) is preserved untouched
   data_freeze_date: "2026-11-30"     # target cut-off (future at build time); not a collection date
-  description: "November 2026 snapshot (pre KEA 2025 statistics, pre 2026 H2 auction results)"
+  description: "November 2026 coverage, verification and double-counting audit of the 2026-11 snapshot"
+
+# Coverage / double-counting audit (approved plan with corrections C1-C5, S1-S3, F1-F2)
+audit:
+  enabled: true
+  baseline_snapshot: "2026-11"
+  # projects for which targeted web searches were performed in this audit (published-information audit)
+  searched_projects: [G100000901055, G100000920953, G100000901113, G100000900858, G100000900979, G100000900856,
+                      G100000920935, G100000900973, G100000900975, G100000900976, G100000920955, G100000901079,
+                      G100000900970, G100000901019, G100000901017, G100000920962, G100001055596, G100000901276,
+                      G100001055642, G100000920880, G100000920941, G100000920942, G100000901299, G100000927542,
+                      G100000920926]
 
 horizon: {start_year: 2026, end_year: 2035, base_year: 2025}
 
@@ -77,6 +88,20 @@ sources:
       ewp_renewables:      {pk: "15102005", source_id: datagokr_ewp_renewables, publisher: "Korea East-West Power (EWP)", reference_date: "2023-06-30"}
       koen_renewables:     {pk: "15043277", source_id: datagokr_koen_renewables, publisher: "Korea South-East Power (KOEN)", reference_date: "2022-12-31"}
       jejuenergy_plants:   {pk: "15119635", source_id: datagokr_jejuenergy_plants, publisher: "Jeju Energy Corporation", reference_date: "2025-12-31"}
+    # Audit discovery datasets (2026-11-audit): compared against the project database; NOT parsed
+    # into project records automatically (layouts differ); reference date = per portal metadata.
+    audit_datasets:
+      kospo_renewable_facilities: {pk: "15003687", source_id: datagokr_kospo_renewable_facilities, publisher: "Korea Southern Power (KOSPO)", reference_date: ""}
+      kospo_development_plan:     {pk: "15033855", source_id: datagokr_kospo_development_plan, publisher: "Korea Southern Power (KOSPO)", reference_date: ""}
+      kospo_wind_operation:       {pk: "15110059", source_id: datagokr_kospo_wind_operation, publisher: "Korea Southern Power (KOSPO)", reference_date: ""}
+      kowepo_renewables:          {pk: "15083004", source_id: datagokr_kowepo_renewables, publisher: "Korea Western Power (KOWEPO)", reference_date: ""}
+      kowepo_wind:                {pk: "15106292", source_id: datagokr_kowepo_wind, publisher: "Korea Western Power (KOWEPO)", reference_date: ""}
+      koen_group_facilities:      {pk: "15043278", source_id: datagokr_koen_group_facilities, publisher: "Korea South-East Power (KOEN)", reference_date: ""}
+      khnp_major_projects:        {pk: "15060647", source_id: datagokr_khnp_major_projects, publisher: "Korea Hydro & Nuclear Power (KHNP)", reference_date: ""}
+      khnp_operating_renewables:  {pk: "15041733", source_id: datagokr_khnp_operating_renewables, publisher: "Korea Hydro & Nuclear Power (KHNP)", reference_date: ""}
+      jeju_wind_status:           {pk: "15047557", source_id: datagokr_jeju_wind_status, publisher: "Jeju Special Self-Governing Province", reference_date: ""}
+      gangwon_licences:           {pk: "15029869", source_id: datagokr_gangwon_licences, publisher: "Gangwon Special Self-Governing Province", reference_date: ""}
+      gyeongju_licences:          {pk: "15034039", source_id: datagokr_gyeongju_licences, publisher: "Gyeongju City", reference_date: ""}
 
 # Maturity stages derived from VERIFIED milestones (approved correction 1: no milestone implies another).
 stages:

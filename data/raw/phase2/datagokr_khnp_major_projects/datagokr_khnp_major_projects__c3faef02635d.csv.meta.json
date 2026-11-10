@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15060647/fileData.do",
+  "dataset_name": "한국수력원자력(주)_주요 사업현황_20260914",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:46+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_khnp_major_projects.csv",
+  "archived_filename": "datagokr_khnp_major_projects__c3faef02635d.csv",
+  "sha256": "c3faef02635dff523ad4be3712e8665cfe0269428b56ba8f1a6b302200268055",
+  "bytes": 555
+}

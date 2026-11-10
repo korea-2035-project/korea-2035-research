@@ -171,7 +171,7 @@ def git_dirty_paths(root: Path) -> list[str] | None:
         return None
     paths = [line[3:].strip().strip('"') for line in st.stdout.splitlines() if line.strip()]
     return sorted(p for p in paths if p not in RUN_METADATA_PATHS
-                  and not p.endswith("phase2_validation_report.md"))
+                  and not p.endswith(("phase2_validation_report.md", "audit_report.md")))
 
 
 def git_revision(root: Path) -> str:

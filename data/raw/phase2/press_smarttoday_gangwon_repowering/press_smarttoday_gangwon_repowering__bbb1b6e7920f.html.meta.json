@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.smarttoday.co.kr/ko-kr/articles/53189",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:05:01+00:00",
+  "original_filename": "press_smarttoday_gangwon_repowering.html",
+  "archived_filename": "press_smarttoday_gangwon_repowering__bbb1b6e7920f.html",
+  "sha256": "bbb1b6e7920f5ffff2f5ea1c6704c62710cdfb5260ec9a31c1a5f5e5dca987c3",
+  "bytes": 132912
+}

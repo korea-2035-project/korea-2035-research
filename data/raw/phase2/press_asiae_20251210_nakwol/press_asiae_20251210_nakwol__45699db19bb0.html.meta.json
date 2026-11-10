@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://view.asiae.co.kr/article/2025121008191413192",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:05:11+00:00",
+  "original_filename": "press_asiae_20251210_nakwol.html",
+  "archived_filename": "press_asiae_20251210_nakwol__45699db19bb0.html",
+  "sha256": "45699db19bb092586b266d5a7abfb71ae0b6b1566cf9988c9c8b2240b6e44f10",
+  "bytes": 170586
+}

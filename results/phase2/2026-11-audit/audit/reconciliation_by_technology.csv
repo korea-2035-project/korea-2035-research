@@ -1,0 +1,5 @@
+technology,baseline_mw,unchanged,capacity_revision,duplicate_removed,umbrella_to_unallocated,unresolved_to_potential,new_project,new_record_unresolved_member,audited_confirmed_mw,identity_check,group_level_agrees
+offshore_wind,79983.98,0,0,-35,-9200,-1600,0,0,69148.98,True,True
+onshore_wind,6903.98,0,0.7,-65.8,0,-90,131.525,0,6880.405,True,True
+solar_utility,7582.5,0,0,-24.2,0,-92,25,0,7491.3,True,True
+wind_unknown,2400,0,0,0,0,0,0,0,2400,True,True

@@ -165,9 +165,9 @@ def import_kea(cfg, table: str, file: Path) -> tuple[Path, str]:
 
 
 # ---------------------------------------------------------------- data.go.kr (public file datasets)
-def fetch_datagokr(cfg, refresh: bool = False, session=None) -> list[dict[str, str]]:
+def fetch_datagokr(cfg, refresh: bool = False, session=None, group: str = "datasets") -> list[dict[str, str]]:
     p2 = load_phase2(cfg)
-    dsets = p2["sources"]["datagokr"]["datasets"]
+    dsets = p2["sources"]["datagokr"].get(group) or {}
     session = session or make_session(cfg)
     out = []
     for key, d in dsets.items():
@@ -202,8 +202,11 @@ def fetch_datagokr(cfg, refresh: bool = False, session=None) -> list[dict[str, s
                     break
                 except UnicodeDecodeError:
                     continue
-            if text is None or "," not in text.splitlines()[0]:
-                raise SourceUnavailable("downloaded file is not a CSV")
+            ext = "csv"
+            if content[:2] == b"PK" or content[:4] == b"\xd0\xcf\x11\xe0":
+                ext, enc = "xlsx" if content[:2] == b"PK" else "xls", "binary"
+            elif text is None or "," not in text.splitlines()[0]:
+                raise SourceUnavailable("downloaded file is not a CSV/XLSX")
             meta = {"retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
                     "url": f"https://www.data.go.kr/data/{d['pk']}/fileData.do", "dataset_name": name,
                     "reference_date": d["reference_date"], "retrieved_at_utc": pv.utc_now(),
@@ -213,7 +216,7 @@ def fetch_datagokr(cfg, refresh: bool = False, session=None) -> list[dict[str, s
                    "licence": "data.go.kr usage scope: 제한 없음 (no restriction)",
                    "redistribution_status": "Permitted (no restriction stated by portal)",
                    "version": f"reference date {d['reference_date']}", "source_class": "primary_official"}
-            path, status = archive(cfg, p2, sid, f"{sid}.csv", content, meta, src, f"reference {d['reference_date']}")
+            path, status = archive(cfg, p2, sid, f"{sid}.{ext}", content, meta, src, f"reference {d['reference_date'] or name[-8:]}")
             out.append({"source_id": sid, "status": status, "path": str(path)})
         except (SourceUnavailable, ValueError, KeyError) as exc:
             out.append({"source_id": sid, "status": "failed", "message": str(exc)[:200]})

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.m-economynews.com/news/article.html?no=54296",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:04:59+00:00",
+  "original_filename": "press_meconomy_2023_awards.html",
+  "archived_filename": "press_meconomy_2023_awards__4784dc09c69b.html",
+  "sha256": "4784dc09c69b1d8abd6d21ea35ab7756d9b619ae2ebbc5c5c6ae89ba0216a3f3",
+  "bytes": 79191
+}

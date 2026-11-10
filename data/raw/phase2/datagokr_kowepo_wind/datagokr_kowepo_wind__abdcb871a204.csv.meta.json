@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15106292/fileData.do",
+  "dataset_name": "한국서부발전(주)_풍력 발전 현황_20230630",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:37+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_kowepo_wind.csv",
+  "archived_filename": "datagokr_kowepo_wind__abdcb871a204.csv",
+  "sha256": "abdcb871a204bee2e695722046d37ef32ce31349737707413b623df9ee63642d",
+  "bytes": 642097
+}

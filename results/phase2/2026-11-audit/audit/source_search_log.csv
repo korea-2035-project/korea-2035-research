@@ -1,0 +1,16 @@
+source,scope,records_in_scope,matched_existing,duplicate_listings,new_projects,unresolved,out_of_scope_or_rejected,dataset_reference_date,note
+datagokr_jeju_wind_status,records >= named thresholds (wind >= 10 MW incl. all offshore; solar >= 20 MW),13,11,0,2,0,0,2024-12-31,
+datagokr_koen_group_facilities,records >= named thresholds (wind >= 10 MW incl. all offshore; solar >= 20 MW),11,3,2,3,2,1,2019-09-30,
+datagokr_kospo_development_plan,records >= named thresholds (wind >= 10 MW incl. all offshore; solar >= 20 MW),1,1,0,0,0,0,2026-09-06,
+datagokr_kospo_renewable_facilities,records >= named thresholds (wind >= 10 MW incl. all offshore; solar >= 20 MW),14,10,1,0,0,3,2026-03-31,
+datagokr_kowepo_renewables,records >= named thresholds (wind >= 10 MW incl. all offshore; solar >= 20 MW),2,1,0,1,0,0,2023-12-31,
+datagokr_kospo_development_plan/other rows,solar/BESS < thresholds,NA,NA,NA,NA,NA,NA,,out of scope
+datagokr_kospo_wind_operation,"national wind statistics (KOSPO compilation): 2,445.5 MW, 129 complexes at end-2025",NA,NA,NA,NA,NA,NA,,"benchmark, not project-level"
+datagokr_khnp_major_projects / khnp_operating_renewables,no renewable project list (nuclear/pumped-storage budgets; generation totals),NA,NA,NA,NA,NA,NA,,no in-scope records
+datagokr_kowepo_wind,hourly output of one wind farm (Hwasun),NA,NA,NA,NA,NA,NA,,no new identities
+datagokr_gangwon_licences / gyeongju_licences,local licences only (max 6.8 MW; larger plants are licensed nationally),NA,NA,NA,NA,NA,NA,,all out of scope
+gem.wiki project pages,HTTP 403 to automated client,NA,NA,NA,NA,NA,NA,,not accessed (access control respected)
+mayor.shinan.go.kr programme document,HTTP 400,NA,NA,NA,NA,NA,NA,,not archived
+KEA statistics definitions (사업용/자가용),KEA document pages 172/204/256/268 checked,NA,NA,NA,NA,NA,NA,,no definition found -> boundary unverified
+KWEIA wind farm list,not searched in this snapshot,NA,NA,NA,NA,NA,NA,,outstanding
+Electricity Regulatory Commission licence decisions / EIASS / KEPCO grid / DART,not systematically searched,NA,NA,NA,NA,NA,NA,,outstanding (see source assessment)

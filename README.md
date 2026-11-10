@@ -131,6 +131,23 @@ Outputs:
 - definitions: `research/phase2_data_dictionary.md`;
 - source access and licences: `research/phase2_source_assessment.md`.
 
+### Audit snapshot `2026-11-audit`
+
+`config/phase2.yaml` now builds the coverage, verification and double-counting audit as a
+separate snapshot. The `2026-11` outputs are preserved and are hash-checked on every build.
+
+Each record's capacity falls into one of four buckets:
+- confirmed unique;
+- unresolved potential;
+- excluded duplicate;
+- unallocated umbrella programme.
+
+Only confirmed capacity enters scenarios.
+
+The audit tables and `audit_report.md` are in `results/phase2/2026-11-audit/audit/`. Methodology
+§11 explains them. The curated decisions are in `data/phase2/identity_decisions.csv` and
+`data/phase2/discovery_records.csv`.
+
 Curated evidence lives in `data/phase2/evidence/`. Matching decisions are in
 `data/phase2/crosswalk.csv`, and reconciliation investigations in
 `data/phase2/investigations.csv`. Every curated quote is verified automatically against its

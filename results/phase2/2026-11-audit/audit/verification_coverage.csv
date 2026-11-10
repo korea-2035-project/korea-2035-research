@@ -1,0 +1,5 @@
+technology,confirmed_records,confirmed_mw,pct_mw_existence_primary,pct_mw_milestone_primary,pct_mw_cod_documented_primary,pct_mw_any_milestone_incl_press,pct_mw_tracker_only
+offshore_wind,158,69148.98,1.51684088471,1.36644098004,0.274884748842,7.65431391757,92.3456860824
+onshore_wind,147,6880.405,15.8130953047,10.8481986162,10.8481986162,10.8481986162,84.1869046953
+solar_utility,65,7491.3,11.0167794642,2.99547475071,2.99547475071,2.99547475071,88.9832205358
+wind_unknown,2,2400,0,0,0,0,100

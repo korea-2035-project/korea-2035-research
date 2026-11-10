@@ -30,7 +30,7 @@ STAGE_OF_MILESTONE = {"licence": 1, "eia": 2, "construction_plan_approval": 3, "
                       "grid_connection": 2, "financing_fid": 4, "construction_start": 5, "cod": 6}
 NEGATIVE_VALUES = {"failed", "contradicted", "withdrawn", "revoked", "terminated", "rejected"}
 TERMINAL_VALUES = {"cancelled", "shelved", "retired", "withdrawn", "revoked"}
-NON_PROJECT_PREFIXES = ("ROUND:", "POLICY:", "REG:", "CONSTRAINT:", "EXCLUDED:")
+NON_PROJECT_PREFIXES = ("ROUND:", "POLICY:", "REG:", "CONSTRAINT:", "EXCLUDED:", "GROUP:")
 CROSSWALK_COLUMNS = ["source_key", "project_key", "decision", "basis", "decided_by", "decision_date"]
 
 

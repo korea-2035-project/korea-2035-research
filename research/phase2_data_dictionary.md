@@ -51,3 +51,36 @@ All of these are in `results/phase2/2026-11/`.
 
 These are in `phase3_inputs/` and are described in methodology §9. Every file carries
 `phase3_suitability`, and every scenario row carries `layer` and `evidence_basis`.
+
+## Audit snapshot `2026-11-audit`
+
+The audit snapshot writes the same files as above under `data/processed/phase2/2026-11-audit/`
+and `results/phase2/2026-11-audit/`, with three differences:
+- `projects.csv` holds **all** records, including duplicates, umbrellas and unresolved members.
+- `projects.csv` gains the columns `role`, `canonical_group`, `decision_id`, `confirmed_mw`, `potential_mw`, `excluded_mw` and `unallocated_mw`.
+- Scenario files use confirmed records only.
+
+The audit tables are in `results/phase2/2026-11-audit/audit/` (methodology §11).
+
+| File | Grain | Contents |
+|---|---|---|
+| `baseline_inventory.csv` | Baseline record | The 379 `2026-11` project phases as built at `b6b67f8` |
+| `adjustment_ledger.csv` | Record (baseline ∪ audit) | `canonical_group`, `role_after`, `adjustment_type` (`unchanged` / `capacity_revision` / `duplicate_removed` / `umbrella_to_unallocated` / `unresolved_to_potential` / `new_project`), `baseline_mw`, `confirmed_mw_after`, `effect_on_counted_mw`, `potential_mw_after`, `excluded_mw_after`, `unallocated_mw_after`, `evidence_or_decision` |
+| `reconciliation_by_technology.csv` / `reconciliation_by_group.csv` | Technology / canonical group | Baseline MW, each adjustment type, audited confirmed MW, `identity_check`, `group_level_agrees` |
+| `before_after.csv` | Technology × status | Status is `operational_2025` / `pipeline` / `status_unknown` / `terminal`, with the same definition before and after. Gives baseline records and MW against audited unique records and the four buckets. |
+| `duplicates_removed.csv` | Duplicate record | Anchor, decision, evidence, basis |
+| `new_projects.csv` | New unique project | Capacity, evidence level, source classes |
+| `unresolved_identities.csv` | Unresolved group | `relation` (`same_asset_possible` / `umbrella_contains_possible` / `repowering_possible`), `unresolved_record_mw`, `potential_additional_low_mw` / `potential_additional_high_mw` (only when `bounded`), evidence |
+| `unresolved_identity_sensitivity.csv` | Technology | Confirmed pipeline MW next to bounded low and high, unbounded MW and unallocated umbrella MW. **This is the only table where they appear together.** |
+| `umbrella_programmes.csv` / `umbrella_relationships.csv` | Programme / programme × candidate | Programme MW, verified constituent MW, unallocated MW; relationship `verified_constituent` / `candidate` / `unrelated` |
+| `partial_commissioning.csv` | Partially commissioned project | `operating_mw_2025_verified`, `commissioned_after_2025_verified_mw`, `commissioning_period_unresolved_mw` (these sum to `total_mw`), `split_low_operating_2025_mw` and `split_high_operating_2025_mw`, flag |
+| `auction_matching.csv` | Official round | Official MW, matched projects, documented award MW sum, current database MW, awards later contradicted |
+| `capacity_revisions.csv` | Project with a stated-capacity spread above 2% | All statements, with source class and date |
+| `published_information_audit.csv` / `published_information_summary.csv` | Material project × field / field | Status per field (methodology §11.6) |
+| `verification_coverage.csv` | Technology | % of confirmed MW by primary existence, primary milestone, documented COD, any milestone including press, and tracker only |
+| `operational_vs_additional.csv` | Technology | IRENA 2025; named operational (verified / tracker-only); 2026–2035 additions per basis × scenario |
+| `scenario_changes.csv` | Basis × scenario × technology | Named additions and 2035 cumulative, `2026-11` against `2026-11-audit` |
+| `source_search_log.csv` / `discovery_log.csv` / `jeju_official_list_reconciliation.csv` | Source / discovery record | Records in scope, matches, new projects, unresolved, out of scope; located row; capacity check |
+| `national_wind_benchmark.csv` | — | KOSPO national wind statistics at end-2025 against the database's confirmed operational wind |
+| `solar_cohort_boundary.csv` / `solar_cohorts_flagged.csv` | — | Boundary status (`unverified`) and possible overlap; nothing is subtracted |
+| `audit_report.md` | — | The three capacity concepts and mandatory outputs 1–9 |

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.asiatoday.co.kr/kn/view.php?key=20260630010010640",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:04:54+00:00",
+  "original_filename": "press_asiatoday_20260630_awards.html",
+  "archived_filename": "press_asiatoday_20260630_awards__8de1d4d1edda.html",
+  "sha256": "8de1d4d1edda8df21e6c140b6dd2c64f4bdae60391b2f27281bd805b37b272b2",
+  "bytes": 61838
+}

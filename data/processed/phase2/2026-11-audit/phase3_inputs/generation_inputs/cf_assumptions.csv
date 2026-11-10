@@ -1,0 +1,3 @@
+technology,low,central,high,n_years,window,unit,basis,caveat
+solar,0.151579459384,0.172518370671,0.182540438835,8,2018-2025,fraction,"Observed indicative CFs from Phase 1 (Ember generation / IRENA capacity, average-capacity method), 2018-2025 min/median/max",indicative; Ember generation vs IRENA capacity scope differs (INV-SOLAR-KEA-IRENA-2024); wind not split on/offshore
+wind,0.177637719529,0.213436693269,0.2300787955,8,2018-2025,fraction,"Observed indicative CFs from Phase 1 (Ember generation / IRENA capacity, average-capacity method), 2018-2025 min/median/max",indicative; Ember generation vs IRENA capacity scope differs (INV-SOLAR-KEA-IRENA-2024); wind not split on/offshore

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15041733/fileData.do",
+  "dataset_name": "한국수력원자력(주)_운영중 재생설비 연간 발전량 현황_20251231",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:51+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_khnp_operating_renewables.csv",
+  "archived_filename": "datagokr_khnp_operating_renewables__fe6c39ee3feb.csv",
+  "sha256": "fe6c39ee3febd5267a23f254c37c54f9c19cee4bfe0823560be3717524b9ab0c",
+  "bytes": 293
+}

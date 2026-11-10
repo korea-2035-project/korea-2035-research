@@ -1,0 +1,373 @@
+project_key,project_name,technology,capacity_mw,evidence_level,status_summary,permitting,grid_access,offtake_award,financing_fid,construction_status,commissioning
+G100000800924,Anjwa-Do solar farm,solar_utility,96,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000800925,Anjwa-Myeon solar farm,solar_utility,47,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000801058,Dangjin solar farm,solar_utility,80,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000801059,Dangjin Yeomhae Farmland solar farm [phase 1],solar_utility,50,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000801060,Dangjin Yeomhae Farmland solar farm [phase 2],solar_utility,75,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000801061,Dangjin Yeomhae Farmland solar farm [phase 3],solar_utility,75,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000801062,Dangjin Yeomhae Farmland solar farm [phase 4],solar_utility,75,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000801080,Dong Yang solar farm,solar_utility,24,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000801142,Hapch'On Reservoir solar farm,solar_utility,41,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000801507,Saemangeum Floating solar farm [phase 1],solar_utility,300,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000801508,Saemangeum Floating solar farm [phase 2],solar_utility,1800,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100000801539,Santeado solar farm,solar_utility,150,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000801555,Seosan (Hyundai) solar farm,solar_utility,65,existence_verified,unknown_since_2022-12-31,not found,not found,not found,not found,not found,not found
+G100000801556,Seosan (Pacifico Energy) solar farm,solar_utility,200,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000801592,Sinui-Myeon solar farm,solar_utility,195,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000801786,Yeongam solar farm,solar_utility,94,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000801787,Yeongwol solar farm,solar_utility,39,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000801791,Zara solar farm,solar_utility,24,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000801792,Zarado solar farm,solar_utility,67,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000811012,Anjwa Smart Farm & Solar City 2,solar_utility,204,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000811013,Bigeum Residents' Solar Power Plant,solar_utility,200,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000811014,Dangjin 1 Ash Treatment Facility solar farm,solar_utility,25,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2020-07, datagokr_ewp_renewables:row77:cod)"
+G100000811015,Goheung Bay Floating Solar Power Plant [phase 1],solar_utility,43,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811016,Goheung Bay Floating Solar Power Plant [phase 2],solar_utility,20,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811017,Gonam solar farm,solar_utility,36,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811018,GS Dangjin solar farm [phase 1],solar_utility,120,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000811019,GS Dangjin solar farm [phase 2],solar_utility,50,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000811020,Haechang Bay Floating Solar Power Plant [phase 1],solar_utility,49,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2023-03, datagokr_ewp_renewables:row106:cod@G100000811020)"
+G100000811021,Haechang Bay Floating Solar Power Plant [phase 2],solar_utility,50,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2023-03, datagokr_ewp_renewables:row106:cod@G100000811021)"
+G100000811022,Haenam solar farm,solar_utility,400,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811023,Jeungdo Light and Solar power project,solar_utility,100,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000811024,Jeungdo solar farm,solar_utility,36,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000811025,Saemangeum Hope solar farm,solar_utility,99,existence_verified,unknown_since_2022-12-31,not found,not found,not found,not found,not found,not found
+G100000811026,Saemangeum Sebit solar farm,solar_utility,99,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000811027,Saemangeum Sunshine Sharing Project No.2 solar farm,solar_utility,57,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811028,Shinan Green Solar Complex 1 Power Plant,solar_utility,42,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811029,Sinan (KEPCO) Solar Power Plant,solar_utility,200,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811030,Sinan (KOEN) Solar Power Plant,solar_utility,150,existence_verified,unknown_since_2022-12-31,not found,not found,not found,not found,not found,not found
+G100000811031,Sumang Solar Power Plant,solar_utility,100,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000811032,Taean Anmyeon Clean Energy solar farm,solar_utility,307,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000811033,Wando Gwansanpo Provincial solar farm,solar_utility,99,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000811034,Yeonggwang solar farm,solar_utility,99.9,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000834860,Daeho Lake Floating solar farm,solar_utility,98,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000834861,Gasiri solar farm,solar_utility,49,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000834872,Muan Sunlight Power solar farm,solar_utility,33,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000834874,Saemangeum Onshore Area 2 solar farm,solar_utility,99,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000834879,Shinan Imja solar farm,solar_utility,100,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000834880,Shindasan Energy solar farm,solar_utility,90,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000834884,Solaseado solar farm [phase Zone A],solar_utility,28,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2020, DISC:datagokr_kospo_renewable_facilities:솔라시도:cod@G100000834884)"
+G100000834885,Solaseado solar farm [phase Zone C],solar_utility,25.4,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2020, DISC:datagokr_kospo_renewable_facilities:솔라시도:cod@G100000834885)"
+G100000834886,Solaseado solar farm [phase Zone D],solar_utility,27,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2020, DISC:datagokr_kospo_renewable_facilities:솔라시도:cod@G100000834886)"
+G100000834888,Taean Hatdeolwon solar farm,solar_utility,60,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000834890,Wonho Lee Floating solar farm,solar_utility,43,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000834892,Yeonggwang Green Solar Power Plant,solar_utility,90,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000834894,Young Ahm solar farm,solar_utility,200,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000900810,Yeongdeok wind farm [phase 1],onshore_wind,40,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900813,Yeong Yang (Macquarie Group) wind farm,onshore_wind,62,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900856,Southwest Offshore wind farm [phase 1 (Demonstration)],offshore_wind,60,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2019, DISC:datagokr_kospo_renewable_facilities:한국해상풍력:cod)"
+G100000900858,Jeju Hanlim wind farm,offshore_wind,100.08,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced [secondary_only] (cod 2025-12, M-HL-1)"
+G100000900878,Gowon wind farm,onshore_wind,18,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900879,Taegisan wind farm,onshore_wind,40,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900933,Yeong Yang (GS E&R) wind farm [phase 1],onshore_wind,59,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900934,Yeong Yang (GS E&R) wind farm [phase 2],onshore_wind,24,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900935,Samdal wind farm,onshore_wind,33,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:삼달ㅇㅇ:cod)"
+G100000900954,Gangneung Deagi-Ri wind farm,onshore_wind,26,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900955,Chankjuk wind farm,onshore_wind,16,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2013, DISC:datagokr_kospo_renewable_facilities:창죽풍력(1~8호기):cod)"
+G100000900956,Muju wind farm,onshore_wind,35,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000900970,Handong Pyongdae Offshore wind farm,offshore_wind,105,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2025-09-01, M-A25-2)",not found,not found,not found
+G100000900973,Taean wind farm,offshore_wind,504,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2024-12-19, M-A24-3)",not found,not found,not found
+G100000900975,Anma-Do Offshore wind farm [phase 1],offshore_wind,226,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2024-12-19, M-A24-1)",not found,not found,not found
+G100000900976,Anma-Do Offshore wind farm [phase 2],offshore_wind,306,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2024-12-19, M-A24-2)",not found,not found,not found
+G100000900977,Yeongheung wind farm [phase 2],onshore_wind,24,existence_verified,unknown_since_2022-12-31,not found,not found,not found,not found,not found,not found
+G100000900978,Cheongsong Myeongbong wind farm,onshore_wind,42,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000900979,Tamra Offshore wind farm,offshore_wind,30,cod_documented,operational_verified,not found,not found,not found,not found,"evidenced [secondary_only] (construction_start 2016-04, M-TM-3)","evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:탐라ㅇㅇ:cod)"
+G100000900980,Hangyeong wind farm [phase 2],onshore_wind,15,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:한경ㅇㅇ:cod)"
+G100000900981,Seongsan wind farm [phase 1],onshore_wind,12,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:성산ㅇㅇ:cod)"
+G100000900982,Taebaek wind farm,onshore_wind,18,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2012, DISC:datagokr_kospo_renewable_facilities:태백풍력(1~9호기):cod)"
+G100000901017,Aphae wind farm [phase 1],offshore_wind,84,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2025-09-01, M-A25-4)",not found,not found,not found
+G100000901018,Aphae wind farm [phase 2],offshore_wind,20,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901019,Dadaepo wind farm,offshore_wind,96,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2025-09-01, M-A25-3)",not found,not found,not found
+G100000901022,Incheon wind farm,offshore_wind,600,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901023,Yeosu Samsan wind farm [phase 1],offshore_wind,320,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901024,Yeosu Samsan wind farm [phase 2],offshore_wind,328,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901025,Yeongwang Yawol wind farm [phase 1],offshore_wind,104,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901026,Yeongwang Yawol wind farm [phase 2],offshore_wind,10,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901028,Yeongnam wind farm,onshore_wind,40,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000901040,Donghae 1 wind farm,offshore_wind,200,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000901041,Samsu wind farm,onshore_wind,21,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000901042,Donghae Gray Whale wind farm [phase 1],offshore_wind,510,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901043,Donghae Gray Whale wind farm [phase 2],offshore_wind,495,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901044,Donghae Gray Whale wind farm [phase 3],offshore_wind,495,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901045,Cheongsapo wind farm,offshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901050,Gyeongbuk wind farm,offshore_wind,100,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901053,Haenam Maewol Offshore wind farm,offshore_wind,96,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901054,Yangyang Suri wind farm,onshore_wind,94,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000901055,Sinan Wui wind farm,offshore_wind,390,milestone_verified,stage_5_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2023-12-20, M-SW-8)","evidenced (financing_fid 2026-07-15, M-SW-3)","evidenced (construction_start 2026-07-16, M-SW-1)",not found
+G100000901058,Pyeoson Offshore wind farm,offshore_wind,135,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901059,Woljeong-Haengwon wind farm,offshore_wind,125,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901061,Gunsan wind farm [phase 1 (Demonstration)],offshore_wind,110,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901062,Sinan Jeungdo wind farm,offshore_wind,33,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901063,Wando Kolon Global wind farm,offshore_wind,400,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901064,Danyang wind farm,onshore_wind,20,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901065,Sinan (KEPCO) wind farm [phase 1],offshore_wind,408,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901066,Baeksu wind farm,onshore_wind,40,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2015-05, datagokr_ewp_renewables:row110:cod)"
+G100000901067,Gyeongju wind farm [phase 1],onshore_wind,16.8,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2012-01, datagokr_ewp_renewables:row107:cod)"
+G100000901068,Gyeongju wind farm [phase 2],onshore_wind,20.7,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2017-12, datagokr_ewp_renewables:row108:cod)"
+G100000901069,Honam wind farm,onshore_wind,20,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2014-03, datagokr_ewp_renewables:row109:cod)"
+G100000901070,Yeonggwang wind farm,onshore_wind,79.6,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2018-12, datagokr_ewp_renewables:row111:cod)"
+G100000901071,Ulsan Port wind farm,offshore_wind,100,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901072,East Coast Wind Belt Offshore wind farm,offshore_wind,600,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901073,Go-Ri wind farm,offshore_wind,300,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901074,Jeju Sangmyung Wind Power,onshore_wind,21,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:상명ㅇㅇ:cod)"
+G100000901075,Maebong Mountain wind farm [phase RP1],onshore_wind,18,existence_verified,unknown_since_2019-09-30,not found,not found,not found,not found,not found,not found
+G100000901076,Boryeong wind farm,offshore_wind,1000,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901077,Mundo Offshore wind farm [phase 1],offshore_wind,400,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901078,Mundo Offshore wind farm [phase 2],offshore_wind,440,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901079,Southwest Offshore wind farm [phase 2],offshore_wind,400,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2025-09-01, M-A25-1)",not found,not found,not found
+G100000901080,Southwest Offshore wind farm [phase 3],offshore_wind,2000,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901081,KRISO - Floating Wind And Wave Generator,offshore_wind,12,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901083,Gwinemi wind farm,onshore_wind,19.8,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2020, DISC:datagokr_kospo_renewable_facilities:귀네미풍력:cod)"
+G100000901084,Jeongam wind farm,onshore_wind,32.2,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2018, DISC:datagokr_kospo_renewable_facilities:정암풍력(1~14호기):cod)"
+G100000901086,Pyeongchang wind farm,onshore_wind,30,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2016, DISC:datagokr_kospo_renewable_facilities:평창풍력(1~15호기):cod)"
+G100000901087,Jeju Daejong wind farm,offshore_wind,104,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901088,Hwasun wind farm,onshore_wind,16,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2015-11, DISC:datagokr_kowepo_renewables:화순풍력:cod)"
+G100000901089,Uram Offshore wind farm,offshore_wind,360,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901092,Gyeongju Floating Offshore wind farm [phase 1],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901093,Gyeongju Floating Offshore wind farm [phase 2],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901094,Donghae MOTIE wind farm [phase 1],offshore_wind,200,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901095,Donghae MOTIE wind farm [phase 2],offshore_wind,500,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901096,Donghae MOTIE wind farm [phase 3],offshore_wind,1000,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901099,Wando Island wind farm,offshore_wind,150,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901104,Eouido wind farm,offshore_wind,99,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901106,Seamangeum Wind Farm Model Complex,onshore_wind,40,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901107,Donghae Twinwind wind farm,offshore_wind,200,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901113,Jeonnam (SK E&C) wind farm [phase 1],offshore_wind,96,discovered,operational_verified,"evidenced [secondary_only] (construction_plan_approval 2022, M-JN-4)",not found,not found,not found,"evidenced [secondary_only] (construction_start 2023-03, M-JN-2)","evidenced [secondary_only] (cod 2025-05-16, M-JN-1)"
+G100000901114,Donghae White Heron wind farm [phase 1],offshore_wind,495,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901115,Donghae White Heron wind farm [phase 2],offshore_wind,495,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901116,Donghae White Heron wind farm [phase 3],offshore_wind,510,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901120,Port Hamilton wind farm,offshore_wind,420,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901121,Jindo wind farm,offshore_wind,420,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901131,GwiDeok wind farm,offshore_wind,100,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000901132,Donghae KF wind farm [phase 1],offshore_wind,400,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901133,Donghae KF wind farm [phase 2],offshore_wind,400,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901134,Donghae KF wind farm [phase 3],offshore_wind,450,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901135,Windway wind farm,offshore_wind,210,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901185,Jeju Island wind farm,onshore_wind,30,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:가시ㅇㅇ#2:cod)"
+G100000901186,Uljin wind farm,onshore_wind,54,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000901189,Gimnyeong wind farm,onshore_wind,30,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:김녕ㅇㅇ#3:cod)"
+G100000901209,Yukbaeksan wind farm,onshore_wind,33,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901210,Yeongdeok wind farm [phase RP1],onshore_wind,126,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100000901211,Gangwon wind farm [phase 1],onshore_wind,28,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000901212,Gangwon wind farm [phase 2],onshore_wind,20,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000901213,Gangwon wind farm [phase 3],onshore_wind,50,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000901218,Yaksoo wind farm,onshore_wind,20,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000901219,YEP wind farm,onshore_wind,76,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000901220,Jaeun Island wind farm,onshore_wind,21,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000901221,Gangwon (Vestas) wind farm,onshore_wind,26,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000901276,Incheon Ongjin Offshore wind farm,offshore_wind,256,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2026-06-30, M-AUD-A26-1)",not found,not found,not found
+G100000901298,Yeomsan Offshore wind farm,offshore_wind,38,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901299,Jeonbuk Gochang Offshore wind farm,offshore_wind,76,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2023-12-20, M-AUD-A23-3)",not found,not found,not found
+G100000901482,Shinan Eoul Offshore wind farm,offshore_wind,99,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000901484,Sinan Daegwang wind farm,offshore_wind,400,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000901695,Cheinsaeoui Offshore wind farm,offshore_wind,99,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920841,Ansan Pungdo Offshore wind farm,offshore_wind,200,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920842,Bamsilsan wind farm,onshore_wind,90,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920843,Bobae Jindo Offshore wind farm,offshore_wind,690,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920844,Bonghwa Omisan wind farm,onshore_wind,60.2,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024, DISC:datagokr_kospo_renewable_facilities:오미산풍력:cod)"
+G100000920845,Bonghwa wind farm,onshore_wind,45,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920846,Cheongsong Bunam wind farm,onshore_wind,42,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920847,Cheongsong Myeonbongsan Wind Power Plant,onshore_wind,42,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000920848,Chuncheon Noratjae wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920852,G8 offshore wind farm [phase 1],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920853,G8 offshore wind farm [phase 2],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920854,G8 offshore wind farm [phase 3],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920855,Gampo Find Green wind farm,onshore_wind,50,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920856,Gangneung Anin wind farm,onshore_wind,40,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920857,Gangneung Sanseongwoori wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920858,Gangneung (Dongkuk S&C) wind farm,onshore_wind,84,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920859,Gangwon Goseong wind farm,onshore_wind,333,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920860,Geoje wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920861,Geomundo Offshore wind farm,offshore_wind,504,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920862,Geumseongsan wind power plant,onshore_wind,51.7,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2023, DISC:datagokr_kospo_renewable_facilities:금성산풍력:cod)"
+G100000920863,Gijang Offshore wind farm,offshore_wind,200,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920864,Gogunsan wind farm,onshore_wind,90,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920865,Goheung Sisan Offshore wind farm,offshore_wind,352,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920866,Goheung wind farm,onshore_wind,54,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920867,Gokseong Cheonji Energy wind farm,onshore_wind,60,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920868,Gokseong Green wind farm,onshore_wind,42,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920869,Goseong Hail wind farm,onshore_wind,33,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920871,Gullupdo Offshore wind farm,offshore_wind,255,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920872,Gunghang Offshore wind farm,offshore_wind,240,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920873,Gunwi wind farm,onshore_wind,75,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920875,Haegi Cheongsapo Offshore wind farm,offshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920876,Haenam Biryongsan wind farm,onshore_wind,32,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920878,Haenam Naesari wind farm,onshore_wind,84,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920879,Haeuli Floating Offshore Wind Power [phase 1],offshore_wind,495,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920880,Haeuli Floating Offshore Wind Power [phase 2],offshore_wind,495,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2026-06-30, M-AUD-A26-3)",not found,not found,not found
+G100000920881,Haeuli Floating Offshore Wind Power [phase 3],offshore_wind,510,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920882,Hongcheon Wayari Onshore wind farm,onshore_wind,38,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920883,Incheon offshore wind farm [phase 1],offshore_wind,800,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920884,Jaeun Resident wind farm,onshore_wind,29,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000920885,Jeju Demo wind farm,offshore_wind,100,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920886,Jeju Eum Wind Power Generation Project,onshore_wind,21,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:어음00:cod)"
+G100000920887,Jeogu wind farm,onshore_wind,36,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920888,Jeollanam-do Sinan Offshore wind farm,offshore_wind,300,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920889,Jeongseon Baekjeon 2 wind farm,onshore_wind,39,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920890,Jeongseon Baekjeon wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920891,Jeongseon Beolmunjae wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920892,Jeongseon Gasan wind farm,onshore_wind,36,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000920893,Jeonnam (SK E&C) wind farm [phase 2],offshore_wind,399,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920894,Jeonnam (SK E&C) wind farm [phase 3],offshore_wind,399,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920895,Jindo Gasado Offshore wind farm,offshore_wind,296,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920896,Jwasari Offshore wind farm,offshore_wind,360,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000920897,Maenggoldo Offshore wind farm [phase 1],offshore_wind,300,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920898,Maenggoldo Offshore wind farm [phase 2],offshore_wind,300,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920899,Maewolhae Offshore wind farm,offshore_wind,96,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920901,Munmubaram wind farm [phase 1],offshore_wind,375,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920905,Naehyun wind farm,onshore_wind,71.4,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920906,Nambu wind farm,onshore_wind,85,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920907,Namhae Mangunsan wind farm,onshore_wind,36,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920908,Yeongyang 2nd wind power generation,onshore_wind,42,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000920910,Okdong wind farm,onshore_wind,53,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920911,Ongjin offshore wind farm,offshore_wind,800,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920912,Pohang Cheongheung wind power generation project,onshore_wind,70,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920913,Pohang Homigot wind farm,onshore_wind,66,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920914,Punggok wind farm,onshore_wind,99,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920915,Pyeongchang Bongpyeong wind farm,onshore_wind,87,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920916,Pyeongchang Geomun wind farm,onshore_wind,40,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920917,Pyeongchang Soksa wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920918,Saemangeum Offshore Wind Power Plant,offshore_wind,99,discovered,tracker_reports_cancelled,not found,not found,not found,not found,not found,not found
+G100000920919,Samcheok Cheonbong wind farm,onshore_wind,139,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920920,Samcheok Dogye wind farm,onshore_wind,50,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920921,Samcheok Gawind wind farm,onshore_wind,50.4,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920922,Samcheok Naebongsan wind farm,onshore_wind,30.4,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920923,Samcheok Nogok wind farm,onshore_wind,84,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920924,Samcheok wind farm,onshore_wind,201,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920925,Sancheong Duncheolsan wind farm,onshore_wind,37,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920927,Sinaneo offshore wind farm,offshore_wind,99,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920928,Sinanjangbyeongdo wind farm,onshore_wind,34,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920929,Southeast Coast Float Offshore wind farm,offshore_wind,136,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920931,Taebaek Geumdae Eco wind farm,onshore_wind,111,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920932,Taebaek Hanbaek wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920933,Uiseong wind power generation project,onshore_wind,78,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920935,Firefly (Bandibuli) floating offshore wind farm,offshore_wind,750,discovered,tracker_stage_2,not found,not found,"contradicted (2026-01-08, M-FF-1)",not found,not found,not found
+G100000920936,Ulsan floating Offshore wind farm,offshore_wind,1500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920937,Ulsan Offshore Floating wind farm [phase 1],offshore_wind,375,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920938,Ulsan Offshore Floating wind farm [phase 2],offshore_wind,750,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920941,Wandogeumil Offshore wind farm [phase 1],offshore_wind,200,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2023-12-20, M-AUD-A23-1)",not found,not found,not found
+G100000920942,Wandogeumil Offshore wind farm [phase 2],offshore_wind,400,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2023-12-20, M-AUD-A23-2)",not found,not found,not found
+G100000920943,Yanggu Green wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920944,Yangyang Energy Plan wind farm,onshore_wind,60,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920945,Yeongcheon wind farm,onshore_wind,37.2,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920946,Yeongdeok Dongdaesan wind farm,onshore_wind,27,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920947,Yeongdeok Ganggu wind farm,onshore_wind,45,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920948,Yeongdeok Namjeong wind farm,onshore_wind,56,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920949,Yeongdeok No. 1 wind farm,onshore_wind,77,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000920950,Yeongdeok No. 2 wind farm,onshore_wind,93.2,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920951,Yeonggwang Chilsan Offshore wind farm,offshore_wind,160,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920952,Yeonggwang Duwoori Offshore wind farm,offshore_wind,50,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920953,Yeonggwang Nakwol offshore wind power generation project,offshore_wind,359.1,milestone_verified,stage_5_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2023-12, M-AUD-NW-5)",not found,"evidenced (construction_start 2026-07-15, M-NW-1)",not found
+G100000920954,Yeonggwang Offshore floating wind farm,offshore_wind,1200,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920955,Yeonggwang Yawol Offshore wind farm,offshore_wind,104,existence_verified,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2024-12-19, M-A24-4)",not found,not found,not found
+G100000920956,Yeongil Wind Power Plant,onshore_wind,53,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920957,Yeongwol Guryong wind farm,onshore_wind,60,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920958,Yeongwol Samdongsan wind farm,onshore_wind,30.4,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920959,Yeongwol wind farm,onshore_wind,46,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000920962,Yeosu Geum Odo Offshore wind farm,offshore_wind,152,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2026-06-30, M-A26-1)",not found,not found,not found
+G100000920963,Yeosu Gwangpyeong offshore wind power generation project,offshore_wind,809,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920964,Yeosu Samsan Offshore wind farm,offshore_wind,216,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000920966,Yokjido (Gyeongnam Technopark) wind farm [phase 1 (Demonstration)],offshore_wind,100,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000920967,Yongyumuuijawol Offshore wind farm,offshore_wind,320,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927442,Abalone offshore wind farm,offshore_wind,1500,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927445,Admiral Lee Offshore wind farm,offshore_wind,1500,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927454,Ariul offshore wind farm,offshore_wind,100,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927477,Bonghwa Uguchi-ri wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927481,Buan - GCR offshore wind farm,offshore_wind,180,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100000927515,Chujin Offshore wind farm [phase 1],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927516,Chujin Offshore wind farm [phase 2],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927517,Chujin Offshore wind farm [phase 3],offshore_wind,500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927519,Chungju offshore wind farm,offshore_wind,1500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927546,Gimcheon wind farm,onshore_wind,26,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100000927547,GCR offshore wind farm,offshore_wind,700,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100000927548,Gochang offshore wind farm [phase 1],offshore_wind,220,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927549,Gochang offshore wind farm [phase 2],offshore_wind,300,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927562,Haeje wind farm,onshore_wind,22,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927565,Hanbando offshore wind farm,offshore_wind,1125,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927571,Hexicon Pohang offshore wind farm,offshore_wind,800,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927577,Hongcheon Yuljeon wind farm,onshore_wind,68.2,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927582,Hupung offshore wind project,offshore_wind,1500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927595,Incheon Ocean Winds offshore wind farm,offshore_wind,1200,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927598,Jeongseon Sindong wind farm,onshore_wind,23,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927599,Jeongseonnamsa wind farm,onshore_wind,20,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927630,Mallison Wind wind farm,onshore_wind,84,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927683,Pohang Bihak wind farm,onshore_wind,90,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927690,Rising Sun Floating wind farm,offshore_wind,1500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927696,Samcheok Cheolma wind farm,onshore_wind,72,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927697,Samcheok Gapoong wind farm,onshore_wind,50,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927698,Samcheok Geundeok wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927699,Samcheok Hanmaeum Onshore wind farm,onshore_wind,26.4,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927700,Samcheok Maemakjae wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927701,Samcheok Pyeongsan wind farm,onshore_wind,20,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927702,Samcheok Sanyang wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927712,Sinan - UTOP offshore wind farm,offshore_wind,400,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100000927713,Sinan Imja offshore wind farm,offshore_wind,200,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927716,South Yokjido offshore wind farm,offshore_wind,300,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927720,Taebaek Geumbong wind farm [phase 1],onshore_wind,28,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+G100000927739,Uljin Gilgok wind farm,onshore_wind,61,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927748,Wando Offshore wind farm,offshore_wind,1800,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927750,Western Wind Offshore wind farm,offshore_wind,1500,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927754,Yangyang Wind Power Plant [phase 1],onshore_wind,46.2,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100000927755,Yeongdeok Mundeungsan Mountain wind farm,onshore_wind,45,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927756,Yeongdeok Yeonghae wind farm,onshore_wind,18,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927758,Yeongwol Jeopsan wind farm,onshore_wind,36,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927759,Yeosu Dado Offshore wind farm [phase 1],offshore_wind,256,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927760,Yeosu Dado Offshore wind farm [phase 2],offshore_wind,376,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927761,Yeosu Dado Offshore wind farm [phase 3],offshore_wind,640,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100000927762,Yokjido offshore wind farm [phase 2],offshore_wind,300,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100000927763,Yokjido offshore wind farm [phase 3],offshore_wind,350,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100001022917,Yeosu Mundo Offshore wind farm,offshore_wind,400,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001022918,Yeosu Mundo 2 Offshore wind farm,offshore_wind,440,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001022919,Oebyeongdo Offshore wind farm,offshore_wind,517.1,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001022920,Goseong Ganseong wind farm,onshore_wind,21,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001022921,Inje Myeongdangsan wind farm,onshore_wind,31.5,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001022922,Pohang Eco Land wind farm,onshore_wind,96.6,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001022923,Goheung Donggang wind farm,onshore_wind,52,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001023024,Goheung Donggwang offshore wind farm,wind_unknown,400,discovered,tracker_reports_shelved,not found,not found,not found,not found,not found,not found
+G100001023027,Goheung Yeompo offshore wind farm,offshore_wind,96,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001023082,Goheung Hamil Solar Power Plant,solar_utility,98,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001023084,Green Tech City solar farm [phase 1],solar_utility,33,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001023085,Green Tech City solar farm [phase 2],solar_utility,33,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001054923,Munmubaram wind farm [phase 3],offshore_wind,375,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055142,Incheon offshore wind farm [phase 2],offshore_wind,800,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055157,Munmubaram wind farm [phase 2],offshore_wind,375,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055347,Sinan-gun wind project [phase 1],offshore_wind,420,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055348,Sinan-gun wind project [phase 2],offshore_wind,990,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055349,Sinan-gun wind project [phase 3],offshore_wind,1800,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055350,Hajang 5 wind farm,onshore_wind,13.5,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100001055352,Yokjido offshore wind farm [phase 1],offshore_wind,384,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055353,Imha Dam solar farm,solar_utility,47,discovered,tracker_stage_6,not found,not found,not found,not found,not found,not found
+G100001055393,Gangneung wind farm,onshore_wind,40,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055419,Saenaiho floating solar farm,solar_utility,80,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055422,Jindo-gun Sopo-ri solar farm [phase 1],solar_utility,68,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055423,Jindo-gun Sopo-ri solar farm [phase 2],solar_utility,32,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055427,Dongjin wind farm,onshore_wind,31,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055428,Gyeongju Dasan wind farm,onshore_wind,21,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055534,Seohae offshore wind farm,offshore_wind,495,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055539,Neulsaem Ui offshore wind farm,offshore_wind,510,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055541,Hanee Baram wind farm,wind_unknown,2000,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055596,Yeonggwang Hanbit offshore wind farm,offshore_wind,344,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2026-06-30, M-A26-3)",not found,not found,not found
+G100001055598,Yeonggwang Gaki offshore wind farm,offshore_wind,400,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055599,Goheung Tanggeonyeo offshore wind farm,offshore_wind,160,discovered,tracker_stage_2,not found,not found,not found,not found,not found,not found
+G100001055639,Haesong offshore wind farm [phase 1],offshore_wind,504,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055642,Haesong offshore wind farm [phase 3],offshore_wind,504,discovered,stage_3_evidenced,not found,not found,"evidenced [secondary_only] (auction_award 2026-06-30, M-AUD-A26-2)",not found,not found,not found
+G100001055652,Yeonggwang Chilhae offshore wind farm [phase 1],offshore_wind,510,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055653,Yeonggwang Chilhae offshore wind farm [phase 2],offshore_wind,510,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+G100001055656,Shinan Hugwang offshore wind farm,offshore_wind,323,discovered,tracker_stage_5,not found,not found,not found,not found,not found,not found
+G100001055663,West Sea offshore wind farm,offshore_wind,495,discovered,tracker_stage_1,not found,not found,not found,not found,not found,not found
+GENCO:datagokr_ewp_renewables:row102,부산신호태양광,solar_utility,20,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2013-03, datagokr_ewp_renewables:row102:cod)"
+GENCO:datagokr_ewp_renewables:row112,태백가덕산풍력 1단계,onshore_wind,43.2,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2020-11, datagokr_ewp_renewables:row112:cod)"
+GENCO:datagokr_ewp_renewables:row113,태백가덕산풍력 2단계,onshore_wind,21,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2022-12, datagokr_ewp_renewables:row113:cod)"
+GENCO:datagokr_jejuenergy_plants:row1,동복북촌풍력발전단지,onshore_wind,30,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:동북ㅇㅇ:cod)"
+GENCO:datagokr_jejuenergy_plants:row2,가시리풍력발전단지,onshore_wind,15,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:가시ㅇㅇ:cod)"
+GENCO:datagokr_koen_renewables:row32,영흥#1,onshore_wind,22,existence_verified,unknown_since_2022-12-31,not found,not found,not found,not found,not found,not found
+GENCO:datagokr_komipo_renewables:row55,에너지코(군산어은리태양광),solar_utility,30,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+GENCO:datagokr_komipo_renewables:row67,양산 염수봉 육상풍력,onshore_wind,15.6,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+GENCO:datagokr_komipo_renewables:row68,영덕 해파랑 풍력,onshore_wind,16.68,existence_verified,unknown_since_2025-08-30,not found,not found,not found,not found,not found,not found
+NEW:jangheung_wind,장흥풍력,onshore_wind,18,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2021-09, DISC:datagokr_kowepo_renewables:장흥풍력:cod)"
+NEW:jeju_gimnyeong_11mw,김녕○○,onshore_wind,11,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:김녕ㅇㅇ:cod)"
+NEW:jeju_sumang_25mw,수망○○,onshore_wind,25.2,cod_documented,operational_verified,not found,not found,not found,not found,not found,"evidenced (cod 2024-12-31, DISC:datagokr_jeju_wind_status:수망ㅇㅇ:cod)"
+NEW:namjeong_floating_solar,남정수상태양광,solar_utility,25,existence_verified,unknown_since_2019-09-30,not found,not found,not found,not found,not found,not found
+NEW:suncheon_barangsan_wind,순천바랑산풍력,onshore_wind,60,existence_verified,unknown_since_2019-09-30,not found,not found,not found,not found,not found,not found
+NEW:wando_sinji_wind,완도신지풍력,onshore_wind,17.325,existence_verified,unknown_since_2019-09-30,not found,not found,not found,not found,not found,not found

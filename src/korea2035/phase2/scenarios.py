@@ -95,6 +95,8 @@ def assign(p2: dict[str, Any], projects: pd.DataFrame, milestones: pd.DataFrame,
                     year = ay + int(lt.get(LEAD[scen], lt.get("central", 0)))
                     cod_basis = "scenario_lead_time_assumption"
                     flags.append(f"lead_time_from_{anchor_m or 'none'}")
+                if r.get("scenario_flag"):
+                    flags.append(str(r["scenario_flag"]))
                 if year < y0:
                     flags.append(f"overdue_target_{year}_reset_to_{y0}")
                     year = y0

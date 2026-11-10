@@ -1,0 +1,2 @@
+benchmark,national_wind_mw_2025,national_wind_complexes_2025,db_confirmed_operational_wind_mw_ge_10mw,db_confirmed_operational_wind_records,irena_2025_wind_mw,note
+"KOSPO national wind statistics, end-2025 (all sizes)",2445.515,129,1817.38,53,2450.63,named DB covers >= 10 MW wind only; complexes below 10 MW are outside scope

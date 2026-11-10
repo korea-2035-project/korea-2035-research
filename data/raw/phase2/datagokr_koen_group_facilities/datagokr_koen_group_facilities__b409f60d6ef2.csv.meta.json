@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15043278/fileData.do",
+  "dataset_name": "한국남동발전㈜_발전그룹사 신재생 에너지 설비_현황_20190930",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:42+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_koen_group_facilities.csv",
+  "archived_filename": "datagokr_koen_group_facilities__b409f60d6ef2.csv",
+  "sha256": "b409f60d6ef2df7697e0d86129aece210becdc2bf0b694877ab6cd94f2ffac94",
+  "bytes": 6092
+}

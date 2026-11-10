@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=200954",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:04:56+00:00",
+  "original_filename": "press_energydaily_20260630_awards.html",
+  "archived_filename": "press_energydaily_20260630_awards__32bd93405f0b.html",
+  "sha256": "32bd93405f0b4aead0274bc19311c7738d2905fdf03dbd1d7c8539936a821499",
+  "bytes": 120404
+}

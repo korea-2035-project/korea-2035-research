@@ -86,6 +86,9 @@ def run_checks(cfg, p2, out: dict[str, Any]) -> list[Check]:
                 or pv.sha256_file(cfg["root"] / r["local_path"]) != r["sha256"]]
     ch.append(_c("phase2_raw_hashes", not bad_hash, f"{len(out['register'])} originals; mismatches: {bad_hash or 'none'}"))
     ch.append(phase1_unchanged(cfg))
+    if "audit" in out:
+        from . import audit as _audit
+        ch.extend(_audit.checks(cfg, p2, out))
     dep = out["dependencies"]
     outst = dep[dep["status"] != "received"]
     ch.append(Check("manual_dependencies", "warn" if len(outst) else "pass",

@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15034039/fileData.do",
+  "dataset_name": "경상북도 경주시_신재생에너지(전기사업)발전 허가 현황_20260916",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:01:12+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_gyeongju_licences.csv",
+  "archived_filename": "datagokr_gyeongju_licences__a0293b67956e.csv",
+  "sha256": "a0293b67956e2dad68a5230f48bd6a526c7ab201b83161fa525f074f6585f607",
+  "bytes": 210353
+}

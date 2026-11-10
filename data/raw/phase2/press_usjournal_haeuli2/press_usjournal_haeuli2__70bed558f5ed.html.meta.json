@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "HTTP GET of listed source URL",
+  "url": "https://www.usjournal.kr/news/newsview.php?ncode=1065614656546677",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "http_last_modified": null,
+  "http_etag": null,
+  "retrieved_at_utc": "2026-11-09T21:04:58+00:00",
+  "original_filename": "press_usjournal_haeuli2.html",
+  "archived_filename": "press_usjournal_haeuli2__70bed558f5ed.html",
+  "sha256": "70bed558f5ed84e7c5557d6ea2660e4b8a4e3ebbc704337acafd635641e0a159",
+  "bytes": 67989
+}

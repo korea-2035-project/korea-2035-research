@@ -1,0 +1,13 @@
+{
+  "retrieval_method": "data.go.kr public file download (no login; check-limit honoured)",
+  "url": "https://www.data.go.kr/data/15033855/fileData.do",
+  "dataset_name": "한국남부발전(주)_신재생사업 개발계획정보_20260906",
+  "reference_date": "",
+  "retrieved_at_utc": "2026-11-09T21:00:17+00:00",
+  "http_status": 200,
+  "encoding_detected": "cp949",
+  "original_filename": "datagokr_kospo_development_plan.csv",
+  "archived_filename": "datagokr_kospo_development_plan__399c2a353f2f.csv",
+  "sha256": "399c2a353f2f04172330fb8a6f55933e224de94fb86138d36cb7f197fbced06a",
+  "bytes": 821
+}

@@ -1,0 +1,170 @@
+project_key,project_name,tech,eligible_mw,window_start,commissioned_mw,commissioning_years,delivery_verification,cod_basis,weak_delivery_evidence,generation_2035_twh_recomputed
+G100000901080,Southwest Offshore wind farm [phase 3],offshore,2000,2028,2000,2028:2000,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,5.256
+G100000927442,Abalone offshore wind farm,offshore,1500,2028,1500,2028:1500,permitting and grid approvals documented,scenario_lead_time_assumption,True,3.942
+G100000927445,Admiral Lee Offshore wind farm,offshore,1500,2030,1500,2030:1500,permitting and grid approvals documented,scenario_lead_time_assumption,True,3.942
+G100000927565,Hanbando offshore wind farm,offshore,1125,2030,1125,2030:1125,permitting and grid approvals documented,scenario_lead_time_assumption,True,2.9565
+G100000901076,Boryeong wind farm,offshore,1000,2028,1000,2028:1000,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,2.628
+G100000920963,Yeosu Gwangpyeong offshore wind power generation project,offshore,809,2029,809,2029:809,no sufficiently verified delivery milestones,tracker_target_year,True,2.12605
+G100000920883,Incheon offshore wind farm [phase 1],offshore,800,2030,800,2030:800,early-stage development only,tracker_target_year,True,2.1024
+G100000927571,Hexicon Pohang offshore wind farm,offshore,800,2028,800,2028:800,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,2.1024
+G100001055142,Incheon offshore wind farm [phase 2],offshore,800,2028,800,2028:800,early-stage development only,scenario_lead_time_assumption,True,2.1024
+G100000920938,Ulsan Offshore Floating wind farm [phase 2],offshore,750,2033,750,2033:750,no sufficiently verified delivery milestones,tracker_target_year,True,1.971
+G100000920843,Bobae Jindo Offshore wind farm,offshore,690,2031,690,2031:690,no sufficiently verified delivery milestones,tracker_target_year,True,1.81332
+G100000927761,Yeosu Dado Offshore wind farm [phase 3],offshore,640,2031,640,2031:640,no sufficiently verified delivery milestones,tracker_target_year,True,1.68192
+G100001022919,Oebyeongdo Offshore wind farm,offshore,517.1,2031,517.1,2031:517,no sufficiently verified delivery milestones,tracker_target_year,True,1.35868
+G100000901116,Donghae White Heron wind farm [phase 3],offshore,510,2028,510,2028:510,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.34028
+G100000920881,Haeuli Floating Offshore Wind Power [phase 3],offshore,510,2028,510,2028:510,early-stage development only,tracker_target_year,True,1.34028
+G100000900973,Taean wind farm,offshore,504,2029,504,2029:504,auction/offtake documented,tracker_target_year,True,1.32451
+G100000920861,Geomundo Offshore wind farm,offshore,504,2031,504,2031:504,early-stage development only,tracker_target_year,True,1.32451
+G100001055642,Haesong offshore wind farm [phase 3],offshore,504,2029,504,2029:504,auction/offtake documented,scenario_lead_time_assumption,True,1.32451
+G100000901114,Donghae White Heron wind farm [phase 1],offshore,495,2028,495,2028:495,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.30086
+G100000901115,Donghae White Heron wind farm [phase 2],offshore,495,2028,495,2028:495,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.30086
+G100000920879,Haeuli Floating Offshore Wind Power [phase 1],offshore,495,2029,495,2029:495,early-stage development only,tracker_target_year,True,1.30086
+G100000920880,Haeuli Floating Offshore Wind Power [phase 2],offshore,495,2028,495,2028:495,auction/offtake documented,tracker_target_year,True,1.30086
+G100000901134,Donghae KF wind farm [phase 3],offshore,450,2028,450,2028:450,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.1826
+G100000901078,Mundo Offshore wind farm [phase 2],offshore,440,2031,440,2031:440,no sufficiently verified delivery milestones,tracker_target_year,True,1.15632
+G100001022918,Yeosu Mundo 2 Offshore wind farm,offshore,440,2031,440,2031:440,no sufficiently verified delivery milestones,tracker_target_year,True,1.15632
+G100000901065,Sinan (KEPCO) wind farm [phase 1],offshore,408,2028,408,2028:408,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.07222
+G100000901063,Wando Kolon Global wind farm,offshore,400,2028,400,2028:400,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.0512
+G100000901077,Mundo Offshore wind farm [phase 1],offshore,400,2031,400,2031:400,no sufficiently verified delivery milestones,tracker_target_year,True,1.0512
+G100000901079,Southwest Offshore wind farm [phase 2],offshore,400,2031,400,2031:400,auction/offtake documented,tracker_target_year,True,1.0512
+G100000901132,Donghae KF wind farm [phase 1],offshore,400,2028,400,2028:400,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.0512
+G100000901133,Donghae KF wind farm [phase 2],offshore,400,2028,400,2028:400,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.0512
+G100000920942,Wandogeumil Offshore wind farm [phase 2],offshore,400,2026,400,2026:400,auction/offtake documented,tracker_target_year,True,1.0512
+G100001022917,Yeosu Mundo Offshore wind farm,offshore,400,2031,400,2031:400,no sufficiently verified delivery milestones,tracker_target_year,True,1.0512
+G100001055598,Yeonggwang Gaki offshore wind farm,offshore,400,2033,400,2033:400,no sufficiently verified delivery milestones,tracker_target_year,True,1.0512
+G100000920893,Jeonnam (SK E&C) wind farm [phase 2],offshore,399,2028,399,2028:399,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.04857
+G100000920894,Jeonnam (SK E&C) wind farm [phase 3],offshore,399,2028,399,2028:399,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,1.04857
+G100000927760,Yeosu Dado Offshore wind farm [phase 2],offshore,376,2031,376,2031:376,no sufficiently verified delivery milestones,tracker_target_year,True,0.988128
+G100000920901,Munmubaram wind farm [phase 1],offshore,375,2030,375,2030:375,no sufficiently verified delivery milestones,tracker_target_year,True,0.9855
+G100000920937,Ulsan Offshore Floating wind farm [phase 1],offshore,375,2031,375,2031:375,no sufficiently verified delivery milestones,tracker_target_year,True,0.9855
+G100001054923,Munmubaram wind farm [phase 3],offshore,375,2030,375,2030:375,no sufficiently verified delivery milestones,tracker_target_year,True,0.9855
+G100000920896,Jwasari Offshore wind farm,offshore,360,2031,360,2031:360,no sufficiently verified delivery milestones,tracker_target_year,True,0.94608
+G100000920865,Goheung Sisan Offshore wind farm,offshore,352,2031,352,2031:352,no sufficiently verified delivery milestones,tracker_target_year,True,0.925056
+G100001055596,Yeonggwang Hanbit offshore wind farm,offshore,344,2029,344,2029:344,auction/offtake documented,tracker_target_year,True,0.904032
+G100001055656,Shinan Hugwang offshore wind farm,offshore,323,2030,323,2030:323,permitting and grid approvals documented,scenario_lead_time_assumption,True,0.848844
+G100000901023,Yeosu Samsan wind farm [phase 1],offshore,320,2028,320,2028:320,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.84096
+G100000920967,Yongyumuuijawol Offshore wind farm,offshore,320,2028,320,2028:320,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.84096
+G100000900976,Anma-Do Offshore wind farm [phase 2],offshore,306,2029,306,2029:306,auction/offtake documented,tracker_target_year,True,0.804168
+G100000801507,Saemangeum Floating solar farm [phase 1],solar,300,2028,300,2029:300,no sufficiently verified delivery milestones,tracker_target_year,True,0.394748
+G100000920888,Jeollanam-do Sinan Offshore wind farm,offshore,300,2028,300,2028:300,no sufficiently verified delivery milestones,tracker_target_year,True,0.7884
+G100000920897,Maenggoldo Offshore wind farm [phase 1],offshore,300,2026,300,2026:300,early-stage development only,tracker_target_year,True,0.7884
+G100000920898,Maenggoldo Offshore wind farm [phase 2],offshore,300,2026,300,2026:300,early-stage development only,tracker_target_year,True,0.7884
+G100000901276,Incheon Ongjin Offshore wind farm,offshore,256,2029,256,2029:256,auction/offtake documented,scenario_lead_time_assumption,True,0.672768
+G100000927759,Yeosu Dado Offshore wind farm [phase 1],offshore,256,2031,256,2031:256,no sufficiently verified delivery milestones,tracker_target_year,True,0.672768
+G100000920871,Gullupdo Offshore wind farm,offshore,255,2030,255,2030:255,no sufficiently verified delivery milestones,tracker_target_year,True,0.67014
+G100000920872,Gunghang Offshore wind farm,offshore,240,2028,240,2028:240,no sufficiently verified delivery milestones,tracker_target_year,True,0.63072
+G100000900975,Anma-Do Offshore wind farm [phase 1],offshore,226,2029,226,2029:226,auction/offtake documented,tracker_target_year,True,0.593928
+G100000920964,Yeosu Samsan Offshore wind farm,offshore,216,2027,216,2027:216,no sufficiently verified delivery milestones,tracker_target_year,True,0.567648
+G100000901040,Donghae 1 wind farm,offshore,200,2030,200,2030:200,early-stage development only,tracker_target_year,True,0.5256
+G100000920841,Ansan Pungdo Offshore wind farm,offshore,200,2028,200,2028:200,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.5256
+G100000920941,Wandogeumil Offshore wind farm [phase 1],offshore,200,2026,200,2026:200,auction/offtake documented,tracker_target_year,True,0.5256
+G100000920951,Yeonggwang Chilsan Offshore wind farm,offshore,160,2028,160,2028:160,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.42048
+G100001055599,Goheung Tanggeonyeo offshore wind farm,offshore,160,2034,160,2034:160,no sufficiently verified delivery milestones,tracker_target_year,True,0.42048
+G100000920962,Yeosu Geum Odo Offshore wind farm,offshore,152,2030,152,2030:152,auction/offtake documented,evidence_target_year,True,0.399456
+G100000920929,Southeast Coast Float Offshore wind farm,offshore,136,2029,136,2029:136,no sufficiently verified delivery milestones,tracker_target_year,True,0.357408
+G100000811018,GS Dangjin solar farm [phase 1],solar,120,2026,120,2029:120,early-stage development only,tracker_target_year,True,0.157899
+G100000920931,Taebaek Geumdae Eco wind farm,onshore,111,2027,111,2031:111,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.206903
+G100000900970,Handong Pyongdae Offshore wind farm,offshore,105,2028,105,2028:105,auction/offtake documented,tracker_target_year,True,0.27594
+G100000901025,Yeongwang Yawol wind farm [phase 1],offshore,104,2028,104,2028:104,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.273312
+G100000920955,Yeonggwang Yawol Offshore wind farm,offshore,104,2029,104,2029:104,auction/offtake documented,evidence_target_year,True,0.273312
+G100000811023,Jeungdo Light and Solar power project,solar,100,2026,100,2028:100,no sufficiently verified delivery milestones,tracker_target_year,True,0.131583
+G100000811031,Sumang Solar Power Plant,solar,100,2026,100,2028:100,no sufficiently verified delivery milestones,tracker_target_year,True,0.131583
+G100000901104,Eouido wind farm,offshore,99,2027,99,2027:99,no sufficiently verified delivery milestones,tracker_target_year,True,0.260172
+G100000901482,Shinan Eoul Offshore wind farm,offshore,99,2028,99,2028:99,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.260172
+G100000920927,Sinaneo offshore wind farm,offshore,99,2027,99,2027:99,no sufficiently verified delivery milestones,tracker_target_year,True,0.260172
+G100001023082,Goheung Hamil Solar Power Plant,solar,98,2031,98,2033:98,no sufficiently verified delivery milestones,tracker_target_year,True,0.128951
+G100001022922,Pohang Eco Land wind farm,onshore,96.6,2027,96.6,2034:97,no sufficiently verified delivery milestones,tracker_target_year,True,0.180807
+G100000901019,Dadaepo wind farm,offshore,96,2028,96,2028:96,auction/offtake documented,tracker_target_year,True,0.252288
+G100000901053,Haenam Maewol Offshore wind farm,offshore,96,2028,96,2028:96,no sufficiently verified delivery milestones,tracker_target_year,True,0.252288
+G100000920899,Maewolhae Offshore wind farm,offshore,96,2028,96,2028:96,no sufficiently verified delivery milestones,tracker_target_year,True,0.252288
+G100000920950,Yeongdeok No. 2 wind farm,onshore,93.2,2030,93.2,2032:93,no sufficiently verified delivery milestones,tracker_target_year,True,0.173351
+G100000834880,Shindasan Energy solar farm,solar,90,2028,90,2033:90,no sufficiently verified delivery milestones,tracker_target_year,True,0.118424
+G100000834892,Yeonggwang Green Solar Power Plant,solar,90,2026,90,2033:90,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.118424
+G100000920864,Gogunsan wind farm,onshore,90,2027,90,2029:82;2034:8,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.167759
+G100000927683,Pohang Bihak wind farm,onshore,90,2029,90,2033:90,no sufficiently verified delivery milestones,tracker_target_year,True,0.167759
+G100000901017,Aphae wind farm [phase 1],offshore,84,2028,84,2028:84,auction/offtake documented,tracker_target_year,True,0.220752
+G100000920923,Samcheok Nogok wind farm,onshore,84,2027,84,2029:84,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.156575
+G100000920933,Uiseong wind power generation project,onshore,78,2027,78,2032:78,no sufficiently verified delivery milestones,tracker_target_year,True,0.145391
+G100000920949,Yeongdeok No. 1 wind farm,onshore,77,2027,77,2027:77,no sufficiently verified delivery milestones,tracker_target_year,True,0.143527
+G100000901299,Jeonbuk Gochang Offshore wind farm,offshore,76,2028,76,2028:76,auction/offtake documented,tracker_target_year,True,0.199728
+G100000927696,Samcheok Cheolma wind farm,onshore,72,2029,72,2029:3;2031:69,no sufficiently verified delivery milestones,tracker_target_year,True,0.134207
+G100000920912,Pohang Cheongheung wind power generation project,onshore,70,2027,70,2035:70,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0652396
+G100001055422,Jindo-gun Sopo-ri solar farm [phase 1],solar,68,2033,68,2033:68,no sufficiently verified delivery milestones,tracker_target_year,True,0.0894761
+G100000834888,Taean Hatdeolwon solar farm,solar,60,2026,60,2026:60,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0789495
+G100000920957,Yeongwol Guryong wind farm,onshore,60,2028,60,2029:60,no sufficiently verified delivery milestones,tracker_target_year,True,0.111839
+G100000920948,Yeongdeok Namjeong wind farm,onshore,56,2027,56,2033:56,no sufficiently verified delivery milestones,tracker_target_year,True,0.104383
+G100000920866,Goheung wind farm,onshore,54,2027,54,2033:54,no sufficiently verified delivery milestones,tracker_target_year,True,0.100655
+G100000801059,Dangjin Yeomhae Farmland solar farm [phase 1],solar,50,2026,50,2035:50,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0328956
+G100000811019,GS Dangjin solar farm [phase 2],solar,50,2026,50,2030:50,no sufficiently verified delivery milestones,tracker_target_year,True,0.0657913
+G100000920920,Samcheok Dogye wind farm,onshore,50,2027,50,2034:50,no sufficiently verified delivery milestones,tracker_target_year,True,0.0931994
+G100000920952,Yeonggwang Duwoori Offshore wind farm,offshore,50,2028,50,2028:50,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.1314
+G100000920959,Yeongwol wind farm,onshore,46,2027,46,2035:46,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0428717
+G100000920845,Bonghwa wind farm,onshore,45,2027,45,2030:45,no sufficiently verified delivery milestones,tracker_target_year,True,0.0838795
+G100000927755,Yeongdeok Mundeungsan Mountain wind farm,onshore,45,2029,45,2035:45,no sufficiently verified delivery milestones,tracker_target_year,True,0.0419397
+G100000920847,Cheongsong Myeonbongsan Wind Power Plant,onshore,42,2026,42,2035:42,no sufficiently verified delivery milestones,tracker_target_year,True,0.0391438
+G100000901045,Cheongsapo wind farm,offshore,40,2028,40,2028:40,no sufficiently verified delivery milestones,tracker_target_year,True,0.10512
+G100000920875,Haegi Cheongsapo Offshore wind farm,offshore,40,2028,40,2028:40,no sufficiently verified delivery milestones,tracker_target_year,True,0.10512
+G100000920891,Jeongseon Beolmunjae wind farm,onshore,40,2027,40,2027:40,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0745595
+G100000920932,Taebaek Hanbaek wind farm,onshore,40,2027,40,2031:40,no sufficiently verified delivery milestones,tracker_target_year,True,0.0745595
+G100000927477,Bonghwa Uguchi-ri wind farm,onshore,40,2027,40,2027:36;2034:4,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0745595
+G100000927698,Samcheok Geundeok wind farm,onshore,40,2027,40,2032:40,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0745595
+G100000927700,Samcheok Maemakjae wind farm,onshore,40,2027,40,2027:40,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0745595
+G100000927702,Samcheok Sanyang wind farm,onshore,40,2027,40,2032:19;2034:21,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0745595
+G100000920882,Hongcheon Wayari Onshore wind farm,onshore,38,2026,38,2026:38,no sufficiently verified delivery milestones,tracker_target_year,True,0.0708316
+G100000920945,Yeongcheon wind farm,onshore,37.2,2027,37.2,2027:37,no sufficiently verified delivery milestones,tracker_target_year,True,0.0689676
+G100000920925,Sancheong Duncheolsan wind farm,onshore,37,2027,37,2028:37,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0689676
+G100000811024,Jeungdo solar farm,solar,36,2026,36,2033:36,no sufficiently verified delivery milestones,tracker_target_year,True,0.0473697
+G100000927758,Yeongwol Jeopsan wind farm,onshore,36,2027,36,2030:36,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0671036
+G100001023084,Green Tech City solar farm [phase 1],solar,33,2027,33,2029:33,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0434222
+G100001023085,Green Tech City solar farm [phase 2],solar,33,2027,33,2029:33,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.0434222
+G100001055423,Jindo-gun Sopo-ri solar farm [phase 2],solar,32,2033,32,2033:32,no sufficiently verified delivery milestones,tracker_target_year,True,0.0421064
+G100000927739,Uljin Gilgok wind farm,onshore,61,2028,29.845,2033:30,no sufficiently verified delivery milestones,tracker_target_year,True,0.0559197
+G100000920946,Yeongdeok Dongdaesan wind farm,onshore,27,2027,27,2034:27,no sufficiently verified delivery milestones,tracker_target_year,True,0.0503277
+G100000920846,Cheongsong Bunam wind farm,onshore,42,2027,26.845,2035:27,no sufficiently verified delivery milestones,tracker_target_year,True,0.0251638
+G100000927546,Gimcheon wind farm,onshore,26,2026,26,2026:26,no sufficiently verified delivery milestones,tracker_target_year,True,0.0484637
+G100000927598,Jeongseon Sindong wind farm,onshore,23,2027,23,2034:23,no sufficiently verified delivery milestones,tracker_target_year,True,0.0428717
+G100000927756,Yeongdeok Yeonghae wind farm,onshore,18,2028,10.225,2031:10,no sufficiently verified delivery milestones,tracker_target_year,True,0.0186399
+G100000901026,Yeongwang Yawol wind farm [phase 2],offshore,10,2028,10,2028:10,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0.02628
+G100000834890,Wonho Lee Floating solar farm,solar,43,2026,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000901054,Yangyang Suri wind farm,onshore,94,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000901209,Yukbaeksan wind farm,onshore,33,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920848,Chuncheon Noratjae wind farm,onshore,40,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000920855,Gampo Find Green wind farm,onshore,50,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920857,Gangneung Sanseongwoori wind farm,onshore,40,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000920858,Gangneung (Dongkuk S&C) wind farm,onshore,84,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920859,Gangwon Goseong wind farm,onshore,333,2029,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920860,Geoje wind farm,onshore,40,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920868,Gokseong Green wind farm,onshore,42,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920876,Haenam Biryongsan wind farm,onshore,32,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920884,Jaeun Resident wind farm,onshore,29,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000920887,Jeogu wind farm,onshore,36,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920889,Jeongseon Baekjeon 2 wind farm,onshore,39,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000920890,Jeongseon Baekjeon wind farm,onshore,40,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000920892,Jeongseon Gasan wind farm,onshore,36,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920905,Naehyun wind farm,onshore,71.4,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920906,Nambu wind farm,onshore,85,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920907,Namhae Mangunsan wind farm,onshore,36,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920913,Pohang Homigot wind farm,onshore,66,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920914,Punggok wind farm,onshore,99,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920917,Pyeongchang Soksa wind farm,onshore,40,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920919,Samcheok Cheonbong wind farm,onshore,139,2029,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920922,Samcheok Naebongsan wind farm,onshore,30.4,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000920924,Samcheok wind farm,onshore,201,2029,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920943,Yanggu Green wind farm,onshore,40,2026,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920956,Yeongil Wind Power Plant,onshore,53,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000920958,Yeongwol Samdongsan wind farm,onshore,30.4,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000927562,Haeje wind farm,onshore,22,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000927577,Hongcheon Yuljeon wind farm,onshore,68.2,2026,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000927599,Jeongseonnamsa wind farm,onshore,20,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000927701,Samcheok Pyeongsan wind farm,onshore,20,2028,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100000927720,Taebaek Geumbong wind farm [phase 1],onshore,28,2027,0,,early-stage development only,scenario_lead_time_assumption,True,0
+G100001022920,Goseong Ganseong wind farm,onshore,21,2029,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100001022921,Inje Myeongdangsan wind farm,onshore,31.5,2029,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100001022923,Goheung Donggang wind farm,onshore,52,2031,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100001055350,Hajang 5 wind farm,onshore,13.5,2026,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100001055393,Gangneung wind farm,onshore,40,2029,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100001055427,Dongjin wind farm,onshore,31,2027,0,,no sufficiently verified delivery milestones,tracker_target_year,True,0
+G100001055428,Gyeongju Dasan wind farm,onshore,21,2027,0,,no sufficiently verified delivery milestones,scenario_lead_time_assumption,True,0
+G100000901055,Sinan Wui wind farm,offshore,390,2028,390,2028:390,construction independently documented,tracker_target_year,False,1.02492
+G100000920953,Yeonggwang Nakwol offshore wind power generation project,offshore,359.1,2026,359.1,2026:359,construction independently documented,tracker_target_year,False,0.943452

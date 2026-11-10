@@ -240,6 +240,35 @@ principal basis. Ember is a separate sensitivity and is never mixed with KPX.
 **Status of the results.** They are conditional, scenario-based results, not forecasts. No
 commissioning probabilities are assigned, and economic feasibility beyond indicative CAPEX is unresolved.
 
+## Final findings validation
+
+```bash
+python scripts/validate_final_findings.py   # read-only over the committed integrated outputs; no optimisation
+```
+
+This step reconciles every headline result against the committed outputs. It runs no optimisation and changes no
+earlier output.
+
+**Outputs:**
+- tables in `results/phase3_final_validation/`:
+  - the reconciliation table;
+  - the definitive scenario comparison;
+  - acceleration thresholds by envelope;
+  - the weak-evidence breakdown;
+  - the evidence-to-claim matrix;
+  - hashes of the preserved outputs;
+- in `research/phase3_final_validation/`: the validation report, the hypothesis summary, essay interpretation notes
+  and the figure selection.
+
+**Read the validation report before citing integrated results.** It re-frames several headline figures:
+- **198.8 TWh** has no annual offshore limit, so it is an upper bound.
+- **1.30×** applies to one configuration only.
+- **USD 62–77 bn** is an unconstrained lower bound.
+
+It also flags two limitations:
+- **Commissioning delay:** the experiment cannot identify its effect.
+- **Statistical-coverage sensitivity:** it mixes Ember and KPX accounting bases.
+
 ## Evidence chain
 
 You can trace any result back to its official source:

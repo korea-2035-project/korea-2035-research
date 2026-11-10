@@ -1,0 +1,69 @@
+deployment,demand_case,required_multiplier,multiplier_base,offshore_limit,tier,unidentified_offshore_allowed,weak_evidence_share_at_m1_pct,headline_group,implied_gw_per_yr_solar_2026_30,implied_gw_per_yr_onshore,implied_gw_per_yr_solar_2031_35,implied_gw_per_yr_wind_2026_30,implied_gw_per_yr_wind_2031_35
+C-C1 hist rates,A_constant,2.74414,e1 sustained median historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,8.63779,0.440754,,,
+C-C1 peak rates,A_constant,2.1875,e3 peak historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,8.54924,0.502786,,,
+C-C2 hist rates,A_constant,2.48047,e1 sustained median historical,NONE (pipeline windows only),C2,False,9.65162,NOT comparable: offshore uncapped,7.80783,0.398404,,,
+C-C2 peak rates,A_constant,1.97754,e3 peak historical,NONE (pipeline windows only),C2,False,8.83281,NOT comparable: offshore uncapped,7.72867,0.454528,,,
+C-C3 hist rates,A_constant,2.45605,e1 sustained median historical,NONE (pipeline windows only),C3,False,11.4386,NOT comparable: offshore uncapped,7.73097,0.394482,,,
+C-C3 peak rates,A_constant,1.95801,e3 peak historical,NONE (pipeline windows only),C3,False,10.4754,NOT comparable: offshore uncapped,7.65235,0.450039,,,
+C-C4 hist rates,A_constant,0.766602,e1 sustained median historical,NONE (pipeline windows only),C4,False,48.9646,NOT comparable: offshore uncapped,2.41305,0.123129,,,
+C-C4 peak rates,A_constant,0.610352,e3 peak historical,NONE (pipeline windows only),C4,False,49.3994,NOT comparable: offshore uncapped,2.38539,0.140286,,,
+B-e4 plan-implied,A_constant,1.04492,e4 plan-implied (11th Basic Plan net additions),combined wind cap,none,True,0,multiple of government planned rates,4.95292,,2.99544,3.19746,2.99544
+C-C1 plan rates,A_constant,1.16699,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C1,False,0,multiple of government planned rates,5.53153,,3.34537,3.57099,3.34537
+C-C2 plan rates,A_constant,1.13281,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,False,6.77285,multiple of government planned rates,5.36952,,3.24739,3.4664,3.24739
+C-C2 plan rates + unidentified offshore,A_constant,1.03027,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,True,5.04393,multiple of government planned rates,4.88348,,2.95344,3.15263,2.95344
+C-C3 plan rates,A_constant,1.12793,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C3,False,8.085,multiple of government planned rates,5.34639,,3.2334,3.45147,3.2334
+C-C4 plan rates,A_constant,0.991211,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C4,False,37.6739,multiple of government planned rates,4.69834,,2.84147,3.03311,2.84147
+B-e1 sustained,A_constant,2.78809,e1 sustained median historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),8.77614,0.447813,,,
+B-e2 max 5-yr,A_constant,2.74414,e2 max 5-yr historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),8.68953,0.433067,,,
+B-e3 peak,A_constant,2.16797,e3 peak historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),8.47292,0.498297,,,
+C-C1 hist rates,B_official,3.44238,e1 sustained median historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,10.8357,0.552903,,,
+C-C1 peak rates,B_official,2.74414,e3 peak historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,10.7247,0.630727,,,
+C-C2 hist rates,B_official,3.17383,e1 sustained median historical,NONE (pipeline windows only),C2,False,9.65162,NOT comparable: offshore uncapped,9.99034,0.509769,,,
+C-C2 peak rates,B_official,2.53418,e3 peak historical,NONE (pipeline windows only),C2,False,8.83281,NOT comparable: offshore uncapped,9.90415,0.582469,,,
+C-C3 hist rates,B_official,3.1543,e1 sustained median historical,NONE (pipeline windows only),C3,False,11.4386,NOT comparable: offshore uncapped,9.92886,0.506633,,,
+C-C3 peak rates,B_official,2.51465,e3 peak historical,NONE (pipeline windows only),C3,False,10.4754,NOT comparable: offshore uncapped,9.82782,0.57798,,,
+C-C4 hist rates,B_official,1.45996,e1 sustained median historical,NONE (pipeline windows only),C4,False,46.4242,NOT comparable: offshore uncapped,4.59555,0.234494,,,
+C-C4 peak rates,B_official,1.16699,e3 peak historical,NONE (pipeline windows only),C4,False,44.3736,NOT comparable: offshore uncapped,4.56086,0.268227,,,
+B-e4 plan-implied,B_official,1.30371,e4 plan-implied (11th Basic Plan net additions),combined wind cap,none,True,0,multiple of government planned rates,6.17959,,3.7373,3.98935,3.7373
+C-C1 plan rates,B_official,1.45508,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C1,False,0,multiple of government planned rates,6.89708,,4.17123,4.45254,4.17123
+C-C2 plan rates,B_official,1.42578,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,False,6.77285,multiple of government planned rates,6.7582,,4.08724,4.36289,4.08724
+C-C2 plan rates + unidentified offshore,B_official,1.28906,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,True,5.04393,multiple of government planned rates,6.11014,,3.69531,3.94452,3.69531
+C-C3 plan rates,B_official,1.4209,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C3,False,8.085,multiple of government planned rates,6.73507,,4.07325,4.34795,4.07325
+C-C4 plan rates,B_official,1.24023,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C4,False,37.3654,multiple of government planned rates,5.87869,,3.55533,3.7951,3.55533
+B-e1 sustained,B_official,3.48145,e1 sustained median historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),10.9586,0.559178,,,
+B-e2 max 5-yr,B_official,3.43262,e2 max 5-yr historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),10.8697,0.54172,,,
+B-e3 peak,B_official,2.70508,e3 peak historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),10.5721,0.621749,,,
+C-C1 hist rates,S_stress,3.63281,e1 sustained median historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,11.4351,0.583489,,,
+C-C1 peak rates,S_stress,2.89551,e3 peak historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,11.3163,0.665518,,,
+C-C2 hist rates,S_stress,3.36914,e1 sustained median historical,NONE (pipeline windows only),C2,False,9.65162,NOT comparable: offshore uncapped,10.6051,0.541139,,,
+C-C2 peak rates,S_stress,2.68555,e3 peak historical,NONE (pipeline windows only),C2,False,8.83281,NOT comparable: offshore uncapped,10.4957,0.61726,,,
+C-C3 hist rates,S_stress,3.34473,e1 sustained median historical,NONE (pipeline windows only),C3,False,11.4386,NOT comparable: offshore uncapped,10.5283,0.537219,,,
+C-C3 peak rates,S_stress,2.66602,e3 peak historical,NONE (pipeline windows only),C3,False,10.4754,NOT comparable: offshore uncapped,10.4194,0.612771,,,
+C-C4 hist rates,S_stress,1.65527,e1 sustained median historical,NONE (pipeline windows only),C4,False,46.4242,NOT comparable: offshore uncapped,5.21033,0.265864,,,
+C-C4 peak rates,S_stress,1.31836,e3 peak historical,NONE (pipeline windows only),C4,False,44.3736,NOT comparable: offshore uncapped,5.15245,0.303018,,,
+B-e4 plan-implied,S_stress,1.37695,e4 plan-implied (11th Basic Plan net additions),combined wind cap,none,True,0,multiple of government planned rates,6.52674,,3.94726,4.21347,3.94726
+C-C1 plan rates,S_stress,1.53809,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C1,False,0,multiple of government planned rates,7.29055,,4.40919,4.70656,4.40919
+C-C2 plan rates,S_stress,1.50391,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,False,6.77285,multiple of government planned rates,7.12853,,4.31121,4.60196,4.31121
+C-C2 plan rates + unidentified offshore,S_stress,1.3623,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,True,5.04393,multiple of government planned rates,6.4573,,3.90526,4.16864,3.90526
+C-C3 plan rates,S_stress,1.50391,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C3,False,8.085,multiple of government planned rates,7.12853,,4.31121,4.60196,4.31121
+C-C4 plan rates,S_stress,1.30859,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C4,False,37.3654,multiple of government planned rates,6.20272,,3.75129,4.00429,3.75129
+B-e1 sustained,S_stress,3.67188,e1 sustained median historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),11.5581,0.589765,,,
+B-e2 max 5-yr,S_stress,3.61816,e2 max 5-yr historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),11.4572,0.571001,,,
+B-e3 peak,S_stress,2.85645,e3 peak historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),11.1637,0.656541,,,
+C-C1 hist rates,V_bp10_interp,3.21289,e1 sustained median historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,10.1133,0.516043,,,
+C-C1 peak rates,V_bp10_interp,2.56348,e3 peak historical,NONE (pipeline windows only),C1,False,0,NOT comparable: offshore uncapped,10.0187,0.589203,,,
+C-C2 hist rates,V_bp10_interp,2.94922,e1 sustained median historical,NONE (pipeline windows only),C2,False,9.65162,NOT comparable: offshore uncapped,9.28333,0.473693,,,
+C-C2 peak rates,V_bp10_interp,2.35352,e3 peak historical,NONE (pipeline windows only),C2,False,8.83281,NOT comparable: offshore uncapped,9.19809,0.540945,,,
+C-C3 hist rates,V_bp10_interp,2.9248,e1 sustained median historical,NONE (pipeline windows only),C3,False,11.4386,NOT comparable: offshore uncapped,9.20646,0.469771,,,
+C-C3 peak rates,V_bp10_interp,2.33398,e3 peak historical,NONE (pipeline windows only),C3,False,10.4754,NOT comparable: offshore uncapped,9.12172,0.536454,,,
+C-C4 hist rates,V_bp10_interp,1.23535,e1 sustained median historical,NONE (pipeline windows only),C4,False,46.4242,NOT comparable: offshore uncapped,3.88854,0.198418,,,
+C-C4 peak rates,V_bp10_interp,0.986328,e3 peak historical,NONE (pipeline windows only),C4,False,44.572,NOT comparable: offshore uncapped,3.85479,0.226703,,,
+B-e4 plan-implied,V_bp10_interp,1.2207,e4 plan-implied (11th Basic Plan net additions),combined wind cap,none,True,0,multiple of government planned rates,5.78612,,3.49934,3.73534,3.49934
+C-C1 plan rates,V_bp10_interp,1.3623,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C1,False,0,multiple of government planned rates,6.4573,,3.90526,4.16864,3.90526
+C-C2 plan rates,V_bp10_interp,1.32812,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,False,6.77285,multiple of government planned rates,6.29529,,3.80728,4.06405,3.80728
+C-C2 plan rates + unidentified offshore,V_bp10_interp,1.20605,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C2,True,5.04393,multiple of government planned rates,5.71668,,3.45734,3.69051,3.45734
+C-C3 plan rates,V_bp10_interp,1.32812,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C3,False,8.085,multiple of government planned rates,6.29529,,3.80728,4.06405,3.80728
+C-C4 plan rates,V_bp10_interp,1.15723,e4 plan-implied (11th Basic Plan net additions),combined wind cap,C4,False,37.3654,multiple of government planned rates,5.48527,,3.31739,3.54112,3.31739
+B-e1 sustained,V_bp10_interp,3.25684,e1 sustained median historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),10.2516,0.523102,,,
+B-e2 max 5-yr,V_bp10_interp,3.20801,e2 max 5-yr historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),10.1584,0.506273,,,
+B-e3 peak,V_bp10_interp,2.5293,e3 peak historical,historical offshore cap,none,True,0,multiple of historical rates (not policy-comparable),9.88508,0.581347,,,

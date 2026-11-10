@@ -1,0 +1,17 @@
+tech,delivery_verification,weak_delivery_evidence,projects,commissioned_mw,generation_2035_twh,table,cod_basis,numerator_weak_evidence_twh,denominator,denominator_twh,share_pct
+offshore,auction/offtake documented,True,16,4252,11.1743,by delivery category,,,,,
+offshore,construction independently documented,False,2,749.1,1.96837,by delivery category,,,,,
+offshore,early-stage development only,True,8,3909,10.2729,by delivery category,,,,,
+offshore,no sufficiently verified delivery milestones,True,50,19151.1,50.3288,by delivery category,,,,,
+offshore,permitting and grid approvals documented,True,4,4448,11.6893,by delivery category,,,,,
+onshore,early-stage development only,True,1,0,0,by delivery category,,,,,
+onshore,no sufficiently verified delivery milestones,True,72,1790.91,3.12404,by delivery category,,,,,
+solar,early-stage development only,True,1,120,0.157899,by delivery category,,,,,
+solar,no sufficiently verified delivery milestones,True,15,1140,1.46715,by delivery category,,,,,
+,,,2,256,,by commissioning-year basis,evidence_target_year,,,,
+,,,56,16367,,by commissioning-year basis,scenario_lead_time_assumption,,,,
+,,,111,18937.1,,by commissioning-year basis,tracker_target_year,,,,
+,,,,,,alternative denominators,,88.2146,total 2035 renewable generation (as reported),198.8,44.3735
+,,,,,,alternative denominators,,88.2146,new generation 2026-2035 (total minus existing fleet + hydro/bio),138.359,63.7579
+,,,,,,alternative denominators,,88.2146,named-project generation,90.1833,97.817
+,,,,,,alternative denominators,,88.2146,30% requirement under official demand (207.45 TWh),207.45,42.5233

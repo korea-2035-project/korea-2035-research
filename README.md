@@ -188,6 +188,23 @@ The deliverables are in `research/phase3a/`:
 
 The diagnostic tables are in `results/phase3a/diagnostics/`.
 
+## Phase 3B: historical and statistical analysis
+
+```bash
+python scripts/run_phase3b.py   # decomposition, approved time-series counterfactuals, CFs, target cases, figures, Phase 3C inputs
+```
+
+Phase 3B applies only the methods approved in Phase 3A. Its 2035 paths are **historical-trend counterfactuals**,
+not predictions. There is no optimisation and no Monte Carlo.
+
+**Outputs:**
+- tables in `results/phase3b/`;
+- vector PDF figures, each with its plotted data as CSV, in `results/phase3b/figures/`;
+- in `research/phase3b/`: the report, the LaTeX captions, the bibliography, and `phase3c_empirical_inputs.csv`.
+
+The 11th Basic Plan's annual 2035 value (691.5 TWh, KEEI compilation of MOTIE 2025) is archived in
+`data/phase3b/evidence/`.
+
 ## Evidence chain
 
 You can trace any result back to its official source:

@@ -1,0 +1,97 @@
+kind,series,model,year,value,low95,high95
+observed,renewable_generation_twh,,2000,4.111,,
+observed,renewable_generation_twh,,2001,2.437,,
+observed,renewable_generation_twh,,2002,3.434,,
+observed,renewable_generation_twh,,2003,5.107,,
+observed,renewable_generation_twh,,2004,4.661,,
+observed,renewable_generation_twh,,2005,4.077,,
+observed,renewable_generation_twh,,2006,3.979,,
+observed,renewable_generation_twh,,2007,4.463,,
+observed,renewable_generation_twh,,2008,4.443,,
+observed,renewable_generation_twh,,2009,4.603,,
+observed,renewable_generation_twh,,2010,5.69,,
+observed,renewable_generation_twh,,2011,7.403,,
+observed,renewable_generation_twh,,2012,8.165,,
+observed,renewable_generation_twh,,2013,10.226,,
+observed,renewable_generation_twh,,2014,12.892,,
+observed,renewable_generation_twh,,2015,15.197,,
+observed,renewable_generation_twh,,2016,18.125,,
+observed,renewable_generation_twh,,2017,22.328,,
+observed,renewable_generation_twh,,2018,27.807,,
+observed,renewable_generation_twh,,2019,33.012,,
+observed,renewable_generation_twh,,2020,40.399,,
+observed,renewable_generation_twh,,2021,48.106,,
+observed,renewable_generation_twh,,2022,55.484,,
+observed,renewable_generation_twh,,2023,59.06,,
+observed,renewable_generation_twh,,2024,65.713,,
+observed,renewable_generation_twh,,2025,65.634,,
+observed,total_generation_twh,,2000,290.443,,
+observed,total_generation_twh,,2001,309.886,,
+observed,total_generation_twh,,2002,332.021,,
+observed,total_generation_twh,,2003,347.756,,
+observed,total_generation_twh,,2004,368.034,,
+observed,total_generation_twh,,2005,389.48,,
+observed,total_generation_twh,,2006,402.989,,
+observed,total_generation_twh,,2007,425.407,,
+observed,total_generation_twh,,2008,442.611,,
+observed,total_generation_twh,,2009,452.447,,
+observed,total_generation_twh,,2010,495.028,,
+observed,total_generation_twh,,2011,518.168,,
+observed,total_generation_twh,,2012,531.202,,
+observed,total_generation_twh,,2013,537.169,,
+observed,total_generation_twh,,2014,540.379,,
+observed,total_generation_twh,,2015,547.802,,
+observed,total_generation_twh,,2016,560.985,,
+observed,total_generation_twh,,2017,576.412,,
+observed,total_generation_twh,,2018,592.905,,
+observed,total_generation_twh,,2019,586.806,,
+observed,total_generation_twh,,2020,577.112,,
+observed,total_generation_twh,,2021,607.768,,
+observed,total_generation_twh,,2022,622.585,,
+observed,total_generation_twh,,2023,620.954,,
+observed,total_generation_twh,,2024,627.784,,
+observed,total_generation_twh,,2025,627.835,,
+historical-trend counterfactual,renewable_generation_twh,M2,2026,70.0547,65.0926,75.0168
+historical-trend counterfactual,renewable_generation_twh,M2,2027,74.4754,67.2116,81.7392
+historical-trend counterfactual,renewable_generation_twh,M2,2028,78.8961,69.708,88.0841
+historical-trend counterfactual,renewable_generation_twh,M2,2029,83.3168,72.3808,94.2527
+historical-trend counterfactual,renewable_generation_twh,M2,2030,87.7375,75.1562,100.319
+historical-trend counterfactual,renewable_generation_twh,M2,2031,92.1582,77.9984,106.318
+historical-trend counterfactual,renewable_generation_twh,M2,2032,96.5788,80.8873,112.27
+historical-trend counterfactual,renewable_generation_twh,M2,2033,101,83.8103,118.189
+historical-trend counterfactual,renewable_generation_twh,M2,2034,105.42,86.7592,124.081
+historical-trend counterfactual,renewable_generation_twh,M2,2035,109.841,89.7284,129.953
+historical-trend counterfactual,renewable_generation_twh,M4,2026,68.5847,65.2629,71.9064
+historical-trend counterfactual,renewable_generation_twh,M4,2027,70.1031,64.3669,75.8394
+historical-trend counterfactual,renewable_generation_twh,M4,2028,71.5742,62.6079,80.5404
+historical-trend counterfactual,renewable_generation_twh,M4,2029,72.9992,60.2692,85.7293
+historical-trend counterfactual,renewable_generation_twh,M4,2030,74.3798,57.4801,91.2794
+historical-trend counterfactual,renewable_generation_twh,M4,2031,75.7172,54.3173,97.117
+historical-trend counterfactual,renewable_generation_twh,M4,2032,77.0128,50.834,103.192
+historical-trend counterfactual,renewable_generation_twh,M4,2033,78.2679,47.0708,109.465
+historical-trend counterfactual,renewable_generation_twh,M4,2034,79.4839,43.0603,115.907
+historical-trend counterfactual,renewable_generation_twh,M4,2035,80.6618,38.83,122.494
+historical-trend counterfactual,total_generation_twh,M2,2026,635.268,613.25,657.287
+historical-trend counterfactual,total_generation_twh,M2,2027,642.702,610.469,674.934
+historical-trend counterfactual,total_generation_twh,M2,2028,650.135,609.364,690.906
+historical-trend counterfactual,total_generation_twh,M2,2029,657.568,609.041,706.095
+historical-trend counterfactual,total_generation_twh,M2,2030,665.002,609.174,720.829
+historical-trend counterfactual,total_generation_twh,M2,2031,672.435,609.603,735.267
+historical-trend counterfactual,total_generation_twh,M2,2032,679.868,610.239,749.498
+historical-trend counterfactual,total_generation_twh,M2,2033,687.301,611.026,763.577
+historical-trend counterfactual,total_generation_twh,M2,2034,694.735,611.929,777.541
+historical-trend counterfactual,total_generation_twh,M2,2035,702.168,612.921,791.415
+historical-trend counterfactual,total_generation_twh,M4,2026,634.362,615.303,653.42
+historical-trend counterfactual,total_generation_twh,M4,2027,640.561,613.608,667.513
+historical-trend counterfactual,total_generation_twh,M4,2028,646.45,613.439,679.461
+historical-trend counterfactual,total_generation_twh,M4,2029,652.044,613.925,690.163
+historical-trend counterfactual,total_generation_twh,M4,2030,657.359,614.739,699.979
+historical-trend counterfactual,total_generation_twh,M4,2031,662.407,615.717,709.097
+historical-trend counterfactual,total_generation_twh,M4,2032,667.203,616.77,717.635
+historical-trend counterfactual,total_generation_twh,M4,2033,671.759,617.842,725.675
+historical-trend counterfactual,total_generation_twh,M4,2034,676.086,618.897,733.276
+historical-trend counterfactual,total_generation_twh,M4,2035,680.198,619.913,740.482
+30% target (E-plan),renewable_generation_twh,,2035,215.839,,
+2035 denominator (E-plan),total_generation_twh,,2035,719.463,,
+30% target (P-plan),renewable_generation_twh,,2035,207.45,,
+2035 denominator (P-plan),total_generation_twh,,2035,691.5,,

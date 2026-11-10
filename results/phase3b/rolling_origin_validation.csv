@@ -1,0 +1,207 @@
+series,model,model_name,phase3a_id,origin_set,origin,horizon,target_year,training_last_year,forecast,actual,error,pi80_low,pi80_high,pi95_low,pi95_high,in_pi80,in_pi95
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,1,2018,2017,22.328,27.807,-5.479,20.0227,24.6333,18.8024,25.8536,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,2,2019,2017,22.328,33.012,-10.684,19.0678,25.5882,17.342,27.314,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,3,2020,2017,22.328,40.399,-18.071,18.3351,26.3209,16.2214,28.4346,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,4,2021,2017,22.328,48.106,-25.778,17.7174,26.9386,15.2767,29.3793,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,5,2022,2017,22.328,55.484,-33.156,17.1732,27.4828,14.4444,30.2116,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,1,2019,2018,27.807,33.012,-5.205,25.0216,30.5924,23.5472,32.0668,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,2,2020,2018,27.807,40.399,-12.592,23.8679,31.7461,21.7827,33.8313,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,3,2021,2018,27.807,48.106,-20.299,22.9826,32.6314,20.4288,35.1852,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,4,2022,2018,27.807,55.484,-27.677,22.2363,33.3777,19.2873,36.3267,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,5,2023,2018,27.807,59.06,-31.253,21.5788,34.0352,18.2817,37.3323,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,1,2020,2019,33.012,40.399,-7.387,29.8988,36.1252,28.2508,37.7732,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,2,2021,2019,33.012,48.106,-15.094,28.6093,37.4147,26.2787,39.7453,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,3,2022,2019,33.012,55.484,-22.472,27.6199,38.4041,24.7654,41.2586,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,4,2023,2019,33.012,59.06,-26.048,26.7857,39.2383,23.4897,42.5343,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,5,2024,2019,33.012,65.713,-32.701,26.0508,39.9732,22.3657,43.6583,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,1,2021,2020,40.399,48.106,-7.707,36.6992,44.0988,34.7407,46.0573,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,2,2022,2020,40.399,55.484,-15.085,35.1668,45.6312,32.397,48.401,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,3,2023,2020,40.399,59.06,-18.661,33.9908,46.8072,30.5986,50.1994,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,4,2024,2020,40.399,65.713,-25.314,32.9995,47.7985,29.0824,51.7156,False,False
+renewable_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,5,2025,2020,40.399,65.634,-25.235,32.1261,48.6719,27.7467,53.0513,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,1,2018,2017,23.3996,27.807,-4.40741,21.4357,25.3635,20.396,26.4031,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,2,2019,2017,24.4712,33.012,-8.54082,21.6177,27.3247,20.1071,28.8352,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,3,2020,2017,25.5428,40.399,-14.8562,21.9572,29.1284,20.059,31.0265,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,4,2021,2017,26.6144,48.106,-21.4916,22.3718,30.8569,20.1259,33.1028,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,5,2022,2017,27.6859,55.484,-27.7981,22.831,32.5409,20.261,35.1109,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,1,2019,2018,29.1234,33.012,-3.88856,26.7804,31.4665,25.5401,32.7068,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,2,2020,2018,30.4399,40.399,-9.95911,27.0403,33.8395,25.2406,35.6392,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,3,2021,2018,31.7563,48.106,-16.3497,27.4898,36.0228,25.2313,38.2814,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,4,2022,2018,33.0728,55.484,-22.4112,28.0303,38.1152,25.361,40.7846,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,5,2023,2018,34.3892,59.06,-24.6708,28.6249,40.1536,25.5734,43.205,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,1,2020,2019,34.5331,40.399,-5.86589,31.9745,37.0917,30.6201,38.4461,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,2,2021,2019,36.0542,48.106,-12.0518,32.3465,39.7619,30.3837,41.7247,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,3,2022,2019,37.5753,55.484,-17.9087,32.9274,42.2232,30.467,44.6836,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,4,2023,2019,39.0964,59.06,-19.9636,33.6089,44.5839,30.704,47.4889,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,5,2024,2019,40.6175,65.713,-25.0955,34.3503,46.8847,31.0327,50.2024,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,1,2021,2020,42.2134,48.106,-5.8926,39.188,45.2388,37.5864,46.8404,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,2,2022,2020,44.0278,55.484,-11.4562,39.6485,48.4071,37.3303,50.7253,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,3,2023,2020,45.8422,59.06,-13.2178,40.3582,51.3262,37.4551,54.2293,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,4,2024,2020,47.6566,65.713,-18.0564,41.188,54.1252,37.7637,57.5495,False,False
+renewable_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,5,2025,2020,49.471,65.634,-16.163,42.0897,56.8523,38.1824,60.7596,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,1,2018,2017,25.1606,27.807,-2.6464,23.9884,26.3328,23.3679,26.9533,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,2,2019,2017,27.9932,33.012,-5.0188,26.2027,29.7837,25.2549,30.7315,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,3,2020,2017,30.8258,40.399,-9.5732,28.4815,33.1701,27.2405,34.4111,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,4,2021,2017,33.6584,48.106,-14.4476,30.7872,36.5296,29.2673,38.0495,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,5,2022,2017,36.491,55.484,-18.993,33.1073,39.8747,31.316,41.666,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,1,2019,2018,31.0807,33.012,-1.93133,29.2626,32.8987,28.3002,33.8611,False,True
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,2,2020,2018,34.3543,40.399,-6.04467,31.6057,37.1029,30.1507,38.5579,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,3,2021,2018,37.628,48.106,-10.478,34.0575,41.1985,32.1674,43.0886,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,4,2022,2018,40.9017,55.484,-14.5823,36.5558,45.2476,34.2552,47.5481,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,5,2023,2018,44.1753,59.06,-14.8847,39.0793,49.2713,36.3817,51.969,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,1,2020,2019,36.5616,40.399,-3.83743,34.6385,38.4847,33.6204,39.5027,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,2,2021,2019,40.1111,48.106,-7.99486,37.2265,42.9958,35.6995,44.5228,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,3,2022,2019,43.6607,55.484,-11.8233,39.9367,47.3848,37.9653,49.3562,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,4,2023,2019,47.2103,59.06,-11.8497,42.7002,51.7203,40.3127,54.1078,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,5,2024,2019,50.7599,65.713,-14.9531,45.4932,56.0265,42.7053,58.8145,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,1,2021,2020,44.4282,48.106,-3.67775,41.8745,46.982,40.5227,48.3338,False,True
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,2,2022,2020,48.4575,55.484,-7.0265,44.6506,52.2644,42.6354,54.2796,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,3,2023,2020,52.4868,59.06,-6.57325,47.5967,57.3768,45.0081,59.9654,False,True
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,4,2024,2020,56.516,65.713,-9.197,50.6184,62.4136,47.4964,65.5356,False,False
+renewable_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,5,2025,2020,60.5453,65.634,-5.08875,53.6823,67.4082,50.0493,71.0412,True,True
+renewable_generation_twh,M3,"first-difference drift, post-2017 regime",TS-3,post-2017 sensitivity (own eligible origins),2023,1,2024,2023,65.182,65.713,-0.531,62.9137,67.4503,61.7129,68.6511,True,True
+renewable_generation_twh,M3,"first-difference drift, post-2017 regime",TS-3,post-2017 sensitivity (own eligible origins),2023,2,2025,2023,71.304,65.634,5.67,67.8746,74.7334,66.0592,76.5488,False,False
+renewable_generation_twh,M3,"first-difference drift, post-2017 regime",TS-3,post-2017 sensitivity (own eligible origins),2024,1,2025,2024,71.9109,65.634,6.27686,69.843,73.9787,68.7484,75.0733,False,False
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,1,2018,2017,26.2803,27.807,-1.52671,24.9572,27.6033,24.2569,28.3037,False,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,2,2019,2017,29.9973,33.012,-3.01472,27.1095,32.8851,25.5808,34.4138,False,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,3,2020,2017,33.4929,40.399,-6.90615,28.7703,38.2154,26.2703,40.7154,False,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,4,2021,2017,36.7802,48.106,-11.3258,30.0201,43.5403,26.4415,47.1189,False,False
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,5,2022,2017,39.8717,55.484,-15.6123,30.9177,48.8258,26.1777,53.5657,False,False
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,1,2019,2018,33.1761,33.012,0.164148,31.8258,34.5265,31.111,35.2413,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,2,2020,2018,38.438,40.399,-1.96095,35.4431,41.4329,33.8577,43.0183,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,3,2021,2018,43.5947,48.106,-4.51129,38.6219,48.5675,35.9895,51.1999,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,4,2022,2018,48.6482,55.484,-6.83577,41.4239,55.8726,37.5996,59.6969,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,5,2023,2018,53.6007,59.06,-5.45931,43.8922,63.3092,38.7528,68.4486,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,1,2020,2019,38.1131,40.399,-2.28592,36.7961,39.43,36.099,40.1272,False,False
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,2,2021,2019,43.1121,48.106,-4.99387,40.1912,46.0331,38.6449,47.5793,False,False
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,3,2022,2019,48.0112,55.484,-7.47281,43.1612,52.8612,40.5938,55.4286,False,False
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,4,2023,2019,52.8123,59.06,-6.24773,45.7664,59.8582,42.0365,63.588,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,5,2024,2019,57.5173,65.713,-8.19567,48.0486,66.986,43.0362,71.9985,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,1,2021,2020,47.6376,48.106,-0.468433,46.2021,49.073,45.4423,49.8329,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,2,2022,2020,54.7316,55.484,-0.752413,51.5479,57.9153,49.8625,59.6006,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,3,2023,2020,61.6837,59.06,2.62373,56.3975,66.97,53.5991,69.7684,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,4,2024,2020,68.4968,65.713,2.78382,60.8171,76.1766,56.7517,80.242,True,True
+renewable_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,5,2025,2020,75.1737,65.634,9.53966,64.8532,85.4942,59.3898,90.9575,True,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,1,2018,2017,25.9245,27.807,-1.88253,24.5474,27.3016,23.8183,28.0306,False,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,2,2019,2017,29.0343,33.012,-3.97771,26.1958,31.8728,24.6931,33.3754,False,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,3,2020,2017,31.7536,40.399,-8.64539,27.3485,36.1588,25.0165,38.4907,False,False
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,4,2021,2017,34.1596,48.106,-13.9464,28.1553,40.164,24.9768,43.3425,False,False
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,5,2022,2017,36.3142,55.484,-19.1698,28.7193,43.9092,24.6988,47.9297,False,False
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,1,2019,2018,32.8823,33.012,-0.129684,31.4731,34.2915,30.7271,35.0375,True,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,2,2020,2018,37.596,40.399,-2.80301,34.5754,40.6166,32.9764,42.2156,True,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,3,2021,2018,41.9857,48.106,-6.12031,37.1293,46.842,34.5585,49.4128,False,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,4,2022,2018,46.0851,55.484,-9.39886,39.2458,52.9245,35.6252,56.545,False,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,5,2023,2018,49.9246,59.06,-9.13541,41.0063,58.8429,36.2852,63.5639,False,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,1,2020,2019,37.8746,40.399,-2.52441,36.5054,39.2438,35.7806,39.9686,False,False
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,2,2021,2019,42.4277,48.106,-5.67832,39.4832,45.3722,37.9245,46.9309,False,False
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,3,2022,2019,46.701,55.484,-8.78298,41.9524,51.4496,39.4387,53.9633,False,False
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,4,2023,2019,50.7215,59.06,-8.3385,44.0145,57.4285,40.464,60.979,False,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,5,2024,2019,54.5134,65.713,-11.1996,45.7435,63.2834,41.101,67.9259,False,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,1,2021,2020,47.5096,48.106,-0.596431,46.0242,48.995,45.2378,49.7813,True,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,2,2022,2020,54.3592,55.484,-1.12476,51.1122,57.6063,49.3933,59.3252,True,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,3,2023,2020,60.9627,59.06,1.90267,55.6456,66.2798,52.8308,69.0945,True,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,4,2024,2020,67.3337,65.713,1.6207,59.7129,74.9545,55.6787,78.9887,True,True
+renewable_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,5,2025,2020,73.4854,65.634,7.85139,63.379,83.5918,58.029,88.9418,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,1,2018,2017,576.412,592.905,-16.493,552.144,600.68,539.298,613.526,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,2,2019,2017,576.412,586.806,-10.394,542.092,610.732,523.925,628.899,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,3,2020,2017,576.412,577.112,-0.7,534.379,618.445,512.129,640.695,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,4,2021,2017,576.412,607.768,-31.356,527.877,624.947,502.184,650.64,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2017,5,2022,2017,576.412,622.585,-46.173,522.148,630.676,493.423,659.401,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,1,2019,2018,592.905,586.806,6.099,568.801,617.009,556.041,629.769,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,2,2020,2018,592.905,577.112,15.793,558.816,626.994,540.771,645.039,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,3,2021,2018,592.905,607.768,-14.863,551.155,634.655,529.054,656.756,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,4,2022,2018,592.905,622.585,-29.68,544.696,641.114,519.176,666.634,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2018,5,2023,2018,592.905,620.954,-28.049,539.006,646.804,510.474,675.336,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,1,2020,2019,586.806,577.112,9.694,563.276,610.336,550.82,622.792,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,2,2021,2019,586.806,607.768,-20.962,553.53,620.082,535.914,637.698,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,3,2022,2019,586.806,622.585,-35.779,546.051,627.561,524.477,649.135,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,4,2023,2019,586.806,620.954,-34.148,539.746,633.866,514.835,658.777,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2019,5,2024,2019,586.806,627.784,-40.978,534.192,639.42,506.339,667.273,True,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,1,2021,2020,577.112,607.768,-30.656,554.01,600.214,541.781,612.443,False,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,2,2022,2020,577.112,622.585,-45.473,544.441,609.783,527.147,627.077,False,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,3,2023,2020,577.112,620.954,-43.842,537.099,617.125,515.917,638.307,False,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,4,2024,2020,577.112,627.784,-50.672,530.909,623.315,506.45,647.774,False,True
+total_generation_twh,M0,naive persistence,TS-1,common 2017-2020,2020,5,2025,2020,577.112,627.835,-50.723,525.455,628.769,498.11,656.114,True,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,1,2018,2017,593.234,592.905,0.328706,581.415,605.053,575.158,611.31,True,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,2,2019,2017,610.055,586.806,23.2494,592.883,627.228,583.792,636.319,False,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,3,2020,2017,626.877,577.112,49.7651,605.298,648.456,593.875,659.879,False,False
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,4,2021,2017,643.699,607.768,35.9308,618.166,669.231,604.65,682.747,False,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2017,5,2022,2017,660.521,622.585,37.9355,631.303,689.738,615.836,705.205,False,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,1,2019,2018,609.708,586.806,22.9024,598.259,621.157,592.199,627.218,False,False
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,2,2020,2018,626.512,577.112,49.3999,609.9,643.124,601.106,651.918,False,False
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,3,2021,2018,643.315,607.768,35.5473,622.467,664.163,611.431,675.199,False,False
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,4,2022,2018,660.119,622.585,37.5338,635.479,684.758,622.436,697.802,False,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2018,5,2023,2018,676.922,620.954,55.9682,648.755,705.089,633.844,720,False,False
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,1,2020,2019,602.404,577.112,25.2921,589.32,615.488,582.394,622.414,False,False
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,2,2021,2019,618.002,607.768,10.2341,599.042,636.962,589.005,646.999,True,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,3,2022,2019,633.6,622.585,11.0152,609.833,657.368,597.251,669.95,True,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,4,2023,2019,649.198,620.954,28.2442,621.137,677.26,606.282,692.114,False,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2019,5,2024,2019,664.796,627.784,37.0123,632.748,696.845,615.783,713.81,False,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,1,2021,2020,591.445,607.768,-16.3226,576.717,606.174,568.92,613.97,False,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,2,2022,2020,605.779,622.585,-16.8061,584.46,627.098,573.174,638.384,True,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,3,2023,2020,620.112,620.954,-0.84165,593.415,646.81,579.282,660.942,True,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,4,2024,2020,634.446,627.784,6.6618,602.955,665.936,586.285,682.606,True,True
+total_generation_twh,M1,random walk with drift (full window),TS-1,common 2017-2020,2020,5,2025,2020,648.779,627.835,20.9442,612.846,684.713,593.824,703.735,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,1,2018,2017,585.454,592.905,-7.451,578.295,592.613,574.506,596.402,False,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,2,2019,2017,594.496,586.806,7.69,583.561,605.431,577.773,611.219,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,3,2020,2017,603.538,577.112,26.426,589.221,617.855,581.642,625.434,False,False
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,4,2021,2017,612.58,607.768,4.812,595.045,630.115,585.763,639.397,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2017,5,2022,2017,621.622,622.585,-0.963,600.957,642.287,590.018,653.226,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,1,2019,2018,603.189,586.806,16.3828,595.6,610.777,591.583,614.795,False,False
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,2,2020,2018,613.473,577.112,36.3607,602,624.946,595.926,631.019,False,False
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,3,2021,2018,623.756,607.768,15.9885,608.853,638.66,600.963,646.55,False,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,4,2022,2018,634.04,622.585,11.4553,615.9,652.18,606.297,661.783,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2018,5,2023,2018,644.324,620.954,23.3702,623.053,665.595,611.793,676.856,False,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,1,2020,2019,594.749,577.112,17.6374,583.842,605.657,578.068,611.431,False,False
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,2,2021,2019,602.693,607.768,-5.07514,586.331,619.054,577.67,627.716,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,3,2022,2019,610.636,622.585,-11.9487,589.514,631.759,578.332,642.941,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,4,2023,2019,618.58,620.954,-2.37429,592.999,644.161,579.457,657.702,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2019,5,2024,2019,626.523,627.784,-1.26086,596.651,656.395,580.838,672.208,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,1,2021,2020,582.851,607.768,-24.9173,569.727,595.975,562.78,602.922,False,False
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,2,2022,2020,588.589,622.585,-33.9955,569.026,608.153,558.669,618.51,False,False
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,3,2023,2020,594.328,620.954,-26.6258,569.198,619.458,555.895,632.762,False,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,4,2024,2020,600.067,627.784,-27.717,569.759,630.375,553.715,646.419,True,True
+total_generation_twh,M2,"first-difference drift, post-2012 regime",TS-3,common 2017-2020,2020,5,2025,2020,605.806,627.835,-22.0293,570.537,641.075,551.866,659.745,True,True
+total_generation_twh,M3,"first-difference drift, post-2017 regime",TS-3,post-2017 sensitivity (own eligible origins),2023,1,2024,2023,628.378,627.784,0.593667,606.627,650.128,595.113,661.643,True,True
+total_generation_twh,M3,"first-difference drift, post-2017 regime",TS-3,post-2017 sensitivity (own eligible origins),2023,2,2025,2023,635.801,627.835,7.96633,602.917,668.685,585.51,686.093,True,True
+total_generation_twh,M3,"first-difference drift, post-2017 regime",TS-3,post-2017 sensitivity (own eligible origins),2024,1,2025,2024,635.123,627.835,7.28786,615.469,654.777,605.064,665.182,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,1,2018,2017,588.461,592.905,-4.44412,578.326,598.596,572.961,603.961,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,2,2019,2017,600.089,586.806,13.2832,585.757,614.422,578.169,622.009,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,3,2020,2017,611.311,577.112,34.1992,593.757,628.866,584.464,638.158,False,False
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,4,2021,2017,622.141,607.768,14.3733,601.871,642.412,591.14,653.143,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2017,5,2022,2017,632.593,622.585,10.008,609.929,655.257,597.931,667.255,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,1,2019,2018,605.206,586.806,18.3998,595.268,615.144,590.007,620.405,False,False
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,2,2020,2018,617.126,577.112,40.0135,603.071,631.18,595.631,638.62,False,False
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,3,2021,2018,628.676,607.768,20.9076,611.462,645.89,602.349,655.002,False,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,4,2022,2018,639.867,622.585,17.2823,619.99,659.745,609.467,670.268,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2018,5,2023,2018,650.712,620.954,29.758,628.487,672.937,616.722,684.702,False,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,1,2020,2019,596.354,577.112,19.242,585.49,607.218,579.74,612.968,False,False
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,2,2021,2019,605.468,607.768,-2.30044,590.104,620.831,581.971,628.964,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,3,2022,2019,614.168,622.585,-8.41705,595.351,632.985,585.39,642.946,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,4,2023,2019,622.474,620.954,1.51988,600.745,644.203,589.243,655.705,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2019,5,2024,2019,630.403,627.784,2.61925,606.109,654.698,593.248,667.558,True,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,1,2021,2020,584.443,607.768,-23.3248,572.671,596.216,566.439,602.448,False,False
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,2,2022,2020,591.348,622.585,-31.2373,574.699,607.996,565.886,616.81,False,False
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,3,2023,2020,597.852,620.954,-23.1021,577.461,618.243,566.667,629.037,False,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,4,2024,2020,603.979,627.784,-23.8051,580.433,627.525,567.968,639.99,False,True
+total_generation_twh,M4,"damped-trend ETS (A,Ad,N)",TS-4,common 2017-2020,2020,5,2025,2020,609.751,627.835,-18.0843,583.424,636.077,569.488,650.014,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,1,2018,2017,592.938,592.905,0.0333478,582.106,603.771,576.372,609.505,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,2,2019,2017,609.71,586.806,22.9035,592.599,626.82,583.542,635.877,False,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,3,2020,2017,626.535,577.112,49.4232,604.565,648.506,592.934,660.136,False,False
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,4,2021,2017,643.373,607.768,35.6051,617.374,669.372,603.611,683.135,False,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2017,5,2022,2017,660.214,622.585,37.6286,630.719,689.709,615.105,705.322,False,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,1,2019,2018,609.667,586.806,22.8609,599.14,620.194,593.567,625.767,False,False
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,2,2020,2018,626.489,577.112,49.3768,609.855,643.123,601.05,651.928,False,False
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,3,2021,2018,643.324,607.768,35.5561,621.961,664.687,610.653,675.995,False,False
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,4,2022,2018,660.162,622.585,37.5774,634.88,685.445,621.496,698.829,False,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2018,5,2023,2018,677.001,620.954,56.0475,648.318,705.685,633.134,720.869,False,False
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,1,2020,2019,597.407,577.112,20.2954,585.248,609.567,578.811,616.004,False,False
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,2,2021,2019,611.699,607.768,3.9313,592.508,630.89,582.349,641.049,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,3,2022,2019,626.807,622.585,4.22169,602.175,651.438,589.136,664.477,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,4,2023,2019,642.094,620.954,21.1403,612.953,671.235,597.527,686.661,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2019,5,2024,2019,657.422,627.784,29.6377,624.368,690.476,606.87,707.974,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,1,2021,2020,580.324,607.768,-27.4443,567.549,593.099,560.786,599.861,False,False
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,2,2022,2020,589.298,622.585,-33.2866,566.833,611.764,554.94,623.657,False,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,3,2023,2020,600.847,620.954,-20.1074,570.076,631.617,553.787,647.906,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,4,2024,2020,613.544,627.784,-14.24,575.621,651.466,555.547,671.541,True,True
+total_generation_twh,M5,"ARIMA(1,1,0) with drift (benchmark only)",TS-5,common 2017-2020,2020,5,2025,2020,626.754,627.835,-1.08052,582.571,670.938,559.182,694.327,True,True

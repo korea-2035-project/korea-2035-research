@@ -1,0 +1,17 @@
+technology,window,n_years,median_gw_per_yr,mean_gw_per_yr,peak_gw_per_yr,peak_year,max_sustained_3yr_gw_per_yr,max_sustained_3yr_end_year,max_sustained_5yr_gw_per_yr,max_sustained_5yr_end_year,latest_3yr_gw_per_yr,latest_5yr_gw_per_yr,interpretation
+solar,2010-2025,16,1.68162,1.8639,3.90823,2020,3.40122,2021,3.16658,2024,3.27375,3.11815,"historical benchmark (scenario reference), NOT a physical or technological limit"
+solar,2012-2025,14,2.34388,2.1151,3.90823,2020,3.40122,2021,3.16658,2024,3.27375,3.11815,"historical benchmark (scenario reference), NOT a physical or technological limit"
+solar,2018-2025,8,3.14772,3.08909,3.90823,2020,3.40122,2021,3.16658,2024,3.27375,3.11815,"historical benchmark (scenario reference), NOT a physical or technological limit"
+solar,2021-2025,5,3.14952,3.11815,3.66611,2025,3.27375,2025,3.11815,2025,3.27375,3.11815,"historical benchmark (scenario reference), NOT a physical or technological limit"
+wind,2010-2025,16,0.129975,0.132352,0.236845,2022,0.184005,2024,0.172415,2023,0.168223,0.161045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+wind,2012-2025,14,0.155386,0.145116,0.236845,2022,0.184005,2024,0.172415,2023,0.168223,0.161045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+wind,2018-2025,8,0.174366,0.163402,0.236845,2022,0.184005,2024,0.172415,2023,0.168223,0.161045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+wind,2021-2025,5,0.1895,0.161045,0.236845,2022,0.184005,2024,0.161045,2025,0.168223,0.161045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+onshore_wind,2010-2025,16,0.0972055,0.116977,0.229845,2022,0.169771,2023,0.157815,2023,0.13389,0.139045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+onshore_wind,2012-2025,14,0.117572,0.127545,0.229845,2022,0.169771,2023,0.157815,2023,0.13389,0.139045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+onshore_wind,2018-2025,8,0.160617,0.13834,0.229845,2022,0.169771,2023,0.157815,2023,0.13389,0.139045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+onshore_wind,2021-2025,5,0.1895,0.139045,0.229845,2022,0.169771,2023,0.139045,2025,0.13389,0.139045,"historical benchmark (scenario reference), NOT a physical or technological limit"
+offshore_wind,2010-2025,16,0.004,0.015375,0.1,2024,0.0366667,2024,0.0346,2024,0.0343333,0.022,offshore additions are project-lumped; benchmark descriptive only
+offshore_wind,2012-2025,14,0.005,0.0175714,0.1,2024,0.0366667,2024,0.0346,2024,0.0343333,0.022,offshore additions are project-lumped; benchmark descriptive only
+offshore_wind,2018-2025,8,0.005,0.0250625,0.1,2024,0.0366667,2024,0.0346,2024,0.0343333,0.022,offshore additions are project-lumped; benchmark descriptive only
+offshore_wind,2021-2025,5,0.003,0.022,0.1,2024,0.0366667,2024,0.022,2025,0.0343333,0.022,offshore additions are project-lumped; benchmark descriptive only

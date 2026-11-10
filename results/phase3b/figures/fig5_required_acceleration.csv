@@ -1,0 +1,23 @@
+kind,case,mix,technology,gw_per_yr
+required,E-plan,solar only,solar,9.83375
+required,E-plan,solar only,wind,0
+required,E-plan,wind only,solar,0
+required,E-plan,wind only,wind,7.953
+required,E-plan,plan-proportional (11th Plan 2025->2036 GW increments),solar,4.96019
+required,E-plan,plan-proportional (11th Plan 2025->2036 GW increments),wind,3.94147
+required,E-plan,historical 2018-2025 additions mix,solar,9.23005
+required,E-plan,historical 2018-2025 additions mix,wind,0.488239
+required,P-plan,solar only,solar,9.83119
+required,P-plan,solar only,wind,0
+required,P-plan,wind only,solar,0
+required,P-plan,wind only,wind,7.95092
+required,P-plan,plan-proportional (11th Plan 2025->2036 GW increments),solar,4.9589
+required,P-plan,plan-proportional (11th Plan 2025->2036 GW increments),wind,3.94044
+required,P-plan,historical 2018-2025 additions mix,solar,9.22765
+required,P-plan,historical 2018-2025 additions mix,wind,0.488112
+benchmark,,historical median 2018-2025,solar,3.14772
+benchmark,,max 5-yr sustained,solar,3.16658
+benchmark,,historical peak,solar,3.90823
+benchmark,,historical median 2018-2025,wind,0.174366
+benchmark,,max 5-yr sustained,wind,0.172415
+benchmark,,historical peak,wind,0.236845

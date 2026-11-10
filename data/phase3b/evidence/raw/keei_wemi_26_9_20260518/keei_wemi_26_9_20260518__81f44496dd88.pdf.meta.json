@@ -1,0 +1,11 @@
+{
+  "retrieval_method": "HTTP GET of public PDF (curl, identified client)",
+  "url": "https://www.keei.re.kr/pdfOpen.es?bid=0014&list_no=127445&seq=1",
+  "retrieved_at_utc": "2026-11-10T00:00:00+00:00",
+  "publisher": "Korea Energy Economics Institute (KEEI)",
+  "title": "세계 에너지시장 인사이트 제26-9호 (2026.5.18.) - 국내외 RE100 동향과 재생에너지 정책 시사점",
+  "original_filename": "keei_wemi_26_9_20260518.pdf",
+  "archived_filename": "keei_wemi_26_9_20260518__81f44496dd88.pdf",
+  "sha256": "81f44496dd88296dae55723e08d1caa2c1b2cca0efd0639c6bdf63d0a0ef326d",
+  "bytes": 594871
+}

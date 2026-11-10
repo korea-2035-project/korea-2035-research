@@ -168,6 +168,26 @@ Curated evidence lives in `data/phase2/evidence/`. Matching decisions are in
 `data/phase2/investigations.csv`. Every curated quote is verified automatically against its
 archived original.
 
+## Phase 3A: data adequacy and integrated model design (assessment only)
+
+```bash
+python scripts/phase3a_assessment.py   # inventory, method matrix and suitability diagnostics (read-only on data)
+```
+
+Phase 3A judges which analytical methods the data can support. It produces no forecasts, final regressions,
+optimisation runs or Monte Carlo simulations.
+
+The deliverables are in `research/phase3a/`:
+- `phase3_data_inventory.csv`;
+- `phase3_method_suitability_matrix.csv`;
+- `time_series_diagnostic_plan.md`;
+- `econometric_model_assessment.md`;
+- `optimisation_model_specification.md`;
+- `uncertainty_analysis_plan.md`;
+- `phase3_integrated_research_design.md`.
+
+The diagnostic tables are in `results/phase3a/diagnostics/`.
+
 ## Evidence chain
 
 You can trace any result back to its official source:

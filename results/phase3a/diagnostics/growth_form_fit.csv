@@ -1,0 +1,4 @@
+series,window,n,aic_linear,aic_exponential,aic_logistic,logistic_saturation_identified,logistic_note,preferred_in_sample
+solar_capacity_gw,2005-2025,21,62.9342,101.11,-36.4138,True,saturation level not reported: it would be a long-range extrapolation; identified=False means the data do not pin down the ceiling,logistic
+wind_capacity_gw,2005-2025,21,-72.3758,-68.4084,-132.267,True,saturation level not reported: it would be a long-range extrapolation; identified=False means the data do not pin down the ceiling,logistic
+onshore_wind_capacity_gw,2005-2025,21,-80.7858,-69.6953,-128.328,True,saturation level not reported: it would be a long-range extrapolation; identified=False means the data do not pin down the ceiling,logistic

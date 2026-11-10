@@ -1,0 +1,9 @@
+series,window,n,mean_gw,median_gw,max_gw,max_year,min_gw,cv,use
+solar_net_additions_gw,2010-2025,16,1.8639,1.68162,3.90823,2020,0.084,0.728991,candidate inputs for Model B deployment-envelope SCENARIOS (not physical limits)
+solar_net_additions_gw,2018-2025,8,3.08909,3.14772,3.90823,2020,2.06777,0.184967,candidate inputs for Model B deployment-envelope SCENARIOS (not physical limits)
+solar_net_additions_gw,2021-2025,5,3.11815,3.14952,3.66611,2025,2.61998,0.120402,candidate inputs for Model B deployment-envelope SCENARIOS (not physical limits)
+wind_net_additions_gw,2010-2025,16,0.132352,0.129975,0.236845,2022,0.034,0.506033,candidate inputs for Model B deployment-envelope SCENARIOS (not physical limits)
+wind_net_additions_gw,2018-2025,8,0.163402,0.174367,0.236845,2022,0.063709,0.362042,candidate inputs for Model B deployment-envelope SCENARIOS (not physical limits)
+wind_net_additions_gw,2021-2025,5,0.161045,0.1895,0.236845,2022,0.063709,0.476333,candidate inputs for Model B deployment-envelope SCENARIOS (not physical limits)
+onshore_wind_net_additions_gw,2013-2025,13,0.132125,0.131733,0.229845,2022,-0.00359,0.547151,candidate Model B scenario input
+offshore_wind_net_additions_gw,2013-2025,13,0.0185385,0.005,0.1,2024,0,1.65315,offshore: lumpy project-driven additions; not a statistical rate

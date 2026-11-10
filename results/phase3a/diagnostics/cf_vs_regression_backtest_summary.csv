@@ -1,0 +1,9 @@
+technology,method,n_origins,mae_twh,mape_pct,bias_pct,mae_relative_to_naive
+solar,cf_identity_3yr_mean,10,1.15043,4.82863,-0.210037,0.342075
+solar,naive_last_value,10,3.3631,19.2101,-19.2101,1
+solar,ols_linear_g_on_kavg,10,1.07544,3.96501,0.676558,0.319776
+solar,ols_loglog,10,1.38589,5.24839,1.51395,0.412086
+wind,cf_identity_3yr_mean,10,0.210322,7.06307,3.36442,0.852888
+wind,naive_last_value,10,0.2466,9.60168,-9.21434,1
+wind,ols_linear_g_on_kavg,10,0.22036,7.07551,2.60071,0.893595
+wind,ols_loglog,10,0.216587,7.10705,2.68576,0.878294

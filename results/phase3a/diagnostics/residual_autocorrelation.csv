@@ -1,0 +1,33 @@
+series,residuals,n,durbin_watson,acf_lag1,acf_lag2,acf_lag3,ljung_box_p_lag1,ljung_box_p_lag3,serial_correlation
+total_generation_twh,linear_trend_residuals,26,0.227711,0.872359,0.673898,0.512369,2.60227e-05,3.10643e-07,strong
+total_generation_twh,first_difference_demeaned,25,1.50634,0.221601,-0.124745,0.133402,0.259607,0.555266,not detected
+renewable_share_pct,linear_trend_residuals,26,0.0881986,0.95168,0.84199,0.656818,3.09502e-06,6.3916e-10,strong
+renewable_share_pct,first_difference_demeaned,25,0.596642,0.669021,0.63917,0.60116,0.00160191,7.8817e-06,strong
+renewable_generation_twh,linear_trend_residuals,26,0.0798435,0.956164,0.84315,0.645573,2.46541e-06,6.97741e-10,strong
+renewable_generation_twh,first_difference_demeaned,25,0.511527,0.726873,0.764858,0.624709,0.000304423,1.09221e-07,strong
+solar_generation_twh,linear_trend_residuals,26,0.0787016,0.95698,0.831413,0.610633,2.37762e-06,1.55145e-09,strong
+solar_generation_twh,first_difference_demeaned,25,0.389815,0.801157,0.810775,0.564819,3.07944e-05,4.92454e-09,strong
+wind_generation_twh,linear_trend_residuals,26,0.204171,0.894179,0.747822,0.508152,1.067e-05,4.49619e-08,strong
+wind_generation_twh,first_difference_demeaned,25,1.57036,0.160295,0.411208,0.110254,0.419453,0.187862,not detected
+hydro_generation_twh,linear_trend_residuals,26,1.35768,0.311107,-0.0979679,-0.233554,0.0974512,0.221925,not detected
+hydro_generation_twh,first_difference_demeaned,25,2.18407,-0.20875,-0.246967,-0.191558,0.32512,0.398657,not detected
+bioenergy_generation_twh,linear_trend_residuals,26,0.120753,0.936709,0.81769,0.640788,3.18401e-06,8.10797e-10,strong
+bioenergy_generation_twh,first_difference_demeaned,25,1.26081,0.351105,0.331638,0.511888,0.0695303,0.00439664,not detected
+solar_capacity_gw,linear_trend_residuals,26,0.0785422,0.957377,0.826716,0.615696,6.81123e-06,9.41057e-09,strong
+solar_capacity_gw,first_difference_demeaned,25,0.0891402,0.959394,0.882573,0.818789,3.47313e-06,1.15551e-10,strong
+wind_capacity_gw,linear_trend_residuals,26,0.115962,0.933651,0.803072,0.612868,9.7345e-06,1.39349e-08,strong
+wind_capacity_gw,first_difference_demeaned,25,1.08962,0.426177,0.350037,0.683643,0.0344389,0.000946875,present
+solar_net_additions_gw,linear_trend_residuals,25,0.40581,0.787186,0.411778,0.136139,7.16207e-05,0.000130471,strong
+solar_net_additions_gw,first_difference_demeaned,24,1.23459,0.370248,-0.249609,-0.390307,0.0598971,0.0233852,not detected
+wind_net_additions_gw,linear_trend_residuals,25,2.38998,-0.195226,-0.391067,0.381582,0.300595,0.0316624,not detected
+wind_net_additions_gw,first_difference_demeaned,24,2.81165,-0.44013,-0.403285,0.453589,0.0253004,0.00286276,present
+onshore_wind_capacity_gw,linear_trend_residuals,26,0.162579,0.907846,0.77975,0.602402,1.56474e-05,2.84104e-08,strong
+onshore_wind_capacity_gw,first_difference_demeaned,25,1.56448,0.171887,0.129558,0.609006,0.399218,0.0463426,not detected
+offshore_wind_capacity_gw,linear_trend_residuals,14,1.42173,0.177231,-0.250105,-0.302159,0.500052,0.742551,not detected
+offshore_wind_capacity_gw,first_difference_demeaned,13,2.68483,-0.388275,0.130465,-0.436011,0.132777,0.300288,not detected
+demand_twh,linear_trend_residuals,26,0.227711,0.872359,0.673898,0.512369,2.60227e-05,3.10643e-07,strong
+demand_twh,first_difference_demeaned,25,1.50634,0.221601,-0.124745,0.133402,0.259607,0.555266,not detected
+solar_cf_avg_capacity,linear_trend_residuals,25,0.656312,0.645847,0.355379,-0.00738425,0.00214694,0.00724765,strong
+solar_cf_avg_capacity,first_difference_demeaned,24,1.78703,-0.012257,0.0868839,-0.251468,0.940199,0.754675,not detected
+wind_cf_avg_capacity,linear_trend_residuals,25,0.359099,0.803158,0.635991,0.42876,9.49711e-05,5.79757e-06,strong
+wind_cf_avg_capacity,first_difference_demeaned,24,2.27456,-0.156958,0.00667533,0.487155,0.423706,0.144853,not detected

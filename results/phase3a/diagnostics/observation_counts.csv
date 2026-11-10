@@ -1,0 +1,17 @@
+series,first_year,last_year,n,n_nonzero,n_since_2012,frequency,derived
+total_generation_twh,2000,2025,26,26,14,annual,False
+renewable_share_pct,2000,2025,26,26,14,annual,True
+renewable_generation_twh,2000,2025,26,26,14,annual,False
+solar_generation_twh,2000,2025,26,26,14,annual,False
+wind_generation_twh,2000,2025,26,26,14,annual,False
+hydro_generation_twh,2000,2025,26,26,14,annual,False
+bioenergy_generation_twh,2000,2025,26,26,14,annual,False
+solar_capacity_gw,2000,2025,26,26,14,annual,False
+wind_capacity_gw,2000,2025,26,26,14,annual,False
+solar_net_additions_gw,2001,2025,25,24,14,annual,True
+wind_net_additions_gw,2001,2025,25,25,14,annual,True
+onshore_wind_capacity_gw,2000,2025,26,26,14,annual,False
+offshore_wind_capacity_gw,2012,2025,14,14,14,annual,False
+demand_twh,2000,2025,26,26,14,annual,False
+solar_cf_avg_capacity,2001,2025,25,25,14,annual,True
+wind_cf_avg_capacity,2001,2025,25,25,14,annual,True

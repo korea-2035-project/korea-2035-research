@@ -1,0 +1,8 @@
+specification,n,durbin_watson,acf_lag1,ljung_box_p_lag1,ljung_box_p_lag3,aic,r_squared,note
+linear_trend_2000_2025,26,0.0881986,0.95168,3.09502e-06,6.3916e-10,99.4262,0.783066,diagnostic comparison only; AIC comparable only within the same dependent variable
+quadratic_trend_2000_2025,26,0.671874,0.62548,0.0028064,0.0129626,30.7853,0.985666,diagnostic comparison only; AIC comparable only within the same dependent variable
+broken_trend_2012,26,0.633577,0.680729,0.000279218,0.000868545,30.6073,0.985764,diagnostic comparison only; AIC comparable only within the same dependent variable
+broken_trend_2017,26,0.367893,0.799231,0.000217766,7.76355e-06,51.4528,0.968261,diagnostic comparison only; AIC comparable only within the same dependent variable
+log_linear_trend,26,0.334626,0.82059,0.000133678,2.15211e-07,18.0204,0.867017,diagnostic comparison only; AIC comparable only within the same dependent variable
+first_difference_constant,25,0.596642,0.669021,0.00160191,7.8817e-06,33.9721,2.22045e-16,diagnostic comparison only; AIC comparable only within the same dependent variable
+first_difference_constant_2012_regime,25,1.39262,0.171393,0.425087,0.85804,19.3821,0.485006,diagnostic comparison only; AIC comparable only within the same dependent variable

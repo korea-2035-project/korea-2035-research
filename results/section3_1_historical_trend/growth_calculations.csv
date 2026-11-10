@@ -1,0 +1,26 @@
+role,metric,value,unit,formula,inputs,note
+headline,share_2020,7.0,%,Ember published value,Ember KOR Renewables 2020,"Ember basis (all producers, incl. hydro and bioenergy)"
+headline,share_2025,10.454,%,Ember published value,Ember KOR Renewables 2025,latest Ember year; may be revised
+headline,annual_change_2021,0.915,pp,share_2021 - share_2020,Ember,actual annual change
+headline,annual_change_2022,0.997,pp,share_2022 - share_2021,Ember,actual annual change
+headline,annual_change_2023,0.599,pp,share_2023 - share_2022,Ember,actual annual change
+headline,annual_change_2024,0.956,pp,share_2024 - share_2023,Ember,actual annual change
+headline,annual_change_2025,-0.013,pp,share_2025 - share_2024,Ember,actual annual change
+headline,recent_mean_annual_change_2020_2025,0.6908,pp/yr,mean of the five annual changes 2021-2025 = (share_2025 - share_2020) / 5,"10.454, 7.000",MAIN extrapolation rate
+headline,extrapolated_share_2035,17.362,%,share_2025 + 10 x recent_mean_annual_change,"10.454, 0.6908","historical-trend extrapolation, not a forecast"
+headline,check_approximately_17pct_in_2035,yes,-,|extrapolated_share_2035 - 17| < 1 pp,17.36,"calculated value 17.36%; reported as calculated, not forced"
+headline,required_annual_increase_to_30pct,1.9546,pp/yr,(30 - share_2025) / 10,10.454,linear illustrative pathway; Ember-based comparison against the 30% target
+headline,acceleration_factor,2.8295,x,required_annual_increase / recent_mean_annual_change,"1.9546, 0.6908",Ember-based comparison against the 30% target; not an official forecast
+headline,gap_to_30pct_in_2035,12.638,pp,30 - extrapolated_share_2035,17.3620,distance from the NDC target if recent growth continues
+headline,gap_to_plan_26pct_in_2035,8.6539,pp,plan_2035 - extrapolated_share_2035,"26.016, 17.3620","indicative only: plan figure is on the government basis, extrapolation on Ember basis"
+headline,government_plan_share_2035,26.0159,%,179.9 / 691.5 TWh,KEEI WEMI 26-9 p.8 (MOTIE 2025),11th Basic Plan 재생에너지 only; government basis
+headline,government_plan_share_2030_optional,18.8142,%,120.9 / 642.6 TWh,11th Basic Plan reference PDF p.6,optional milestone; government basis
+headline,ndc_target_2035,30.0,%,stated target ('at least 30%'),2035 NDC p.2,minimum; basis not defined in the NDC (its 2024 value ~9% matches the government basis)
+sensitivity,ols_slope_2020_2025,0.7293,pp/yr,"least-squares slope of share on year, 2020-2025",Ember 2020-2025,alternative rate estimator
+sensitivity,ols_extrapolated_share_2035,17.7469,%,share_2025 + 10 x ols_slope,,alternative
+sensitivity,mean_annual_change_2020_2024_excl_flat_2025,0.8668,pp/yr,(share_2024 - share_2020) / 4,"10.467, 7.000",shows the effect of the flat 2025 result
+sensitivity,excl2025_extrapolated_share_2035,19.1215,%,share_2025 + 10 x rate_2020_2024,,from the 2025 actual anchor
+sensitivity,excl2025_acceleration_factor,2.2551,x,required / rate_2020_2024,,still more than double
+sensitivity,long_run_mean_annual_change_2000_2025,0.3616,pp/yr,(share_2025 - share_2000) / 25,,context: long-run pace
+sensitivity,kpx_basis_share_2025,9.6515,%,"KPX strict renewables / KPX utilities total, 2025",results/phase3_integrated_assessment/historical_vs_required_growth.csv,government-type basis (57.29 / 593.57 TWh)
+sensitivity,kpx_basis_required_annual_increase,2.0348,pp/yr,(30 - kpx_basis_share_2025) / 10,9.652,required rate if the start point uses the government-type basis

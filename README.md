@@ -269,6 +269,16 @@ It also flags two limitations:
 - **Commissioning delay:** the experiment cannot identify its effect.
 - **Statistical-coverage sensitivity:** it mixes Ember and KPX accounting bases.
 
+## Section 3.1 chart data (historical renewable-share trend)
+
+`scripts/build_section3_1_data.py` builds the data for the Section 3.1 graph in
+`results/section3_1_historical_trend/`. It does no modelling: it applies arithmetic to the archived Ember series, the
+11th Basic Plan figures and the 2035 NDC (archived in `data/section3_1/evidence/`).
+
+At the 2020–25 pace (0.69 pp/yr) the Ember-basis renewable share reaches about 17.4% in 2035, against 30%. That
+requires 1.95 pp/yr (about 2.8×). This is a trend extrapolation, not a forecast. The design agent's instructions are
+in `design_agent_handoff.md`; definitions and limitations are in `sources.md`. Tests: `tests/test_section3_1.py`.
+
 ## Evidence chain
 
 You can trace any result back to its official source:

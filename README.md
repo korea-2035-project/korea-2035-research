@@ -148,6 +148,12 @@ The audit tables and `audit_report.md` are in `results/phase2/2026-11-audit/audi
 §11 explains them. The curated decisions are in `data/phase2/identity_decisions.csv` and
 `data/phase2/discovery_records.csv`.
 
+**Project register.** Running `python scripts/build_project_register.py` writes
+`results/phase2/project_register_2026-11-audit.xlsx`. This nine-sheet workbook lists the projects
+themselves, built from the audited snapshot. Its dashboard figures are reconciled with the audit
+tables in `project_register_2026-11-audit.checks.csv`. The sheets are described in
+`research/phase2_data_dictionary.md`.
+
 Curated evidence lives in `data/phase2/evidence/`. Matching decisions are in
 `data/phase2/crosswalk.csv`, and reconciliation investigations in
 `data/phase2/investigations.csv`. Every curated quote is verified automatically against its

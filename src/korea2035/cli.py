@@ -206,6 +206,19 @@ def cmd_p2_build(cfg, args) -> int:
     return 1 if n["fail"] else 0
 
 
+def cmd_p2_register(cfg, args) -> int:
+    from .phase2 import register
+    from .phase2.common import load_phase2
+    out = register.run(cfg, load_phase2(cfg))
+    ck = out["checks"]
+    bad = ck[~ck["matches"]]
+    print(f"  register: {out['path'].relative_to(cfg['root'])}; overview rows={len(out['sheets']['1 Project Overview'][0][2])}; "
+          f"reconciliation checks {len(ck) - len(bad)}/{len(ck)} match")
+    for r in bad.to_dict("records"):
+        print(f"  MISMATCH {r['check']}: register {r['register_value']} vs audit {r['audit_value']} ({r['audit_source']})")
+    return 1 if len(bad) else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="korea2035", description=__doc__.split("\n")[0])
     sub = p.add_subparsers(dest="command", required=True)
@@ -242,6 +255,8 @@ def build_parser() -> argparse.ArgumentParser:
     pg.set_defaults(func=cmd_p2_ingest)
     pb = sub.add_parser("p2-build", help="Phase 2: project database, scenarios, Phase 3 inputs, validation")
     pb.set_defaults(func=cmd_p2_build)
+    pr = sub.add_parser("p2-register", help="Phase 2: human-readable project register (Excel) from the audited snapshot")
+    pr.set_defaults(func=cmd_p2_register)
     v = sub.add_parser("validate", help="integrity checks + validation report")
     v.add_argument("--tests-summary", help="file containing pytest summary to embed")
     v.set_defaults(func=cmd_validate)

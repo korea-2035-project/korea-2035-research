@@ -84,3 +84,46 @@ The audit tables are in `results/phase2/2026-11-audit/audit/` (methodology §11)
 | `national_wind_benchmark.csv` | — | KOSPO national wind statistics at end-2025 against the database's confirmed operational wind |
 | `solar_cohort_boundary.csv` / `solar_cohorts_flagged.csv` | — | Boundary status (`unverified`) and possible overlap; nothing is subtracted |
 | `audit_report.md` | — | The three capacity concepts and mandatory outputs 1–9 |
+
+## Project register workbook (`results/phase2/project_register_2026-11-audit.xlsx`)
+
+The workbook is built by `python scripts/build_project_register.py` (`korea2035.cli p2-register`, module
+`phase2/register.py`). It reads only the audited snapshot outputs, `data/phase2/identity_decisions.csv`
+and the source registers, so it neither rebuilds nor changes any evidence. Reconciliation results are
+written to `project_register_2026-11-audit.checks.csv` and repeated on the dashboard sheet. The build
+fails if any figure differs from the audit tables.
+
+**Columns shared by sheets 1–3:**
+
+- **Assessment columns** (three separate judgements):
+  - `identity` (uniqueness): `confirmed unique` / `unresolved overlap` / `duplicate excluded` / `umbrella`;
+  - `evidence` (source quality): `official or developer verified` / `corroborated (press…)` / `tracker-only` / `unresolved`;
+  - `delivery` (development stage): `operational` / `under construction` / `financed / FID` / `permitted / awarded` / `early development` / `unknown` / `cancelled`.
+
+  Each delivery value comes with a `delivery_basis` stating whether the stage rests on official or developer evidence, press, or tracker status only.
+
+- **Capacity columns.** These are an additive split of `confirmed_counted_mw`:
+
+  `verified_operational_2025_mw` + `tracker_reported_operational_2025_mw` + `verified_post2025_mw` + `conditional_prospective_mw` + `terminal_mw`
+
+  `of_which_commissioning_period_unresolved_mw` is a subset of `conditional_prospective_mw`. Nakwol, for example, has 5.7 MW verified operating and 359.1 MW unresolved, labelled `allocation_assumption`.
+
+- **Observed dates.** `published_original_cod` (the earliest published statement found), `latest_published_cod` and `actual_cod_published` come only from non-tracker evidence. GEM years are kept in the `tracker_*` columns.
+
+- **Modelled dates.** `scenario_cod_central_<basis>`, `scenario_cod_basis_central_<basis>` and `scenario_cod_reference_central_<basis>`. The reference is either an evidence ID or a `config/phase2.yaml lead_times_years.<tech>.<anchor>.<bound>` key.
+
+- **Missing information** is written as `not documented`. This means nothing was found in the sources searched; it is not evidence of absence.
+
+**Sheets:**
+
+| Sheet | Grain | Contents |
+|---|---|---|
+| 1 Project Overview | Confirmed unique record (372) | Names (EN/KO), technology, province, developer, the three assessments, status and date, capacity split, milestones, award MW, cost, observed and modelled CODs, unresolved issues, up to 3 source links |
+| 2 Full Project Database | Every record (386) | Overview columns, four buckets, decision ID and all audited `projects.csv` attributes (`db_*`) |
+| 3 Top 50 Future Projects | Confirmed non-terminal pipeline | Top 50 by pipeline MW with share and cumulative share; Top 25 / Top 50 share table; largest tracker-only projects |
+| 4 Further Research | Material gap | 103 unsearched material projects plus other evidence gaps, ranked by impact tier, maturity, then MW; missing items, first document to search, official sources, scenario impact |
+| 5 Commissioning History | Statement / scenario row | Observed and tracker commissioning statements with source links; a separate block of modelled scenario years with their references |
+| 6 Investment and Financing | Project / statement | Cost, financing commitment, FID, award, offtake (`not documented` where missing); statement-level evidence |
+| 7 Duplicates Umbrellas Overlap | Record / group / programme | Original MW against counted, excluded, potential and unallocated MW; the curated decision with its evidence; unresolved groups; umbrella programmes; duplicates |
+| 8 Sources and Evidence | Source / evidence row | Source register (URL, publisher, dates, licence, SHA-256); every non-tracker evidence row; GEM evidence summarised per project |
+| 9 Summary Dashboard | Technology and other cuts | Separate capacity concepts (never cross-added); before/after by status; evidence quality, evidence level and delivery stage; scenario-eligible named additions; umbrella programmes; reconciliation checks |

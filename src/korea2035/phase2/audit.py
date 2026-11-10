@@ -236,12 +236,16 @@ def adjustment_ledger(base: pd.DataFrame, P: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def status_class(df: pd.DataFrame) -> np.ndarray:
+    """End-2025 status class used by every audit and register table."""
+    op = df["operational_by_2025_verified"].astype(bool) | df["operational_by_2025_tracker"].astype(bool)
+    term = df["terminal_state"].notna() | df["tracker_terminal"].notna()
+    unknown = df["status_summary"].astype(str).str.startswith("unknown")
+    return np.where(op, "operational_2025", np.where(term, "terminal", np.where(unknown, "status_unknown", "pipeline")))
+
+
 def before_after(base: pd.DataFrame, P: pd.DataFrame) -> pd.DataFrame:
-    def status(df):
-        op = df["operational_by_2025_verified"].astype(bool) | df["operational_by_2025_tracker"].astype(bool)
-        term = df["terminal_state"].notna() | df["tracker_terminal"].notna()
-        unknown = df["status_summary"].astype(str).str.startswith("unknown")
-        return np.where(op, "operational_2025", np.where(term, "terminal", np.where(unknown, "status_unknown", "pipeline")))
+    status = status_class
     b = base.assign(status=status(base))
     a = P.assign(status=status(P))
     rows = []

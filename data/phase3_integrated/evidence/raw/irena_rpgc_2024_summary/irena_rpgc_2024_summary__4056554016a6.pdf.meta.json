@@ -1,0 +1,9 @@
+{
+  "retrieval_method": "HTTP GET (identified client)",
+  "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf",
+  "retrieved_at_utc": "2026-11-10T00:00:00+00:00",
+  "original_filename": "irena_rpgc_2024_summary.pdf",
+  "archived_filename": "irena_rpgc_2024_summary__4056554016a6.pdf",
+  "sha256": "4056554016a640a2ffd47a9c437f3ea238c6d84bb6bd79647a45861743dcdd75",
+  "bytes": 2593567
+}

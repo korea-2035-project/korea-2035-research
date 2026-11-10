@@ -1,0 +1,21 @@
+parameter,uncertainty_class,side,base_config,re_achieved_twh,delta_re_twh,re_share_pct,delta_share_pp,shortfall_twh,delta_shortfall_twh,added_gw,required_multiplier,delta_required_multiplier,capex_bn_usd,target_achieved,status_changed
+2035 demand (10th-plan vintage / stress),scenario,low,C-C3 plan rates | B_official,165.261,-2.84217e-14,25.0503,1.15138,32.654,-9.535,67.6667,1.32812,-0.0927734,66.8383,False,False
+2035 demand (10th-plan vintage / stress),scenario,high,C-C3 plan rates | B_official,165.261,0,23.0027,-0.896252,50.2719,8.08287,67.6667,1.50391,0.0830078,66.8383,False,False
+"solar CF (2018-25 min/max, KPX basis)",statistical,low,C-C3 plan rates | B_official,159.896,-5.36479,23.1231,-0.77582,47.5538,5.36479,67.6667,1.48926,0.0683594,66.8383,False,False
+"solar CF (2018-25 min/max, KPX basis)",statistical,high,C-C3 plan rates | B_official,171.153,5.89249,24.751,0.852132,36.2965,-5.89249,67.6667,1.35254,-0.0683594,66.8383,False,False
+wind CF (2018-25 min/max),statistical,low,C-C3 plan rates | B_official,156.805,-8.45552,22.6761,-1.22278,50.6446,8.45552,67.6667,1.55762,0.136719,66.8383,False,False
+wind CF (2018-25 min/max),statistical,high,C-C3 plan rates | B_official,168.837,3.5758,24.416,0.517107,38.6132,-3.5758,67.6667,1.37207,-0.0488281,66.8383,False,False
+offshore CF (0.233 / 0.42 external),scenario,low,C-C3 plan rates | B_official,161.97,-3.29092,23.423,-0.47591,45.48,3.29092,67.6667,1.45508,0.0341797,66.8383,False,False
+offshore CF (0.233 / 0.42 external),scenario,high,C-C3 plan rates | B_official,171.155,5.89418,24.7513,0.852377,36.2949,-5.89418,67.6667,1.3623,-0.0585938,66.8383,False,False
+non-VRE renewables (2018-25 min/max),statistical,low,C-C3 plan rates | B_official,159.294,-5.96719,23.036,-0.862935,48.1562,5.96719,67.6667,1.47949,0.0585938,66.8383,False,False
+non-VRE renewables (2018-25 min/max),statistical,high,C-C3 plan rates | B_official,166.701,1.4397,24.1071,0.208199,40.7493,-1.4397,67.6667,1.40625,-0.0146484,66.8383,False,False
+named-project commissioning delay (+2y / none),scenario,low,C-C3 plan rates | B_official,165.261,0,23.8989,0,42.189,0,67.6667,1.4209,0,66.8383,False,False
+named-project commissioning delay (+2y / none),scenario,high,C-C3 plan rates | B_official,165.261,0,23.8989,0,42.189,0,67.6667,1.4209,0,66.8383,False,False
+retirements (25-yr life / none),scenario,low,C-C3 plan rates | B_official,163.854,-1.40713,23.6954,-0.20349,43.5962,1.40713,67.6667,1.43555,0.0146484,66.8383,False,False
+retirements (25-yr life / none),scenario,high,C-C3 plan rates | B_official,165.261,0,23.8989,0,42.189,0,67.6667,1.4209,0,66.8383,False,False
+2035 commissioning availability (a=0 / a=1),scenario,low,C-C3 plan rates | B_official,160.703,-4.55773,23.2398,-0.659108,46.7468,4.55773,61.9333,1.48926,0.0683594,61.8732,False,False
+2035 commissioning availability (a=0 / a=1),scenario,high,C-C3 plan rates | B_official,169.819,4.55773,24.558,0.659108,37.6313,-4.55773,67.6667,1.3623,-0.0585938,66.8383,False,False
+statistical coverage (KPX / Ember CFs),structural (definition),low,C-C3 plan rates | B_official,165.261,0,23.8989,0,42.189,0,67.6667,1.4209,0,66.8383,False,False
+statistical coverage (KPX / Ember CFs),structural (definition),high,C-C3 plan rates | B_official,186.897,21.6361,27.0278,3.12887,20.5529,-21.6361,67.6667,1.19141,-0.229492,66.8383,False,False
+evidence tier (C2 / C4),scenario,low,C-C3 plan rates | B_official,164.986,-0.275044,23.8591,-0.039775,42.4641,0.275044,67.6667,1.42578,0.00488281,66.1863,False,False
+evidence tier (C2 / C4),scenario,high,C-C3 plan rates | B_official,179.542,14.2809,25.9641,2.06521,27.9081,-14.2809,67.6667,1.24023,-0.180664,103.285,False,False

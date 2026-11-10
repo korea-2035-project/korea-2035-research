@@ -1,0 +1,2 @@
+basis,regime_start,n_pairs,corr_dR_dE,R_2035_trend_twh,E_2035_trend_twh,Q2_twh,var_R,var_E,cov_RE,var_Q2,Q2_pi95_low,Q2_pi95_high,independence_var_Q2,note
+Ember (paired post-regime differences),2013,13,0.272681,109.841,702.168,100.81,105.302,2073.43,127.414,215.462,72.0399,129.579,291.911,joint uncertainty from paired differences; 10-yr horizon unvalidated

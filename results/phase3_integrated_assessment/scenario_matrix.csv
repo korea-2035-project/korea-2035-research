@@ -1,0 +1,49 @@
+demand_case,deployment_condition,variant,e_2035_twh,re_achieved_twh,re_share_pct,surplus_or_shortfall_twh,shortfall_pp,target_achieved,binding_constraints,weak_evidence_share_of_re_pct
+A_constant,historical installation rates (B-e1),central,593.571,102.705,17.303,-75.366,12.697,False,envelope:offshore;envelope:onshore;envelope:solar,0
+A_constant,historical installation rates (B-e1),CF low,593.571,96.4572,16.2503,-81.6142,13.7497,False,envelope:offshore;envelope:onshore;envelope:solar,0
+A_constant,historical installation rates (B-e1),CF high,593.571,108.829,18.3345,-69.2428,11.6655,False,envelope:offshore;envelope:onshore;envelope:solar,0
+A_constant,accelerated: plan-implied rates (B-e4),central,593.571,173.359,29.206,-4.71279,0.793972,False,envelope:solar;envelope:wind,0
+A_constant,accelerated: plan-implied rates (B-e4),CF low,593.571,153.605,25.8781,-24.4662,4.12186,False,envelope:solar;envelope:wind,0
+A_constant,accelerated: plan-implied rates (B-e4),CF high,593.571,178.071,30,0,0,True,envelope:solar;envelope:wind,0
+A_constant,evidence pipeline C2 + historical rates,central,593.571,115.776,19.505,-62.2954,10.495,False,envelope:onshore;envelope:solar;project_mw,9.65162
+A_constant,evidence pipeline C2 + historical rates,CF low,593.571,106.609,17.9606,-71.4627,12.0394,False,envelope:onshore;envelope:solar;project_mw,8.14068
+A_constant,evidence pipeline C2 + historical rates,CF high,593.571,127.127,21.4174,-50.9439,8.58261,False,envelope:onshore;envelope:solar;project_mw,12.3057
+A_constant,evidence pipeline C2 + historical rates,named delay +1y,593.571,115.776,19.505,-62.2954,10.495,False,envelope:onshore;envelope:solar;project_mw,9.65162
+A_constant,evidence pipeline C2 + historical rates,named delay +2y,593.571,115.776,19.505,-62.2954,10.495,False,envelope:onshore;envelope:solar;project_mw,9.65162
+A_constant,expanded conditional pipeline C4 + plan rates,central,593.571,178.071,30,0,0,True,envelope:solar;envelope:wind;project_mw,37.6739
+A_constant,expanded conditional pipeline C4 + plan rates,CF low,593.571,157.771,26.5799,-20.3005,3.42006,False,envelope:solar;envelope:wind;project_mw,33.2779
+A_constant,expanded conditional pipeline C4 + plan rates,CF high,593.571,178.071,30,0,0,True,envelope:solar;envelope:wind;project_mw,51.4913
+A_constant,expanded conditional pipeline C4 + plan rates,named delay +1y,593.571,176.257,29.6943,-1.81482,0.305745,False,envelope:solar;envelope:wind;project_mw,30.3848
+A_constant,expanded conditional pipeline C4 + plan rates,named delay +2y,593.571,174.066,29.3253,-4.00498,0.674726,False,envelope:solar;envelope:wind;project_mw,26.4369
+B_official,historical installation rates (B-e1),central,691.5,102.705,14.8526,-104.745,15.1474,False,envelope:offshore;envelope:onshore;envelope:solar,0
+B_official,historical installation rates (B-e1),CF low,691.5,96.4572,13.949,-110.993,16.051,False,envelope:offshore;envelope:onshore;envelope:solar,0
+B_official,historical installation rates (B-e1),CF high,691.5,108.829,15.7381,-98.6214,14.2619,False,envelope:offshore;envelope:onshore;envelope:solar,0
+B_official,accelerated: plan-implied rates (B-e4),central,691.5,173.359,25.0699,-34.0914,4.93006,False,envelope:solar;envelope:wind,0
+B_official,accelerated: plan-implied rates (B-e4),CF low,691.5,153.605,22.2133,-53.8448,7.78666,False,envelope:solar;envelope:wind,0
+B_official,accelerated: plan-implied rates (B-e4),CF high,691.5,198.349,28.6839,-9.10067,1.31608,False,envelope:solar;envelope:wind,0
+B_official,evidence pipeline C2 + historical rates,central,691.5,115.776,16.7427,-91.674,13.2573,False,envelope:onshore;envelope:solar;project_mw,9.65162
+B_official,evidence pipeline C2 + historical rates,CF low,691.5,106.609,15.417,-100.841,14.583,False,envelope:onshore;envelope:solar;project_mw,8.14068
+B_official,evidence pipeline C2 + historical rates,CF high,691.5,127.127,18.3843,-80.3225,11.6157,False,envelope:onshore;envelope:solar;project_mw,12.3057
+B_official,evidence pipeline C2 + historical rates,named delay +1y,691.5,115.776,16.7427,-91.674,13.2573,False,envelope:onshore;envelope:solar;project_mw,9.65162
+B_official,evidence pipeline C2 + historical rates,named delay +2y,691.5,115.776,16.7427,-91.674,13.2573,False,envelope:onshore;envelope:solar;project_mw,9.65162
+B_official,expanded conditional pipeline C4 + plan rates,central,691.5,179.542,25.9641,-27.9081,4.03588,False,envelope:solar;envelope:wind;project_mw,37.3654
+B_official,expanded conditional pipeline C4 + plan rates,CF low,691.5,157.771,22.8158,-49.679,7.18424,False,envelope:solar;envelope:wind;project_mw,33.2779
+B_official,expanded conditional pipeline C4 + plan rates,CF high,691.5,207.45,30,0,0,True,envelope:solar;envelope:wind;project_mw,44.5383
+B_official,expanded conditional pipeline C4 + plan rates,named delay +1y,691.5,176.257,25.489,-31.1934,4.51097,False,envelope:solar;envelope:wind;project_mw,30.3848
+B_official,expanded conditional pipeline C4 + plan rates,named delay +2y,691.5,174.066,25.1723,-33.3836,4.8277,False,envelope:solar;envelope:wind;project_mw,26.4369
+S_stress,historical installation rates (B-e1),central,718.443,102.705,14.2956,-112.827,15.7044,False,envelope:offshore;envelope:onshore;envelope:solar,0
+S_stress,historical installation rates (B-e1),CF low,718.443,96.4572,13.4259,-119.076,16.5741,False,envelope:offshore;envelope:onshore;envelope:solar,0
+S_stress,historical installation rates (B-e1),CF high,718.443,108.829,15.1478,-106.704,14.8522,False,envelope:offshore;envelope:onshore;envelope:solar,0
+S_stress,accelerated: plan-implied rates (B-e4),central,718.443,173.359,24.1298,-42.1742,5.87023,False,envelope:solar;envelope:wind,0
+S_stress,accelerated: plan-implied rates (B-e4),CF low,718.443,153.605,21.3803,-61.9276,8.6197,False,envelope:solar;envelope:wind,0
+S_stress,accelerated: plan-implied rates (B-e4),CF high,718.443,198.349,27.6082,-17.1835,2.39178,False,envelope:solar;envelope:wind,0
+S_stress,evidence pipeline C2 + historical rates,central,718.443,115.776,16.1149,-99.7568,13.8851,False,envelope:onshore;envelope:solar;project_mw,9.65162
+S_stress,evidence pipeline C2 + historical rates,CF low,718.443,106.609,14.8389,-108.924,15.1611,False,envelope:onshore;envelope:solar;project_mw,8.14068
+S_stress,evidence pipeline C2 + historical rates,CF high,718.443,127.127,17.6949,-88.4054,12.3051,False,envelope:onshore;envelope:solar;project_mw,12.3057
+S_stress,evidence pipeline C2 + historical rates,named delay +1y,718.443,115.776,16.1149,-99.7568,13.8851,False,envelope:onshore;envelope:solar;project_mw,9.65162
+S_stress,evidence pipeline C2 + historical rates,named delay +2y,718.443,115.776,16.1149,-99.7568,13.8851,False,envelope:onshore;envelope:solar;project_mw,9.65162
+S_stress,expanded conditional pipeline C4 + plan rates,central,718.443,179.542,24.9904,-35.991,5.00959,False,envelope:solar;envelope:wind;project_mw,37.3654
+S_stress,expanded conditional pipeline C4 + plan rates,CF low,718.443,157.771,21.9601,-57.7619,8.03988,False,envelope:solar;envelope:wind;project_mw,33.2779
+S_stress,expanded conditional pipeline C4 + plan rates,CF high,718.443,211.884,29.4922,-3.64841,0.507822,False,envelope:solar;envelope:wind;project_mw,43.5836
+S_stress,expanded conditional pipeline C4 + plan rates,named delay +1y,718.443,176.257,24.5331,-39.2763,5.46686,False,envelope:solar;envelope:wind;project_mw,30.3848
+S_stress,expanded conditional pipeline C4 + plan rates,named delay +2y,718.443,174.066,24.2283,-41.4664,5.77171,False,envelope:solar;envelope:wind;project_mw,26.4369

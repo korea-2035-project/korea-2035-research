@@ -1,0 +1,37 @@
+tighter,looser,demand_case,s_tighter,s_looser,monotone,nesting_basis
+C-C1 hist rates,C-C2 hist rates,A_constant,73.4697,62.2954,True,C1 within C2
+C-C1 hist rates,C-C2 hist rates,V_bp10_interp,93.3132,82.139,True,C1 within C2
+C-C1 hist rates,C-C2 hist rates,B_official,102.848,91.674,True,C1 within C2
+C-C1 hist rates,C-C2 hist rates,S_stress,110.931,99.7568,True,C1 within C2
+C-C1 peak rates,C-C2 peak rates,A_constant,62.7372,51.563,True,C1 within C2
+C-C1 peak rates,C-C2 peak rates,V_bp10_interp,82.5808,71.4065,True,C1 within C2
+C-C1 peak rates,C-C2 peak rates,B_official,92.1158,80.9415,True,C1 within C2
+C-C1 peak rates,C-C2 peak rates,S_stress,100.199,89.0244,True,C1 within C2
+C-C1 plan rates,C-C2 plan rates,A_constant,16.3341,13.0855,True,C1 within C2
+C-C1 plan rates,C-C2 plan rates,V_bp10_interp,36.1777,32.9291,True,C1 within C2
+C-C1 plan rates,C-C2 plan rates,B_official,45.7127,42.4641,True,C1 within C2
+C-C1 plan rates,C-C2 plan rates,S_stress,53.7955,50.547,True,C1 within C2
+C-C3 hist rates,C-C4 hist rates,A_constant,61.3493,0,True,C3 within C4
+C-C3 hist rates,C-C4 hist rates,V_bp10_interp,81.1929,9.84769,True,C3 within C4
+C-C3 hist rates,C-C4 hist rates,B_official,90.7279,19.3827,True,C3 within C4
+C-C3 hist rates,C-C4 hist rates,S_stress,98.8108,27.4656,True,C3 within C4
+C-C3 peak rates,C-C4 peak rates,A_constant,50.6169,0,True,C3 within C4
+C-C3 peak rates,C-C4 peak rates,V_bp10_interp,70.4605,0,True,C3 within C4
+C-C3 peak rates,C-C4 peak rates,B_official,79.9955,8.65026,True,C3 within C4
+C-C3 peak rates,C-C4 peak rates,S_stress,88.0783,16.7331,True,C3 within C4
+C-C3 plan rates,C-C4 plan rates,A_constant,12.8105,0,True,C3 within C4
+C-C3 plan rates,C-C4 plan rates,V_bp10_interp,32.654,18.3731,True,C3 within C4
+C-C3 plan rates,C-C4 plan rates,B_official,42.189,27.9081,True,C3 within C4
+C-C3 plan rates,C-C4 plan rates,S_stress,50.2719,35.991,True,C3 within C4
+B-e2 max 5-yr,B-e3 peak,A_constant,74.7521,63.2605,True,e2_max_5yr within e3_peak
+B-e2 max 5-yr,B-e3 peak,V_bp10_interp,94.5957,83.104,True,e2_max_5yr within e3_peak
+B-e2 max 5-yr,B-e3 peak,B_official,104.131,92.639,True,e2_max_5yr within e3_peak
+B-e2 max 5-yr,B-e3 peak,S_stress,112.214,100.722,True,e2_max_5yr within e3_peak
+B-e1 sustained,B-e3 peak,A_constant,75.366,63.2605,True,e1_sustained_median within e3_peak
+B-e1 sustained,B-e3 peak,V_bp10_interp,95.2096,83.104,True,e1_sustained_median within e3_peak
+B-e1 sustained,B-e3 peak,B_official,104.745,92.639,True,e1_sustained_median within e3_peak
+B-e1 sustained,B-e3 peak,S_stress,112.827,100.722,True,e1_sustained_median within e3_peak
+A-market,A-technical,A_constant,0,0,True,A-market within A-technical
+A-market,A-technical,V_bp10_interp,0,0,True,A-market within A-technical
+A-market,A-technical,B_official,0,0,True,A-market within A-technical
+A-market,A-technical,S_stress,0,0,True,A-market within A-technical

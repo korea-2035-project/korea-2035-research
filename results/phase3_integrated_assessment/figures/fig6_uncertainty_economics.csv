@@ -1,0 +1,23 @@
+parameter,high,low,kind,swing,deployment,demand_case,total_capex_bn_usd2024
+named-project commissioning delay (+2y / none),0,0,tornado,0,,,
+retirements (25-yr life / none),0,1.40713,tornado,1.40713,,,
+non-VRE renewables (2018-25 min/max),-1.4397,5.96719,tornado,7.40689,,,
+2035 commissioning availability (a=0 / a=1),-4.55773,4.55773,tornado,9.11547,,,
+offshore CF (0.233 / 0.42 external),-5.89418,3.29092,tornado,9.1851,,,
+"solar CF (2018-25 min/max, KPX basis)",-5.89249,5.36479,tornado,11.2573,,,
+wind CF (2018-25 min/max),-3.5758,8.45552,tornado,12.0313,,,
+evidence tier (C2 / C4),-14.2809,0.275044,tornado,14.5559,,,
+2035 demand (10th-plan vintage / stress),8.08287,-9.535,tornado,17.6179,,,
+statistical coverage (KPX / Ember CFs),-21.6361,0,tornado,21.6361,,,
+,,,capex,,A-market,A_constant,61.7729
+,,,capex,,B-e4 plan-implied,A_constant,88.6287
+,,,capex,,C-C3 plan rates,A_constant,66.8383
+,,,capex,,A-market,V_bp10_interp,72.1937
+,,,capex,,B-e4 plan-implied,V_bp10_interp,88.6287
+,,,capex,,C-C3 plan rates,V_bp10_interp,66.8383
+,,,capex,,A-market,B_official,77.201
+,,,capex,,B-e4 plan-implied,B_official,88.6287
+,,,capex,,C-C3 plan rates,B_official,66.8383
+,,,capex,,A-market,S_stress,81.4457
+,,,capex,,B-e4 plan-implied,S_stress,88.6287
+,,,capex,,C-C3 plan rates,S_stress,66.8383

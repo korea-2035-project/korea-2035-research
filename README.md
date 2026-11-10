@@ -205,6 +205,41 @@ not predictions. There is no optimisation and no Monte Carlo.
 The 11th Basic Plan's annual 2035 value (691.5 TWh, KEEI compilation of MOTIE 2025) is archived in
 `data/phase3b/evidence/`.
 
+## Integrated H1–H4 assessment
+
+```bash
+python scripts/run_integrated_assessment.py   # ~3 min: regressions, demand cases, evidence-constrained LP, uncertainty, indicative CAPEX
+```
+
+The assessment asks how much South Korea must accelerate renewable deployment beyond its historical
+performance, and whether its evidence-supported pipeline is sufficient under uncertainty in demand,
+delivery and performance.
+
+**Accounting bases.** Official/KPX accounting (2025: 57.29 TWh strict renewables / 593.57 TWh) is the
+principal basis. Ember is a separate sensitivity and is never mixed with KPX.
+
+**Annual LP (2026–2035).**
+- Named projects (Phase 2B tiers C1–C4) are optional commissioning variables within their eligibility
+  windows.
+- Annual installation limits apply to named and unnamed additions together.
+- Resource potential bounds Model A only.
+- Stage 1 minimises the shortfall. Stage 2 runs two independent objectives: minimum GW and minimum
+  indicative CAPEX.
+
+**Outputs:**
+- tables in `results/phase3_integrated_assessment/`, including `capacity_ledger.csv`;
+- six vector PDF figures, each with its plot CSV, in `results/phase3_integrated_assessment/figures/`;
+- the report, method documents and LaTeX files in `research/phase3_integrated_assessment/`.
+
+**Evidence.** New external evidence is archived in `data/phase3_integrated/evidence/`:
+- IRENA 2024 costs and capacity factors;
+- the 10th Basic Plan;
+- secondary-reported KEA potentials;
+- the cited Korean offshore capacity-factor assumption.
+
+**Status of the results.** They are conditional, scenario-based results, not forecasts. No
+commissioning probabilities are assigned, and economic feasibility beyond indicative CAPEX is unresolved.
+
 ## Evidence chain
 
 You can trace any result back to its official source:

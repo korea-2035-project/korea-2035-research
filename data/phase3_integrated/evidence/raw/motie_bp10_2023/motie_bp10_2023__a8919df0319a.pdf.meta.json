@@ -1,0 +1,9 @@
+{
+  "retrieval_method": "HTTP GET (identified client)",
+  "url": "https://cdn.climatepolicyradar.org/navigator/KOR/2023/10th-basic-energy-plan-for-electricity-supply-and-demand-2022-2036_21bd759b4220ad80fff4636b5a4ccd7b.pdf",
+  "retrieved_at_utc": "2026-11-10T00:00:00+00:00",
+  "original_filename": "motie_bp10_2023.pdf",
+  "archived_filename": "motie_bp10_2023__a8919df0319a.pdf",
+  "sha256": "a8919df0319a302ea97cf2f422dd6ae8720fb4828f16b8ab4c5295fd2235190b",
+  "bytes": 4321528
+}

@@ -1,0 +1,49 @@
+scenario,e_2035_twh,re_achieved_twh,re_share_pct,shortfall_twh,shortfall_pp,target_achieved,envelope_multiplier,deployment,pathway
+B_official|CF central|delay 0,691.5,165.261,23.8989,42.189,6.10109,False,1,C-C3 plan rates,shared robust
+B_official|CF central|delay 0,691.5,165.261,23.8989,42.189,6.10109,False,1,C-C3 plan rates,scenario-specific
+B_official|CF central|delay 1,691.5,165.261,23.8989,42.189,6.10109,False,1,C-C3 plan rates,shared robust
+B_official|CF central|delay 1,691.5,165.261,23.8989,42.189,6.10109,False,1,C-C3 plan rates,scenario-specific
+B_official|CF low|delay 0,691.5,148.15,21.4244,59.3003,8.5756,False,1,C-C3 plan rates,shared robust
+B_official|CF low|delay 0,691.5,148.15,21.4244,59.3003,8.5756,False,1,C-C3 plan rates,scenario-specific
+B_official|CF low|delay 1,691.5,148.15,21.4244,59.3003,8.5756,False,1,C-C3 plan rates,shared robust
+B_official|CF low|delay 1,691.5,148.15,21.4244,59.3003,8.5756,False,1,C-C3 plan rates,scenario-specific
+S_stress|CF central|delay 0,718.443,165.261,23.0027,50.2719,6.99734,False,1,C-C3 plan rates,shared robust
+S_stress|CF central|delay 0,718.443,165.261,23.0027,50.2719,6.99734,False,1,C-C3 plan rates,scenario-specific
+S_stress|CF central|delay 1,718.443,165.261,23.0027,50.2719,6.99734,False,1,C-C3 plan rates,shared robust
+S_stress|CF central|delay 1,718.443,165.261,23.0027,50.2719,6.99734,False,1,C-C3 plan rates,scenario-specific
+S_stress|CF low|delay 0,718.443,148.15,20.6209,67.3831,9.37905,False,1,C-C3 plan rates,shared robust
+S_stress|CF low|delay 0,718.443,148.15,20.6209,67.3831,9.37905,False,1,C-C3 plan rates,scenario-specific
+S_stress|CF low|delay 1,718.443,148.15,20.6209,67.3831,9.37905,False,1,C-C3 plan rates,shared robust
+S_stress|CF low|delay 1,718.443,148.15,20.6209,67.3831,9.37905,False,1,C-C3 plan rates,scenario-specific
+B_official|CF central|delay 0,691.5,207.655,30.0297,0,0,True,1.4209,C-C3 plan rates,shared robust
+B_official|CF central|delay 0,691.5,207.45,30,0,0,True,1.4209,C-C3 plan rates,scenario-specific
+B_official|CF central|delay 1,691.5,207.655,30.0297,0,0,True,1.4209,C-C3 plan rates,shared robust
+B_official|CF central|delay 1,691.5,207.45,30,0,0,True,1.4209,C-C3 plan rates,scenario-specific
+B_official|CF low|delay 0,691.5,185.302,26.7971,22.1478,3.20286,False,1.4209,C-C3 plan rates,shared robust
+B_official|CF low|delay 0,691.5,185.302,26.7971,22.1478,3.20286,False,1.4209,C-C3 plan rates,scenario-specific
+B_official|CF low|delay 1,691.5,185.302,26.7971,22.1478,3.20286,False,1.4209,C-C3 plan rates,shared robust
+B_official|CF low|delay 1,691.5,185.302,26.7971,22.1478,3.20286,False,1.4209,C-C3 plan rates,scenario-specific
+S_stress|CF central|delay 0,718.443,207.655,28.9035,7.87747,1.09646,False,1.4209,C-C3 plan rates,shared robust
+S_stress|CF central|delay 0,718.443,207.655,28.9035,7.87747,1.09646,False,1.4209,C-C3 plan rates,scenario-specific
+S_stress|CF central|delay 1,718.443,207.655,28.9035,7.87747,1.09646,False,1.4209,C-C3 plan rates,shared robust
+S_stress|CF central|delay 1,718.443,207.655,28.9035,7.87747,1.09646,False,1.4209,C-C3 plan rates,scenario-specific
+S_stress|CF low|delay 0,718.443,185.302,25.7922,30.2307,4.2078,False,1.4209,C-C3 plan rates,shared robust
+S_stress|CF low|delay 0,718.443,185.302,25.7922,30.2307,4.2078,False,1.4209,C-C3 plan rates,scenario-specific
+S_stress|CF low|delay 1,718.443,185.302,25.7922,30.2307,4.2078,False,1.4209,C-C3 plan rates,shared robust
+S_stress|CF low|delay 1,718.443,185.302,25.7922,30.2307,4.2078,False,1.4209,C-C3 plan rates,scenario-specific
+B_official|CF central|delay 0,691.5,242.167,35.0205,0,0,True,1.76563,C-C3 plan rates,shared robust
+B_official|CF central|delay 0,691.5,207.45,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific
+B_official|CF central|delay 1,691.5,242.167,35.0205,0,0,True,1.76563,C-C3 plan rates,shared robust
+B_official|CF central|delay 1,691.5,207.45,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific
+B_official|CF low|delay 0,691.5,215.533,31.1689,0,0,True,1.76563,C-C3 plan rates,shared robust
+B_official|CF low|delay 0,691.5,207.45,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific
+B_official|CF low|delay 1,691.5,215.533,31.1689,0,0,True,1.76563,C-C3 plan rates,shared robust
+B_official|CF low|delay 1,691.5,207.45,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific
+S_stress|CF central|delay 0,718.443,242.167,33.7071,0,0,True,1.76563,C-C3 plan rates,shared robust
+S_stress|CF central|delay 0,718.443,215.533,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific
+S_stress|CF central|delay 1,718.443,242.167,33.7071,0,0,True,1.76563,C-C3 plan rates,shared robust
+S_stress|CF central|delay 1,718.443,215.533,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific
+S_stress|CF low|delay 0,718.443,215.533,30,0,0,True,1.76563,C-C3 plan rates,shared robust
+S_stress|CF low|delay 0,718.443,215.533,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific
+S_stress|CF low|delay 1,718.443,215.533,30,0,0,True,1.76563,C-C3 plan rates,shared robust
+S_stress|CF low|delay 1,718.443,215.533,30,0,0,True,1.76563,C-C3 plan rates,scenario-specific

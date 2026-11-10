@@ -1,0 +1,457 @@
+deployment,demand_case,objective,tech,named_gw,unnamed_gw,retired_gw,stock_2035_gw,avg_2035_gw
+A-market,A_constant,min_capex,offshore,0,0,0,0.246,0.246
+A-market,A_constant,min_capex,onshore,0,0,0,2.20463,2.20463
+A-market,A_constant,min_capex,solar,0,89.3964,0,119.743,119.743
+A-market,A_constant,min_gw,offshore,0,44.7603,0,45.0063,45.0063
+A-market,A_constant,min_gw,onshore,0,0,0,2.20463,2.20463
+A-market,A_constant,min_gw,solar,0,0,0,30.3464,30.3464
+A-market,B_official,min_capex,offshore,0,0,0,0.246,0.246
+A-market,B_official,min_capex,onshore,0,0,0,2.20463,2.20463
+A-market,B_official,min_capex,solar,0,111.724,0,142.07,142.07
+A-market,B_official,min_gw,offshore,0,45.0356,0,45.2816,45.2816
+A-market,B_official,min_gw,onshore,0,15.373,0,17.5777,17.5777
+A-market,B_official,min_gw,solar,0,0,0,30.3464,30.3464
+A-market,S_stress,min_capex,offshore,0,0,0,0.246,0.246
+A-market,S_stress,min_capex,onshore,0,0,0,2.20463,2.20463
+A-market,S_stress,min_capex,solar,0,117.866,0,148.213,148.213
+A-market,S_stress,min_gw,offshore,0,45.0356,0,45.2816,45.2816
+A-market,S_stress,min_gw,onshore,0,19.7094,0,21.914,21.914
+A-market,S_stress,min_gw,solar,0,0,0,30.3464,30.3464
+A-market,V_bp10_interp,min_capex,offshore,0,0,0,0.246,0.246
+A-market,V_bp10_interp,min_capex,onshore,0,0,0,2.20463,2.20463
+A-market,V_bp10_interp,min_capex,solar,0,104.477,0,134.824,134.824
+A-market,V_bp10_interp,min_gw,offshore,0,45.0356,0,45.2816,45.2816
+A-market,V_bp10_interp,min_gw,onshore,0,10.2577,0,12.4623,12.4623
+A-market,V_bp10_interp,min_gw,solar,0,0,0,30.3464,30.3464
+A-technical,A_constant,min_capex,offshore,0,0,0,0.246,0.246
+A-technical,A_constant,min_capex,onshore,0,0,0,2.20463,2.20463
+A-technical,A_constant,min_capex,solar,0,89.3964,0,119.743,119.743
+A-technical,A_constant,min_gw,offshore,0,44.7603,0,45.0063,45.0063
+A-technical,A_constant,min_gw,onshore,0,0,0,2.20463,2.20463
+A-technical,A_constant,min_gw,solar,0,0,0,30.3464,30.3464
+A-technical,B_official,min_capex,offshore,0,0,0,0.246,0.246
+A-technical,B_official,min_capex,onshore,0,0,0,2.20463,2.20463
+A-technical,B_official,min_capex,solar,0,111.724,0,142.07,142.07
+A-technical,B_official,min_gw,offshore,0,55.9394,0,56.1854,56.1854
+A-technical,B_official,min_gw,onshore,0,0,0,2.20463,2.20463
+A-technical,B_official,min_gw,solar,0,0,0,30.3464,30.3464
+A-technical,S_stress,min_capex,offshore,0,0,0,0.246,0.246
+A-technical,S_stress,min_capex,onshore,0,0,0,2.20463,2.20463
+A-technical,S_stress,min_capex,solar,0,117.866,0,148.213,148.213
+A-technical,S_stress,min_gw,offshore,0,59.015,0,59.261,59.261
+A-technical,S_stress,min_gw,onshore,0,0,0,2.20463,2.20463
+A-technical,S_stress,min_gw,solar,0,0,0,30.3464,30.3464
+A-technical,V_bp10_interp,min_capex,offshore,0,0,0,0.246,0.246
+A-technical,V_bp10_interp,min_capex,onshore,0,0,0,2.20463,2.20463
+A-technical,V_bp10_interp,min_capex,solar,0,104.477,0,134.824,134.824
+A-technical,V_bp10_interp,min_gw,offshore,0,52.3111,0,52.5571,52.5571
+A-technical,V_bp10_interp,min_gw,onshore,0,0,0,2.20463,2.20463
+A-technical,V_bp10_interp,min_gw,solar,0,0,0,30.3464,30.3464
+B-e1 sustained,A_constant,min_capex,offshore,0,0.0299992,0,0.275999,0.2735
+B-e1 sustained,A_constant,min_capex,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,A_constant,min_capex,solar,0,31.4772,0,61.8236,60.2497
+B-e1 sustained,A_constant,min_gw,offshore,0,0.03,0,0.276,0.2735
+B-e1 sustained,A_constant,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,A_constant,min_gw,solar,0,31.4772,0,61.8236,60.2497
+B-e1 sustained,B_official,min_capex,offshore,0,0.0299992,0,0.275999,0.2735
+B-e1 sustained,B_official,min_capex,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,B_official,min_capex,solar,0,31.4772,0,61.8236,60.2497
+B-e1 sustained,B_official,min_gw,offshore,0,0.03,0,0.276,0.2735
+B-e1 sustained,B_official,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,B_official,min_gw,solar,0,31.4772,0,61.8236,60.2497
+B-e1 sustained,S_stress,min_capex,offshore,0,0.0299992,0,0.275999,0.2735
+B-e1 sustained,S_stress,min_capex,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,S_stress,min_capex,solar,0,31.4772,0,61.8236,60.2497
+B-e1 sustained,S_stress,min_gw,offshore,0,0.03,0,0.276,0.2735
+B-e1 sustained,S_stress,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,S_stress,min_gw,solar,0,31.4772,0,61.8236,60.2497
+B-e1 sustained,V_bp10_interp,min_capex,offshore,0,0.0299992,0,0.275999,0.2735
+B-e1 sustained,V_bp10_interp,min_capex,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,V_bp10_interp,min_capex,solar,0,31.4772,0,61.8236,60.2497
+B-e1 sustained,V_bp10_interp,min_gw,offshore,0,0.03,0,0.276,0.2735
+B-e1 sustained,V_bp10_interp,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+B-e1 sustained,V_bp10_interp,min_gw,solar,0,31.4772,0,61.8236,60.2497
+B-e2 max 5-yr,A_constant,min_capex,offshore,0,0.207599,0,0.453599,0.4363
+B-e2 max 5-yr,A_constant,min_capex,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,A_constant,min_capex,solar,0,31.6658,0,62.0121,60.4288
+B-e2 max 5-yr,A_constant,min_gw,offshore,0,0.2076,0,0.4536,0.4363
+B-e2 max 5-yr,A_constant,min_gw,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,A_constant,min_gw,solar,0,31.6658,0,62.0121,60.4288
+B-e2 max 5-yr,B_official,min_capex,offshore,0,0.207599,0,0.453599,0.4363
+B-e2 max 5-yr,B_official,min_capex,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,B_official,min_capex,solar,0,31.6658,0,62.0121,60.4288
+B-e2 max 5-yr,B_official,min_gw,offshore,0,0.2076,0,0.4536,0.4363
+B-e2 max 5-yr,B_official,min_gw,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,B_official,min_gw,solar,0,31.6658,0,62.0121,60.4288
+B-e2 max 5-yr,S_stress,min_capex,offshore,0,0.207599,0,0.453599,0.4363
+B-e2 max 5-yr,S_stress,min_capex,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,S_stress,min_capex,solar,0,31.6658,0,62.0121,60.4288
+B-e2 max 5-yr,S_stress,min_gw,offshore,0,0.2076,0,0.4536,0.4363
+B-e2 max 5-yr,S_stress,min_gw,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,S_stress,min_gw,solar,0,31.6658,0,62.0121,60.4288
+B-e2 max 5-yr,V_bp10_interp,min_capex,offshore,0,0.207599,0,0.453599,0.4363
+B-e2 max 5-yr,V_bp10_interp,min_capex,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,V_bp10_interp,min_capex,solar,0,31.6658,0,62.0121,60.4288
+B-e2 max 5-yr,V_bp10_interp,min_gw,offshore,0,0.2076,0,0.4536,0.4363
+B-e2 max 5-yr,V_bp10_interp,min_gw,onshore,0,1.57815,0,3.78278,3.70387
+B-e2 max 5-yr,V_bp10_interp,min_gw,solar,0,31.6658,0,62.0121,60.4288
+B-e3 peak,A_constant,min_capex,offshore,0,0.599999,0,0.845999,0.796
+B-e3 peak,A_constant,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,A_constant,min_capex,solar,0,39.0823,0,69.4286,67.4745
+B-e3 peak,A_constant,min_gw,offshore,0,0.6,0,0.846,0.796
+B-e3 peak,A_constant,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,A_constant,min_gw,solar,0,39.0823,0,69.4286,67.4745
+B-e3 peak,B_official,min_capex,offshore,0,0.599999,0,0.845999,0.796
+B-e3 peak,B_official,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,B_official,min_capex,solar,0,39.0823,0,69.4286,67.4745
+B-e3 peak,B_official,min_gw,offshore,0,0.6,0,0.846,0.796
+B-e3 peak,B_official,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,B_official,min_gw,solar,0,39.0823,0,69.4286,67.4745
+B-e3 peak,S_stress,min_capex,offshore,0,0.599999,0,0.845999,0.796
+B-e3 peak,S_stress,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,S_stress,min_capex,solar,0,39.0823,0,69.4286,67.4745
+B-e3 peak,S_stress,min_gw,offshore,0,0.6,0,0.846,0.796
+B-e3 peak,S_stress,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,S_stress,min_gw,solar,0,39.0823,0,69.4286,67.4745
+B-e3 peak,V_bp10_interp,min_capex,offshore,0,0.599999,0,0.845999,0.796
+B-e3 peak,V_bp10_interp,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,V_bp10_interp,min_capex,solar,0,39.0823,0,69.4286,67.4745
+B-e3 peak,V_bp10_interp,min_gw,offshore,0,0.6,0,0.846,0.796
+B-e3 peak,V_bp10_interp,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+B-e3 peak,V_bp10_interp,min_gw,solar,0,39.0823,0,69.4286,67.4745
+B-e4 plan-implied,A_constant,min_capex,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,A_constant,min_capex,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,A_constant,min_capex,solar,0,38.0333,0,68.3797,66.9464
+B-e4 plan-implied,A_constant,min_gw,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,A_constant,min_gw,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,A_constant,min_gw,solar,0,38.0333,0,68.3797,66.9464
+B-e4 plan-implied,B_official,min_capex,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,B_official,min_capex,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,B_official,min_capex,solar,0,38.0333,0,68.3797,66.9464
+B-e4 plan-implied,B_official,min_gw,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,B_official,min_gw,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,B_official,min_gw,solar,0,38.0333,0,68.3797,66.9464
+B-e4 plan-implied,S_stress,min_capex,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,S_stress,min_capex,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,S_stress,min_capex,solar,0,38.0333,0,68.3797,66.9464
+B-e4 plan-implied,S_stress,min_gw,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,S_stress,min_gw,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,S_stress,min_gw,solar,0,38.0333,0,68.3797,66.9464
+B-e4 plan-implied,V_bp10_interp,min_capex,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,V_bp10_interp,min_capex,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,V_bp10_interp,min_capex,solar,0,38.0333,0,68.3797,66.9464
+B-e4 plan-implied,V_bp10_interp,min_gw,offshore,0,17.3933,0,17.6393,16.206
+B-e4 plan-implied,V_bp10_interp,min_gw,onshore,0,12.24,0,14.4446,14.4446
+B-e4 plan-implied,V_bp10_interp,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C1 hist rates,A_constant,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,A_constant,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C1 hist rates,A_constant,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C1 hist rates,A_constant,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,A_constant,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C1 hist rates,A_constant,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C1 hist rates,B_official,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,B_official,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C1 hist rates,B_official,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C1 hist rates,B_official,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,B_official,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C1 hist rates,B_official,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C1 hist rates,S_stress,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,S_stress,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C1 hist rates,S_stress,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C1 hist rates,S_stress,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,S_stress,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C1 hist rates,S_stress,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C1 hist rates,V_bp10_interp,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,V_bp10_interp,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C1 hist rates,V_bp10_interp,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C1 hist rates,V_bp10_interp,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 hist rates,V_bp10_interp,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C1 hist rates,V_bp10_interp,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C1 peak rates,A_constant,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,A_constant,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,A_constant,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C1 peak rates,A_constant,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,A_constant,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,A_constant,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C1 peak rates,B_official,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,B_official,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,B_official,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C1 peak rates,B_official,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,B_official,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,B_official,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C1 peak rates,S_stress,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,S_stress,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,S_stress,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C1 peak rates,S_stress,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,S_stress,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,S_stress,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C1 peak rates,V_bp10_interp,min_capex,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,V_bp10_interp,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,V_bp10_interp,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C1 peak rates,V_bp10_interp,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 peak rates,V_bp10_interp,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C1 peak rates,V_bp10_interp,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C1 plan rates,A_constant,min_capex,offshore,0.749099,0,0,0.995099,0.995099
+C-C1 plan rates,A_constant,min_capex,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,A_constant,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C1 plan rates,A_constant,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 plan rates,A_constant,min_gw,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,A_constant,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C1 plan rates,B_official,min_capex,offshore,0.749099,0,0,0.995099,0.995099
+C-C1 plan rates,B_official,min_capex,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,B_official,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C1 plan rates,B_official,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 plan rates,B_official,min_gw,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,B_official,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C1 plan rates,S_stress,min_capex,offshore,0.749099,0,0,0.995099,0.995099
+C-C1 plan rates,S_stress,min_capex,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,S_stress,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C1 plan rates,S_stress,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 plan rates,S_stress,min_gw,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,S_stress,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C1 plan rates,V_bp10_interp,min_capex,offshore,0.749099,0,0,0.995099,0.995099
+C-C1 plan rates,V_bp10_interp,min_capex,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,V_bp10_interp,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C1 plan rates,V_bp10_interp,min_gw,offshore,0.7491,0,0,0.9951,0.9951
+C-C1 plan rates,V_bp10_interp,min_gw,onshore,0,28.8842,0,31.0889,29.6555
+C-C1 plan rates,V_bp10_interp,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 hist rates,A_constant,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,A_constant,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C2 hist rates,A_constant,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C2 hist rates,A_constant,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,A_constant,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C2 hist rates,A_constant,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C2 hist rates,B_official,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,B_official,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C2 hist rates,B_official,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C2 hist rates,B_official,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,B_official,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C2 hist rates,B_official,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C2 hist rates,S_stress,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,S_stress,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C2 hist rates,S_stress,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C2 hist rates,S_stress,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,S_stress,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C2 hist rates,S_stress,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C2 hist rates,V_bp10_interp,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,V_bp10_interp,min_capex,onshore,0,1.60616,0,3.81079,3.73049
+C-C2 hist rates,V_bp10_interp,min_capex,solar,0,31.4772,0,61.8236,60.2497
+C-C2 hist rates,V_bp10_interp,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 hist rates,V_bp10_interp,min_gw,onshore,0,1.60617,0,3.8108,3.73049
+C-C2 hist rates,V_bp10_interp,min_gw,solar,0,31.4772,0,61.8236,60.2497
+C-C2 peak rates,A_constant,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,A_constant,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,A_constant,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C2 peak rates,A_constant,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,A_constant,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,A_constant,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C2 peak rates,B_official,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,B_official,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,B_official,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C2 peak rates,B_official,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,B_official,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,B_official,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C2 peak rates,S_stress,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,S_stress,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,S_stress,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C2 peak rates,S_stress,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,S_stress,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,S_stress,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C2 peak rates,V_bp10_interp,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,V_bp10_interp,min_capex,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,V_bp10_interp,min_capex,solar,0,39.0823,0,69.4286,67.4745
+C-C2 peak rates,V_bp10_interp,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 peak rates,V_bp10_interp,min_gw,onshore,0,2.29845,0,4.50308,4.38816
+C-C2 peak rates,V_bp10_interp,min_gw,solar,0,39.0823,0,69.4286,67.4745
+C-C2 plan rates,A_constant,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,A_constant,min_capex,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,A_constant,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates,A_constant,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,A_constant,min_gw,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,A_constant,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates,B_official,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,B_official,min_capex,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,B_official,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates,B_official,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,B_official,min_gw,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,B_official,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates,S_stress,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,S_stress,min_capex,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,S_stress,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates,S_stress,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,S_stress,min_gw,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,S_stress,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates,V_bp10_interp,min_capex,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,V_bp10_interp,min_capex,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,V_bp10_interp,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates,V_bp10_interp,min_gw,offshore,5.0011,0,0,5.2471,5.2471
+C-C2 plan rates,V_bp10_interp,min_gw,onshore,0,24.6322,0,26.8369,25.4035
+C-C2 plan rates,V_bp10_interp,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,A_constant,min_capex,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,A_constant,min_capex,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,A_constant,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,A_constant,min_gw,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,A_constant,min_gw,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,A_constant,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,B_official,min_capex,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,B_official,min_capex,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,B_official,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,B_official,min_gw,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,B_official,min_gw,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,B_official,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,S_stress,min_capex,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,S_stress,min_capex,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,S_stress,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,S_stress,min_gw,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,S_stress,min_gw,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,S_stress,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,V_bp10_interp,min_capex,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,V_bp10_interp,min_capex,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,V_bp10_interp,min_capex,solar,0,38.0333,0,68.3797,66.9464
+C-C2 plan rates + unidentified offshore,V_bp10_interp,min_gw,offshore,5.0011,14.4533,0,19.7004,18.2671
+C-C2 plan rates + unidentified offshore,V_bp10_interp,min_gw,onshore,0,10.1789,0,12.3835,12.3835
+C-C2 plan rates + unidentified offshore,V_bp10_interp,min_gw,solar,0,38.0333,0,68.3797,66.9464
+C-C3 hist rates,A_constant,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,A_constant,min_capex,onshore,0.3915,1.21466,0,3.81079,3.73049
+C-C3 hist rates,A_constant,min_capex,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 hist rates,A_constant,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,A_constant,min_gw,onshore,0.3915,1.21467,0,3.8108,3.73049
+C-C3 hist rates,A_constant,min_gw,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 hist rates,B_official,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,B_official,min_capex,onshore,0.3915,1.21466,0,3.81079,3.73049
+C-C3 hist rates,B_official,min_capex,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 hist rates,B_official,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,B_official,min_gw,onshore,0.3915,1.21467,0,3.8108,3.73049
+C-C3 hist rates,B_official,min_gw,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 hist rates,S_stress,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,S_stress,min_capex,onshore,0.3915,1.21466,0,3.81079,3.73049
+C-C3 hist rates,S_stress,min_capex,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 hist rates,S_stress,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,S_stress,min_gw,onshore,0.3915,1.21467,0,3.8108,3.73049
+C-C3 hist rates,S_stress,min_gw,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 hist rates,V_bp10_interp,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,V_bp10_interp,min_capex,onshore,0.3915,1.21466,0,3.81079,3.73049
+C-C3 hist rates,V_bp10_interp,min_capex,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 hist rates,V_bp10_interp,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 hist rates,V_bp10_interp,min_gw,onshore,0.3915,1.21467,0,3.8108,3.73049
+C-C3 hist rates,V_bp10_interp,min_gw,solar,0.449,31.0282,0,61.8236,60.2497
+C-C3 peak rates,A_constant,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,A_constant,min_capex,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,A_constant,min_capex,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 peak rates,A_constant,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,A_constant,min_gw,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,A_constant,min_gw,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 peak rates,B_official,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,B_official,min_capex,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,B_official,min_capex,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 peak rates,B_official,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,B_official,min_gw,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,B_official,min_gw,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 peak rates,S_stress,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,S_stress,min_capex,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,S_stress,min_capex,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 peak rates,S_stress,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,S_stress,min_gw,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,S_stress,min_gw,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 peak rates,V_bp10_interp,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,V_bp10_interp,min_capex,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,V_bp10_interp,min_capex,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 peak rates,V_bp10_interp,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 peak rates,V_bp10_interp,min_gw,onshore,0.3915,1.90695,0,4.50308,4.38816
+C-C3 peak rates,V_bp10_interp,min_gw,solar,0.449,38.6333,0,69.4286,67.4745
+C-C3 plan rates,A_constant,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,A_constant,min_capex,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,A_constant,min_capex,solar,0.449,37.5843,0,68.3797,66.9464
+C-C3 plan rates,A_constant,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,A_constant,min_gw,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,A_constant,min_gw,solar,0.449,37.5843,0,68.3797,66.9464
+C-C3 plan rates,B_official,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,B_official,min_capex,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,B_official,min_capex,solar,0.449,37.5843,0,68.3797,66.9464
+C-C3 plan rates,B_official,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,B_official,min_gw,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,B_official,min_gw,solar,0.449,37.5843,0,68.3797,66.9464
+C-C3 plan rates,S_stress,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,S_stress,min_capex,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,S_stress,min_capex,solar,0.449,37.5843,0,68.3797,66.9464
+C-C3 plan rates,S_stress,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,S_stress,min_gw,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,S_stress,min_gw,solar,0.449,37.5843,0,68.3797,66.9464
+C-C3 plan rates,V_bp10_interp,min_capex,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,V_bp10_interp,min_capex,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,V_bp10_interp,min_capex,solar,0.449,37.5843,0,68.3797,66.9464
+C-C3 plan rates,V_bp10_interp,min_gw,offshore,5.3611,0,0,5.6071,5.6071
+C-C3 plan rates,V_bp10_interp,min_gw,onshore,0.3915,23.8807,0,26.4769,25.0435
+C-C3 plan rates,V_bp10_interp,min_gw,solar,0.449,37.5843,0,68.3797,66.9464
+C-C4 hist rates,A_constant,min_capex,offshore,28.7626,0,0,29.0086,29.0086
+C-C4 hist rates,A_constant,min_capex,onshore,1.38893,0.0566165,0,3.65018,3.65018
+C-C4 hist rates,A_constant,min_capex,solar,1.303,30.1742,0,61.8236,60.2497
+C-C4 hist rates,A_constant,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 hist rates,A_constant,min_gw,onshore,1.1097,0.33585,0,3.65018,3.65018
+C-C4 hist rates,A_constant,min_gw,solar,1.26,21.1605,0,52.7668,52.7668
+C-C4 hist rates,B_official,min_capex,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 hist rates,B_official,min_capex,onshore,1.54955,0.0566165,0,3.81079,3.73049
+C-C4 hist rates,B_official,min_capex,solar,1.303,30.1742,0,61.8236,60.2497
+C-C4 hist rates,B_official,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 hist rates,B_official,min_gw,onshore,1.27032,0.33585,0,3.8108,3.73049
+C-C4 hist rates,B_official,min_gw,solar,1.26,30.2172,0,61.8236,60.2497
+C-C4 hist rates,S_stress,min_capex,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 hist rates,S_stress,min_capex,onshore,1.54955,0.0566165,0,3.81079,3.73049
+C-C4 hist rates,S_stress,min_capex,solar,1.303,30.1742,0,61.8236,60.2497
+C-C4 hist rates,S_stress,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 hist rates,S_stress,min_gw,onshore,1.27032,0.33585,0,3.8108,3.73049
+C-C4 hist rates,S_stress,min_gw,solar,1.26,30.2172,0,61.8236,60.2497
+C-C4 hist rates,V_bp10_interp,min_capex,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 hist rates,V_bp10_interp,min_capex,onshore,1.54955,0.0566165,0,3.81079,3.73049
+C-C4 hist rates,V_bp10_interp,min_capex,solar,1.303,30.1742,0,61.8236,60.2497
+C-C4 hist rates,V_bp10_interp,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 hist rates,V_bp10_interp,min_gw,onshore,1.27032,0.33585,0,3.8108,3.73049
+C-C4 hist rates,V_bp10_interp,min_gw,solar,1.26,30.2172,0,61.8236,60.2497
+C-C4 peak rates,A_constant,min_capex,offshore,24.7032,0,0,24.9492,24.9492
+C-C4 peak rates,A_constant,min_capex,onshore,1.94276,0.125845,0,4.27324,4.27324
+C-C4 peak rates,A_constant,min_capex,solar,1.303,37.7793,0,69.4286,67.4745
+C-C4 peak rates,A_constant,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 peak rates,A_constant,min_gw,onshore,1.52507,0.543535,0,4.27324,4.27324
+C-C4 peak rates,A_constant,min_gw,solar,1.26,20.2779,0,51.8842,51.8842
+C-C4 peak rates,B_official,min_capex,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 peak rates,B_official,min_capex,onshore,2.1726,0.125845,0,4.50308,4.38816
+C-C4 peak rates,B_official,min_capex,solar,1.303,37.7793,0,69.4286,67.4745
+C-C4 peak rates,B_official,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 peak rates,B_official,min_gw,onshore,1.79092,0.507535,0,4.50308,4.38816
+C-C4 peak rates,B_official,min_gw,solar,1.26,37.8223,0,69.4286,67.4745
+C-C4 peak rates,S_stress,min_capex,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 peak rates,S_stress,min_capex,onshore,2.1726,0.125845,0,4.50308,4.38816
+C-C4 peak rates,S_stress,min_capex,solar,1.303,37.7793,0,69.4286,67.4745
+C-C4 peak rates,S_stress,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 peak rates,S_stress,min_gw,onshore,1.79092,0.507535,0,4.50308,4.38816
+C-C4 peak rates,S_stress,min_gw,solar,1.26,37.8223,0,69.4286,67.4745
+C-C4 peak rates,V_bp10_interp,min_capex,offshore,32.2541,0,0,32.5001,32.5001
+C-C4 peak rates,V_bp10_interp,min_capex,onshore,1.94276,0.125845,0,4.27324,4.27324
+C-C4 peak rates,V_bp10_interp,min_capex,solar,1.303,37.7793,0,69.4286,67.4745
+C-C4 peak rates,V_bp10_interp,min_gw,offshore,32.5092,0,0,32.7552,32.7552
+C-C4 peak rates,V_bp10_interp,min_gw,onshore,1.79092,0.507535,0,4.50308,4.38816
+C-C4 peak rates,V_bp10_interp,min_gw,solar,1.26,36.4775,0,68.0839,66.8021
+C-C4 plan rates,A_constant,min_capex,offshore,22.1285,0,0,22.3745,22.3745
+C-C4 plan rates,A_constant,min_capex,onshore,2.7137,4.79116,0,9.70949,8.27615
+C-C4 plan rates,A_constant,min_capex,solar,1.303,36.7303,0,68.3797,66.9464
+C-C4 plan rates,A_constant,min_gw,offshore,25.4864,0,0,25.7324,24.2991
+C-C4 plan rates,A_constant,min_gw,onshore,1.7119,2.435,0,6.35153,6.35153
+C-C4 plan rates,A_constant,min_gw,solar,1.271,34.5273,0,66.1447,65.8289
+C-C4 plan rates,B_official,min_capex,offshore,25.4864,0,0,25.7324,24.2991
+C-C4 plan rates,B_official,min_capex,onshore,1.7119,2.435,0,6.35153,6.35153
+C-C4 plan rates,B_official,min_capex,solar,1.303,36.7303,0,68.3797,66.9464
+C-C4 plan rates,B_official,min_gw,offshore,25.4864,0,0,25.7324,24.2991
+C-C4 plan rates,B_official,min_gw,onshore,1.7119,2.435,0,6.35153,6.35153
+C-C4 plan rates,B_official,min_gw,solar,1.271,36.7623,0,68.3797,66.9464
+C-C4 plan rates,S_stress,min_capex,offshore,25.4864,0,0,25.7324,24.2991
+C-C4 plan rates,S_stress,min_capex,onshore,1.7119,2.435,0,6.35153,6.35153
+C-C4 plan rates,S_stress,min_capex,solar,1.303,36.7303,0,68.3797,66.9464
+C-C4 plan rates,S_stress,min_gw,offshore,25.4864,0,0,25.7324,24.2991
+C-C4 plan rates,S_stress,min_gw,onshore,1.7119,2.435,0,6.35153,6.35153
+C-C4 plan rates,S_stress,min_gw,solar,1.271,36.7623,0,68.3797,66.9464
+C-C4 plan rates,V_bp10_interp,min_capex,offshore,25.4864,0,0,25.7324,24.2991
+C-C4 plan rates,V_bp10_interp,min_capex,onshore,1.7119,2.435,0,6.35153,6.35153
+C-C4 plan rates,V_bp10_interp,min_capex,solar,1.303,36.7303,0,68.3797,66.9464
+C-C4 plan rates,V_bp10_interp,min_gw,offshore,25.4864,0,0,25.7324,24.2991
+C-C4 plan rates,V_bp10_interp,min_gw,onshore,1.7119,2.435,0,6.35153,6.35153
+C-C4 plan rates,V_bp10_interp,min_gw,solar,1.271,36.7623,0,68.3797,66.9464

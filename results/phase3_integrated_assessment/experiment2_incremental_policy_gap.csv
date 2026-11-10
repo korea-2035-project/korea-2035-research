@@ -1,0 +1,10 @@
+increment_twh,technology,cf_case,cf,gw_full_year,gw_if_built_evenly_2026_2035,gw_per_yr_evenly,capex_bn_usd2024,note
+27.55,solar,low,0.14106,22.2952,23.4687,2.34687,15.406,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,solar,central,0.150208,20.9374,22.0394,2.20394,14.4678,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,solar,high,0.160256,19.6247,20.6576,2.06576,13.5607,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,onshore,low,0.174241,18.0495,18.9995,1.89995,18.7896,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,onshore,central,0.212784,14.7801,15.558,1.5558,15.3861,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,onshore,high,0.229084,13.7285,14.4511,1.44511,14.2914,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,offshore,low,0.233,13.4978,14.2082,1.42082,38.4956,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,offshore,central,0.3,10.4833,11.035,1.1035,29.8982,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions
+27.55,offshore,high,0.42,7.48804,7.88215,0.788215,21.3559,CONDITIONAL on the plan's 179.9 TWh being delivered; 0.95 = (9 + 0.5)/10 availability for even additions

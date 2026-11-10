@@ -1,0 +1,4 @@
+deployment,envelope_multiplier,robust_worst_case_shortfall_twh,robust_meets_30pct_all,robust_total_gw,max_scenario_specific_gw,robustness_gw_premium,robust_capex_bn_usd,shared_decision_vector_verified,solver_status,role,note,robust_premium_gw_vs_central_pathway,robust_premium_capex_bn_usd_vs_central_pathway
+C-C3 plan rates,1,67.3831,False,67.6667,67.6667,-9.85709e-08,66.8383,True,"(0, 0)",historical-rate envelope,"shared x/z across all scenarios; worst-case shortfall minimised, then GW",23.0056,19.4723
+C-C3 plan rates,1.4209,30.2307,False,96.1475,96.1475,-9.85709e-08,90.8839,True,"(0, 0)",minimum multiplier meeting official central case,"shared x/z across all scenarios; worst-case shortfall minimised, then GW",23.0056,19.4723
+C-C3 plan rates,1.76563,-0,True,119.153,119.153,-1.42109e-14,110.356,True,"(0, 0)",minimum multiplier meeting 30% in EVERY scenario (robust),"shared x/z across all scenarios; worst-case shortfall minimised, then GW",23.0056,19.4723

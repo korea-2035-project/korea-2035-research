@@ -1,0 +1,7 @@
+technology,basis,avg_capacity_2025_gw,cf_central_2018_2025,modelled_2025_twh,observed_2025_twh,deviation_twh,deviation_pct,explanation
+solar,official (KPX),28.5133,0.150208,37.5185,37.8686,-0.350103,-0.924521,2025 solar generation anomaly (Ember +1.1% vs capacity +13.7%); KPX/Ember coverage differ
+solar,Ember,28.5133,0.172616,43.1154,37.861,5.2544,13.8781,2025 solar generation anomaly (Ember +1.1% vs capacity +13.7%); KPX/Ember coverage differ
+wind,official (KPX),2.35588,0.212784,4.39133,3.66504,0.726295,19.8168,2025 wind CF was the lowest of 2018-2025 (weather/curtailment); offshore base IRENA 0.246 vs named 0.292 GW
+wind,Ember,2.35588,0.213437,4.4048,3.666,0.738802,20.1528,2025 wind CF was the lowest of 2018-2025 (weather/curtailment); offshore base IRENA 0.246 vs named 0.292 GW
+hydro+bioenergy+marine,official (KPX),,,15.7549,15.7549,0,0,held at observed 2025 level (identity); Ember bioenergy is 70% higher (scope)
+strict renewables total,official (KPX),,,,57.2886,-1.42109e-14,,KPX components reproduce the KPX strict renewables total (57.29 TWh)

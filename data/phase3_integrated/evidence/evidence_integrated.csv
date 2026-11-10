@@ -1,0 +1,12 @@
+evidence_id,source_id,field,value,unit,quote,locator
+INT-IRENA-TIC,irena_rpgc_2024_summary,capex_global_2024,solar 691; onshore 1041; offshore 2852,2024 USD/kW,"By 2024, TIC fell to USD 691/kW for solar PV, USD 1 041/kW for onshore wind, and USD 2 852/kW for offshore wind.",p.3
+INT-IRENA-CF-OFF,irena_rpgc_2024_summary,offshore_cf_global_2024,0.42,fraction,Offshore wind 5 518 2 852 -48% 38 42 11%,Table S1 p.4
+INT-IRENA-CF-ON,irena_rpgc_2024_summary,onshore_cf_global_2024,0.34,fraction,Onshore wind 2 324 1 041 -55% 27 34 26%,Table S1 p.4
+INT-IRENA-CF-PV,irena_rpgc_2024_summary,solar_cf_global_2024,0.17,fraction,Solar PV 5 283 691 -87% 15 17 13%,Table S1 p.4
+INT-BP10-G2030,motie_bp10_2023,total_generation_twh_2030_bp10,621.8,TWh,201.7 122.5 142.4 134.1 13.0 8.1 621.8,p.47 table
+INT-BP10-G2036,motie_bp10_2023,total_generation_twh_2036_bp10,667.3,TWh,230.7 95.9 62.3 204.4 47.4 26.6 667.3,p.47 table
+INT-WP-SOLAR-TECH,hankookilbo_20240722_potential,solar_technical_potential,3117 TWh/yr; 2409 GW,TWh/yr; GW,"국내 태양에너지의 기술적 잠재량은 연간 3,117TWh, 설비 용량은 2,409기가와트(GW)",article body
+INT-WP-SOLAR-MKT,hankookilbo_20240722_potential,solar_market_potential,495 TWh/yr; 369 GW,TWh/yr; GW,"태양광 발전 시장 잠재량을 연간 발전량은 495TWh, 설비 용량 369GW로 내다봤는데",article body
+INT-WP-WIND-TECH,hankookilbo_20240722_potential,wind_technical_potential,onshore 781; offshore 1176,TWh/yr,"육상과 해상이 각각 연간 781TWh, 1,176TWh로 총 1,957TWh에 달했다",article body
+INT-WP-WIND-MKT,hankookilbo_20240722_potential,wind_market_potential,onshore 52; offshore 119,TWh/yr,"풍력에너지의 시장 잠재량은 연간 육상 52TWh, 해상 119TWh",article body
+INT-KWEA-OFFCF,kwea_2024_offshore_economics,offshore_utilisation_assumed_prior_study,0.233,fraction,이용률23.3%로가정할때,p.30 (introduction)

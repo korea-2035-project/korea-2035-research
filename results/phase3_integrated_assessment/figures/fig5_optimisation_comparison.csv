@@ -1,0 +1,19 @@
+deployment,demand_case,re_achieved_twh,shortfall_twh,solar_added_gw,onshore_added_gw,offshore_added_gw,target_achieved
+A-technical,A_constant,178.071,0,0,0,44.7603,True
+A-market,A_constant,178.071,0,0,0,44.7603,True
+B-e1 sustained,A_constant,102.705,75.366,31.4772,1.60617,0.03,False
+B-e3 peak,A_constant,114.811,63.2605,39.0823,2.29845,0.6,False
+B-e4 plan-implied,A_constant,173.359,4.71279,38.0333,12.24,17.3933,False
+C-C1 plan rates,A_constant,161.737,16.3341,38.0333,28.8842,0.7491,False
+C-C2 plan rates,A_constant,164.986,13.0855,38.0333,24.6322,5.0011,False
+C-C3 plan rates,A_constant,165.261,12.8105,38.0333,24.2722,5.3611,False
+C-C4 plan rates,A_constant,178.071,0,35.7983,4.1469,25.4864,True
+A-technical,B_official,207.45,0,0,0,55.9394,True
+A-market,B_official,207.45,0,0,15.373,45.0356,True
+B-e1 sustained,B_official,102.705,104.745,31.4772,1.60617,0.03,False
+B-e3 peak,B_official,114.811,92.639,39.0823,2.29845,0.6,False
+B-e4 plan-implied,B_official,173.359,34.0914,38.0333,12.24,17.3933,False
+C-C1 plan rates,B_official,161.737,45.7127,38.0333,28.8842,0.7491,False
+C-C2 plan rates,B_official,164.986,42.4641,38.0333,24.6322,5.0011,False
+C-C3 plan rates,B_official,165.261,42.189,38.0333,24.2722,5.3611,False
+C-C4 plan rates,B_official,179.542,27.9081,38.0333,4.1469,25.4864,False

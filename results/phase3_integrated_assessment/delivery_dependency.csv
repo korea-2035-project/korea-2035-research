@@ -1,0 +1,103 @@
+demand_case,deployment,multiplier_used,delivery_category,cod_basis,named_generation_twh,share_of_2035_re_pct,offshore_named_gw,unnamed_solar_gw
+A_constant,C-C1 plan rates,1.16699,construction independently documented,evidence_target_year,1.02492,0.575567,0.7491,43.6459
+A_constant,C-C1 plan rates,1.16699,construction independently documented,scenario_lead_time_assumption,0.943715,0.529964,0.7491,43.6459
+A_constant,C-C2 plan rates,1.13281,auction/offtake documented,scenario_lead_time_assumption,9.17698,5.15354,5.0011,42.641
+A_constant,C-C2 plan rates,1.13281,auction/offtake documented,evidence_target_year,1.99728,1.12162,5.0011,42.641
+A_constant,C-C2 plan rates,1.13281,construction independently documented,evidence_target_year,1.96863,1.10553,5.0011,42.641
+A_constant,C-C3 plan rates,1.12793,early-stage development only,tracker_target_year,0.157899,0.0886717,5.3611,42.3358
+A_constant,C-C3 plan rates,1.12793,no sufficiently verified delivery milestones,tracker_target_year,1.83593,1.03101,5.3611,42.3358
+A_constant,C-C3 plan rates,1.12793,no sufficiently verified delivery milestones,scenario_lead_time_assumption,0.141062,0.0792163,5.3611,42.3358
+A_constant,C-C3 plan rates,1.12793,auction/offtake documented,tracker_target_year,8.50421,4.77573,5.3611,42.3358
+A_constant,C-C3 plan rates,1.12793,construction independently documented,tracker_target_year,1.96863,1.10553,5.3611,42.3358
+A_constant,C-C3 plan rates,1.12793,auction/offtake documented,scenario_lead_time_assumption,1.99728,1.12162,5.3611,42.3358
+A_constant,C-C3 plan rates,1.12793,auction/offtake documented,evidence_target_year,0.672768,0.377808,5.3611,42.3358
+A_constant,C-C3 plan rates,1.12793,early-stage development only,scenario_lead_time_assumption,0.0521917,0.0293094,5.3611,42.3358
+A_constant,C-C4 plan rates,1,no sufficiently verified delivery milestones,scenario_lead_time_assumption,20.3657,11.4368,25.4864,34.5273
+A_constant,C-C4 plan rates,1,no sufficiently verified delivery milestones,tracker_target_year,19.0218,10.6821,25.4864,34.5273
+A_constant,C-C4 plan rates,1,early-stage development only,tracker_target_year,6.74104,3.78558,25.4864,34.5273
+A_constant,C-C4 plan rates,1,auction/offtake documented,tracker_target_year,6.64884,3.73381,25.4864,34.5273
+A_constant,C-C4 plan rates,1,construction independently documented,tracker_target_year,0.943715,0.529964,25.4864,34.5273
+A_constant,C-C4 plan rates,1,auction/offtake documented,scenario_lead_time_assumption,1.65301,0.928286,25.4864,34.5273
+A_constant,C-C4 plan rates,1,auction/offtake documented,evidence_target_year,0.273312,0.153484,25.4864,34.5273
+A_constant,C-C4 plan rates,1,permitting and grid approvals documented,scenario_lead_time_assumption,10.2282,5.74386,25.4864,34.5273
+A_constant,C-C4 plan rates,1,early-stage development only,scenario_lead_time_assumption,2.15459,1.20996,25.4864,34.5273
+A_constant,C-C2 hist rates,2.48047,auction/offtake documented,scenario_lead_time_assumption,9.17698,5.15354,5.0011,77.8226
+A_constant,C-C2 hist rates,2.48047,auction/offtake documented,evidence_target_year,1.99728,1.12162,5.0011,77.8226
+A_constant,C-C2 hist rates,2.48047,construction independently documented,evidence_target_year,1.96863,1.10553,5.0011,77.8226
+A_constant,C-C4 hist rates,1,no sufficiently verified delivery milestones,scenario_lead_time_assumption,25.7332,14.451,32.5092,21.1605
+A_constant,C-C4 hist rates,1,no sufficiently verified delivery milestones,tracker_target_year,28.1644,15.8164,32.5092,21.1605
+A_constant,C-C4 hist rates,1,early-stage development only,tracker_target_year,8.32835,4.67697,32.5092,21.1605
+A_constant,C-C4 hist rates,1,auction/offtake documented,tracker_target_year,8.50421,4.77573,32.5092,21.1605
+A_constant,C-C4 hist rates,1,construction independently documented,tracker_target_year,1.96863,1.10553,32.5092,21.1605
+A_constant,C-C4 hist rates,1,auction/offtake documented,scenario_lead_time_assumption,1.99728,1.12162,32.5092,21.1605
+A_constant,C-C4 hist rates,1,auction/offtake documented,evidence_target_year,0.672768,0.377808,32.5092,21.1605
+A_constant,C-C4 hist rates,1,permitting and grid approvals documented,scenario_lead_time_assumption,11.6893,6.56441,32.5092,21.1605
+A_constant,C-C4 hist rates,1,early-stage development only,scenario_lead_time_assumption,2.1024,1.18065,32.5092,21.1605
+B_official,C-C1 plan rates,1.45508,construction independently documented,evidence_target_year,1.02492,0.494056,0.7491,55.1523
+B_official,C-C1 plan rates,1.45508,construction independently documented,scenario_lead_time_assumption,0.943715,0.454912,0.7491,55.1523
+B_official,C-C2 plan rates,1.42578,auction/offtake documented,scenario_lead_time_assumption,9.17698,4.42371,5.0011,53.5855
+B_official,C-C2 plan rates,1.42578,auction/offtake documented,evidence_target_year,1.99728,0.962777,5.0011,53.5855
+B_official,C-C2 plan rates,1.42578,construction independently documented,evidence_target_year,1.96863,0.948968,5.0011,53.5855
+B_official,C-C3 plan rates,1.4209,early-stage development only,tracker_target_year,0.157899,0.0761143,5.3611,53.2803
+B_official,C-C3 plan rates,1.4209,no sufficiently verified delivery milestones,tracker_target_year,1.83593,0.885001,5.3611,53.2803
+B_official,C-C3 plan rates,1.4209,no sufficiently verified delivery milestones,scenario_lead_time_assumption,0.141062,0.0679979,5.3611,53.2803
+B_official,C-C3 plan rates,1.4209,auction/offtake documented,tracker_target_year,8.50421,4.0994,5.3611,53.2803
+B_official,C-C3 plan rates,1.4209,construction independently documented,tracker_target_year,1.96863,0.948968,5.3611,53.2803
+B_official,C-C3 plan rates,1.4209,auction/offtake documented,scenario_lead_time_assumption,1.99728,0.962777,5.3611,53.2803
+B_official,C-C3 plan rates,1.4209,auction/offtake documented,evidence_target_year,0.672768,0.324304,5.3611,53.2803
+B_official,C-C3 plan rates,1.4209,early-stage development only,scenario_lead_time_assumption,0.0521917,0.0251587,5.3611,53.2803
+B_official,C-C4 plan rates,1.24023,no sufficiently verified delivery milestones,scenario_lead_time_assumption,23.095,11.1328,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,no sufficiently verified delivery milestones,tracker_target_year,25.5524,12.3174,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,early-stage development only,tracker_target_year,8.06555,3.88795,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,auction/offtake documented,tracker_target_year,7.99917,3.85595,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,construction independently documented,tracker_target_year,0.943715,0.454912,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,auction/offtake documented,scenario_lead_time_assumption,1.99728,0.962777,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,auction/offtake documented,evidence_target_year,0.47304,0.228026,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,permitting and grid approvals documented,scenario_lead_time_assumption,11.6893,5.63478,31.1351,45.3798
+B_official,C-C4 plan rates,1.24023,early-stage development only,scenario_lead_time_assumption,2.15459,1.03861,31.1351,45.3798
+B_official,C-C2 hist rates,3.17383,auction/offtake documented,scenario_lead_time_assumption,9.17698,4.42371,5.0011,99.8369
+B_official,C-C2 hist rates,3.17383,auction/offtake documented,evidence_target_year,1.99728,0.962777,5.0011,99.8369
+B_official,C-C2 hist rates,3.17383,construction independently documented,evidence_target_year,1.96863,0.948968,5.0011,99.8369
+B_official,C-C4 hist rates,1.45996,no sufficiently verified delivery milestones,scenario_lead_time_assumption,26.0596,12.5619,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,no sufficiently verified delivery milestones,tracker_target_year,28.8493,13.9066,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,early-stage development only,tracker_target_year,8.32835,4.01463,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,auction/offtake documented,tracker_target_year,8.50421,4.0994,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,construction independently documented,tracker_target_year,1.96863,0.948968,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,auction/offtake documented,scenario_lead_time_assumption,1.99728,0.962777,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,auction/offtake documented,evidence_target_year,0.672768,0.324304,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,permitting and grid approvals documented,scenario_lead_time_assumption,11.6893,5.63478,32.5092,44.6592
+B_official,C-C4 hist rates,1.45996,early-stage development only,scenario_lead_time_assumption,2.1024,1.01345,32.5092,44.6592
+S_stress,C-C1 plan rates,1.53809,construction independently documented,evidence_target_year,1.02492,0.475528,0.7491,57.8868
+S_stress,C-C1 plan rates,1.53809,construction independently documented,scenario_lead_time_assumption,0.943715,0.437852,0.7491,57.8868
+S_stress,C-C2 plan rates,1.50391,auction/offtake documented,scenario_lead_time_assumption,9.17698,4.25781,5.0011,56.8819
+S_stress,C-C2 plan rates,1.50391,auction/offtake documented,evidence_target_year,1.99728,0.926671,5.0011,56.8819
+S_stress,C-C2 plan rates,1.50391,construction independently documented,evidence_target_year,1.96863,0.91338,5.0011,56.8819
+S_stress,C-C3 plan rates,1.50391,early-stage development only,tracker_target_year,0.157899,0.0732598,5.3611,56.0149
+S_stress,C-C3 plan rates,1.50391,no sufficiently verified delivery milestones,tracker_target_year,1.83593,0.851812,5.3611,56.0149
+S_stress,C-C3 plan rates,1.50391,no sufficiently verified delivery milestones,scenario_lead_time_assumption,0.141062,0.0654478,5.3611,56.0149
+S_stress,C-C3 plan rates,1.50391,auction/offtake documented,tracker_target_year,8.50421,3.94567,5.3611,56.0149
+S_stress,C-C3 plan rates,1.50391,construction independently documented,tracker_target_year,1.96863,0.91338,5.3611,56.0149
+S_stress,C-C3 plan rates,1.50391,auction/offtake documented,scenario_lead_time_assumption,1.99728,0.926671,5.3611,56.0149
+S_stress,C-C3 plan rates,1.50391,auction/offtake documented,evidence_target_year,0.672768,0.312142,5.3611,56.0149
+S_stress,C-C3 plan rates,1.50391,early-stage development only,scenario_lead_time_assumption,0.0521917,0.0242152,5.3611,56.0149
+S_stress,C-C4 plan rates,1.30859,no sufficiently verified delivery milestones,scenario_lead_time_assumption,23.7896,11.0376,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,no sufficiently verified delivery milestones,tracker_target_year,27.1122,12.5791,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,early-stage development only,tracker_target_year,8.06555,3.74214,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,auction/offtake documented,tracker_target_year,8.50421,3.94567,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,construction independently documented,tracker_target_year,1.96863,0.91338,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,auction/offtake documented,scenario_lead_time_assumption,1.99728,0.926671,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,auction/offtake documented,evidence_target_year,0.47304,0.219475,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,permitting and grid approvals documented,scenario_lead_time_assumption,11.6893,5.42346,32.5092,48.1825
+S_stress,C-C4 plan rates,1.30859,early-stage development only,scenario_lead_time_assumption,2.15459,0.999658,32.5092,48.1825
+S_stress,C-C2 hist rates,3.36914,auction/offtake documented,scenario_lead_time_assumption,9.17698,4.25781,5.0011,105.745
+S_stress,C-C2 hist rates,3.36914,auction/offtake documented,evidence_target_year,1.99728,0.926671,5.0011,105.745
+S_stress,C-C2 hist rates,3.36914,construction independently documented,evidence_target_year,1.96863,0.91338,5.0011,105.745
+S_stress,C-C4 hist rates,1.65527,no sufficiently verified delivery milestones,scenario_lead_time_assumption,26.2434,12.1761,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,no sufficiently verified delivery milestones,tracker_target_year,28.9871,13.449,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,early-stage development only,tracker_target_year,8.32835,3.86407,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,auction/offtake documented,tracker_target_year,8.50421,3.94567,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,construction independently documented,tracker_target_year,1.96863,0.91338,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,auction/offtake documented,scenario_lead_time_assumption,1.99728,0.926671,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,auction/offtake documented,evidence_target_year,0.672768,0.312142,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,permitting and grid approvals documented,scenario_lead_time_assumption,11.6893,5.42346,32.5092,50.5674
+S_stress,C-C4 hist rates,1.65527,early-stage development only,scenario_lead_time_assumption,2.1024,0.975443,32.5092,50.5674

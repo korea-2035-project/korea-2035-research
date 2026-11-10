@@ -1,0 +1,69 @@
+deployment,demand_case,e_2035_twh,required_envelope_multiplier,interpretation
+B-e1 sustained,A_constant,593.571,2.78809,annual installation must be 2.79x the envelope
+B-e2 max 5-yr,A_constant,593.571,2.74414,annual installation must be 2.74x the envelope
+B-e3 peak,A_constant,593.571,2.16797,annual installation must be 2.17x the envelope
+B-e4 plan-implied,A_constant,593.571,1.04492,annual installation must be 1.04x the envelope
+C-C1 hist rates,A_constant,593.571,2.74414,annual installation must be 2.74x the envelope
+C-C1 peak rates,A_constant,593.571,2.1875,annual installation must be 2.19x the envelope
+C-C1 plan rates,A_constant,593.571,1.16699,annual installation must be 1.17x the envelope
+C-C2 hist rates,A_constant,593.571,2.48047,annual installation must be 2.48x the envelope
+C-C2 peak rates,A_constant,593.571,1.97754,annual installation must be 1.98x the envelope
+C-C2 plan rates,A_constant,593.571,1.13281,annual installation must be 1.13x the envelope
+C-C3 hist rates,A_constant,593.571,2.45605,annual installation must be 2.46x the envelope
+C-C3 peak rates,A_constant,593.571,1.95801,annual installation must be 1.96x the envelope
+C-C3 plan rates,A_constant,593.571,1.12793,annual installation must be 1.13x the envelope
+C-C4 hist rates,A_constant,593.571,0.766602,already sufficient
+C-C4 peak rates,A_constant,593.571,0.610352,already sufficient
+C-C4 plan rates,A_constant,593.571,0.991211,already sufficient
+C-C2 plan rates + unidentified offshore,A_constant,593.571,1.03027,annual installation must be 1.03x the envelope
+B-e1 sustained,V_bp10_interp,659.717,3.25684,annual installation must be 3.26x the envelope
+B-e2 max 5-yr,V_bp10_interp,659.717,3.20801,annual installation must be 3.21x the envelope
+B-e3 peak,V_bp10_interp,659.717,2.5293,annual installation must be 2.53x the envelope
+B-e4 plan-implied,V_bp10_interp,659.717,1.2207,annual installation must be 1.22x the envelope
+C-C1 hist rates,V_bp10_interp,659.717,3.21289,annual installation must be 3.21x the envelope
+C-C1 peak rates,V_bp10_interp,659.717,2.56348,annual installation must be 2.56x the envelope
+C-C1 plan rates,V_bp10_interp,659.717,1.3623,annual installation must be 1.36x the envelope
+C-C2 hist rates,V_bp10_interp,659.717,2.94922,annual installation must be 2.95x the envelope
+C-C2 peak rates,V_bp10_interp,659.717,2.35352,annual installation must be 2.35x the envelope
+C-C2 plan rates,V_bp10_interp,659.717,1.32812,annual installation must be 1.33x the envelope
+C-C3 hist rates,V_bp10_interp,659.717,2.9248,annual installation must be 2.92x the envelope
+C-C3 peak rates,V_bp10_interp,659.717,2.33398,annual installation must be 2.33x the envelope
+C-C3 plan rates,V_bp10_interp,659.717,1.32812,annual installation must be 1.33x the envelope
+C-C4 hist rates,V_bp10_interp,659.717,1.23535,annual installation must be 1.24x the envelope
+C-C4 peak rates,V_bp10_interp,659.717,0.986328,already sufficient
+C-C4 plan rates,V_bp10_interp,659.717,1.15723,annual installation must be 1.16x the envelope
+C-C2 plan rates + unidentified offshore,V_bp10_interp,659.717,1.20605,annual installation must be 1.21x the envelope
+B-e1 sustained,B_official,691.5,3.48145,annual installation must be 3.48x the envelope
+B-e2 max 5-yr,B_official,691.5,3.43262,annual installation must be 3.43x the envelope
+B-e3 peak,B_official,691.5,2.70508,annual installation must be 2.71x the envelope
+B-e4 plan-implied,B_official,691.5,1.30371,annual installation must be 1.30x the envelope
+C-C1 hist rates,B_official,691.5,3.44238,annual installation must be 3.44x the envelope
+C-C1 peak rates,B_official,691.5,2.74414,annual installation must be 2.74x the envelope
+C-C1 plan rates,B_official,691.5,1.45508,annual installation must be 1.46x the envelope
+C-C2 hist rates,B_official,691.5,3.17383,annual installation must be 3.17x the envelope
+C-C2 peak rates,B_official,691.5,2.53418,annual installation must be 2.53x the envelope
+C-C2 plan rates,B_official,691.5,1.42578,annual installation must be 1.43x the envelope
+C-C3 hist rates,B_official,691.5,3.1543,annual installation must be 3.15x the envelope
+C-C3 peak rates,B_official,691.5,2.51465,annual installation must be 2.51x the envelope
+C-C3 plan rates,B_official,691.5,1.4209,annual installation must be 1.42x the envelope
+C-C4 hist rates,B_official,691.5,1.45996,annual installation must be 1.46x the envelope
+C-C4 peak rates,B_official,691.5,1.16699,annual installation must be 1.17x the envelope
+C-C4 plan rates,B_official,691.5,1.24023,annual installation must be 1.24x the envelope
+C-C2 plan rates + unidentified offshore,B_official,691.5,1.28906,annual installation must be 1.29x the envelope
+B-e1 sustained,S_stress,718.443,3.67188,annual installation must be 3.67x the envelope
+B-e2 max 5-yr,S_stress,718.443,3.61816,annual installation must be 3.62x the envelope
+B-e3 peak,S_stress,718.443,2.85645,annual installation must be 2.86x the envelope
+B-e4 plan-implied,S_stress,718.443,1.37695,annual installation must be 1.38x the envelope
+C-C1 hist rates,S_stress,718.443,3.63281,annual installation must be 3.63x the envelope
+C-C1 peak rates,S_stress,718.443,2.89551,annual installation must be 2.90x the envelope
+C-C1 plan rates,S_stress,718.443,1.53809,annual installation must be 1.54x the envelope
+C-C2 hist rates,S_stress,718.443,3.36914,annual installation must be 3.37x the envelope
+C-C2 peak rates,S_stress,718.443,2.68555,annual installation must be 2.69x the envelope
+C-C2 plan rates,S_stress,718.443,1.50391,annual installation must be 1.50x the envelope
+C-C3 hist rates,S_stress,718.443,3.34473,annual installation must be 3.34x the envelope
+C-C3 peak rates,S_stress,718.443,2.66602,annual installation must be 2.67x the envelope
+C-C3 plan rates,S_stress,718.443,1.50391,annual installation must be 1.50x the envelope
+C-C4 hist rates,S_stress,718.443,1.65527,annual installation must be 1.66x the envelope
+C-C4 peak rates,S_stress,718.443,1.31836,annual installation must be 1.32x the envelope
+C-C4 plan rates,S_stress,718.443,1.30859,annual installation must be 1.31x the envelope
+C-C2 plan rates + unidentified offshore,S_stress,718.443,1.3623,annual installation must be 1.36x the envelope

@@ -1,0 +1,9 @@
+pair,dimension,project_subset,mw_subset,window_subset,nested,detail
+C1 within C2,eligible project set + MW + windows,True,True,True,True,
+C2 within C3,eligible project set + MW + windows,True,True,False,False,G100000901079: window 2030 vs 2031
+C3 within C4,eligible project set + MW + windows,True,True,True,True,
+e1_sustained_median within e2_max_5yr,annual caps elementwise,,,,False,onshore: 0.161 > 0.158
+e2_max_5yr within e3_peak,annual caps elementwise,,,,True,
+e1_sustained_median within e3_peak,annual caps elementwise,,,,True,
+A-market within A-technical,potential bounds,,,,True,
+B-e3 vs B-e4,different groups (wind combined in e4),,,,False,not comparable elementwise; descriptive comparison only

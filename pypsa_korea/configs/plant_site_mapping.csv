@@ -1,0 +1,42 @@
+site,gppd_name,basis
+Hanbit,Hanbit,name match
+Hanul,Hanul,name match
+Shinhanul,Hanul,Shin-Hanul units are on the Hanul site (Uljin); GPPD has no separate record
+Kori,Kori,name match
+Sinkori,Shin-Kori,name match (romanisation)
+Saeul,Shin-Kori,Saeul units (formerly Shin-Kori 3-4/5-6) are on the Kori/Shin-Kori site (Ulju); GPPD has no separate record
+Wolsong,Wolsong,name match
+Sinwolsong,Shin-Wolsong,name match (romanisation)
+Boryeong,Boryeong (poryang),name match
+Sinboryeong,Shin Boryeong power station,name match (romanisation)
+Dangjin,Dangjin,name match
+Hadong,Hadong,name match
+Taean,Taean,name match
+Yeongheung,Yeongheung,name match
+Samchonpo,Samcheonpo,name match (romanisation)
+SamcheokGreenpower,Samcheok Green power station,name match
+TotalofSinseocheon,Seocheon,Shin-Seocheon is adjacent to the former Seocheon site (GPPD record)
+Yeosu,Yeosu,name match
+Donghae,Donghae power station,name match
+Ch&,Cheongpyeong,"EPSIS label truncated ('Ch&'); the only 400 MW pumped-storage plant is Cheongpyeong (GPPD 400 MW record, same site)"
+Mujupumping,Muju,name match
+Samnangjinpumping,Samnangjin,name match
+Sanchongpumping,Sancheong,name match (romanisation)
+Yangyangpumping,Yangyang,name match
+Yeoicheonpumping,Yecheon,name match (romanisation)
+Andong(K-Water),Andong Kowaco,name match
+Cheongpyeong,Cheongpyeong,name match
+Chilbo(Seomjingang),Somjingang (Chilbo),name match
+Chuncheon,Chan Cheon,closest GPPD record (62 MW = Chuncheon 62 MW)
+Chungju(K-Water),Chungju,name match
+Daechung(K-Water),Daecheong,name match (romanisation)
+Gangneung,,no GPPD record (unlocated)
+Hapchun(K-Water),Hapchon,name match (romanisation)
+Hwacheon,Hwacheon,name match
+Imha(K-Water),Imha,name match
+Juam(K-Water),,no GPPD record (unlocated)
+Namgang(K-Water),,no GPPD record (unlocated)
+Paldang,Paldang,name match
+Soyanggang(K-Water),Soyang gang,name match
+Uiam,Uiam,name match
+Yongdam(K-Water),,no GPPD record (unlocated)

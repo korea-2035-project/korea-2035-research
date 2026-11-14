@@ -1,0 +1,24 @@
+# Stage Two environment for the new Korean PyPSA baseline (modern PyPSA + linopy + HiGHS). Exact versions: dependency_lockfile.
+name: pypsa-kr
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pypsa
+  - linopy
+  - highspy
+  - atlite
+  - xarray
+  - zarr
+  - gcsfs
+  - dask
+  - netcdf4
+  - geopandas
+  - shapely
+  - pyproj
+  - scipy
+  - pyyaml
+  - requests
+  - openpyxl
+  - pypdf
+  - pytest

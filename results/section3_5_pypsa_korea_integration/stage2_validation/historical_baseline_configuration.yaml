@@ -1,0 +1,59 @@
+# Historical baseline configuration and PRE-REGISTERED validation tolerances (Section 3.5, Stage Two)
+# Written BEFORE the baseline was solved (see git history and the build log). Tolerances are not changed after
+# results are viewed; any later change is recorded in adjustments_log.csv with before/after results.
+
+model:
+  label: "New Korean hourly dispatch model on modern PyPSA, reusing PyPSA-KR (5c20b27) network intermediates"
+  is_reproduction_of_published_pypsa_korea: false   # NOT a reproduction of Kwak et al. (2025) or of PyPSA-KR's 2018 config
+  software: {pypsa: "1.4.0", linopy: "0.10.1", solver: "HiGHS (highspy 1.16.0)", python: "3.11.18"}
+  validation_year: 2025
+  time_basis: "Korean Standard Time (UTC+9), hour-beginning, 8760 snapshots"
+  temporal_resolution_main: "3-hourly averages (2920 snapshots, weighting 3 h); 1-hourly run as check if tractable"
+  spatial_resolution: "56 clusters (PyPSA-KR committed busmap, with documented Jeju correction); 100 clusters as check"
+  formulation: "linear dispatch-only optimal power flow (linearised DC/Kirchhoff), fixed capacities, no investment, no unit commitment"
+
+network:
+  source: "PyPSA-KR base network (OSM-derived, 648 buses/803 lines), committed busmaps elec_s and elec_s_56"
+  line_rating_convention_primary: "num_parallel = OSM circuits / 3 (cables -> circuits)"
+  line_rating_convention_sensitivity: "num_parallel = OSM circuits (PyPSA-KR as committed)"
+  s_max_pu: 0.7
+  hvdc_jeju_mw: [295, 410]   # derived from PyPSA-KR DC lines (±180 kV, ±250 kV); HVDC #3 (post-2018) absent from data
+  busmap_correction: "2 mainland buses (330, 331; 34.37N) moved out of the Jeju cluster"
+
+demand:
+  annual_series: "KPX hourly national grid demand 2025 (data.go.kr 15065266), 565.05 TWh, peak 95.95 GW"
+  spatial_split: "province share = 2025 KEPCO electricity sales by province (EPSIS 060405); within a province, by the number of 154 kV base-network buses per cluster (load-substation proxy)"
+  boundary: "grid demand (includes network losses, excludes plant own use); compared with NET generation"
+
+supply:
+  capacities: "KPX end-2025 installed capacity by energy (EPSIS 020702) for conventional; IRENA end-2025 for solar/onshore/offshore"
+  locations: "EPSIS plant list matched to WRI GPPD v1.3 sites (configs/plant_site_mapping.csv); unmatched coal on OSM points; LNG/oil pro rata over GPPD sites"
+  operating_envelope: "prior year 2024 (EPSIS plant-level net load factors: nuclear 0.784, coal 0.447, hydro 0.249); LNG/oil 1.0"
+  marginal_costs: "2024 KPX fuel unit costs converted with assumed calorific values/efficiencies (build_fleet.CONV)"
+  must_run_other: "bioenergy, fuel cell, IGCC, other N&R, others at 2024 KPX gross generation (24.70 TWh), flat; NOT validated (input)"
+  renewables: "ERA5 2025 (Open-Meteo, models=era5) through atlite PV/wind models; uncalibrated"
+  storage: "pumped storage 4.70 GW, 6 h, round-trip 0.75; no grid batteries modelled (data gap)"
+  load_shedding_krw_per_mwh: 5000000   # ~17x the highest marginal cost; a diagnostic, not a market price
+
+tolerances:
+  # Basis: (i) quantities supplied to the model are INPUT RECONCILIATION checks (tight; they test data handling only);
+  # (ii) dispatch outputs are judged against observed KPX/EPSIS statistics with tolerances set by judgment,
+  #     reflecting a linear, unit-commitment-free, single-cost-per-fuel model run with prior-year parameters.
+  #     No verified literature value is relied on; these are the author's pre-registered acceptance criteria.
+  input_reconciliation:
+    installed_capacity_by_technology_rel: 0.01      # model vs KPX/IRENA (data handling check, not accuracy)
+    annual_demand_rel: 0.01                         # model load vs KPX hourly demand total
+  independent_validation:
+    nuclear_net_generation_rel: 0.10      # nuclear is baseload; prior-year availability should be within ~10 %
+    coal_net_generation_rel: 0.15         # coal output depends on policy caps and outages not modelled
+    lng_net_generation_rel: 0.20          # LNG is the marginal/residual fuel; errors accumulate here
+    solar_generation_rel: 0.15            # uncalibrated ERA5 PV vs observed; allows reanalysis bias + curtailment
+    wind_generation_rel: 0.25             # small fleet, uncertain locations and turbine data
+    renewable_total_rel: 0.10
+    hydro_plus_phs_generation_rel: 0.25
+    capacity_factor_abs_pp: 5.0           # per technology, percentage points
+    unserved_energy_share_max: 0.0001     # < 0.01 % of annual demand
+    hourly_solar_shape_corr_min: 0.85     # Pearson r, model solar availability vs KPX traded solar (shape only)
+    hourly_demand_balance_abs_mw_max: 1.0 # energy balance closure per snapshot (numerical)
+    line_limit_violation_mw_max: 1.0      # |flow| <= s_max_pu * s_nom (numerical)
+  curtailment: "no verified 2025 national curtailment benchmark in the project; reported, not validated"

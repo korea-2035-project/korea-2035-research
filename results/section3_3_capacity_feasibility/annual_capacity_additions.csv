@@ -1,0 +1,361 @@
+model_id,objective,tech,year,named_gw,unnamed_gw,total_added_gw,cap_group,cap_gw_per_yr,group_added_gw,at_cap,closing_stock_gw,label,role
+B-e1 sustained,min_gw,solar,2026,0,3.14772,3.14772,solar,3.14772,3.14772,True,33.4941,Historical deployment,main
+B-e1 sustained,min_gw,solar,2027,0,3.14772,3.14772,solar,3.14772,3.14772,True,36.6418,Historical deployment,main
+B-e1 sustained,min_gw,solar,2028,0,3.14772,3.14772,solar,3.14772,3.14772,True,39.7895,Historical deployment,main
+B-e1 sustained,min_gw,solar,2029,0,3.14772,3.14772,solar,3.14772,3.14772,True,42.9373,Historical deployment,main
+B-e1 sustained,min_gw,solar,2030,0,3.14772,3.14772,solar,3.14772,3.14772,True,46.085,Historical deployment,main
+B-e1 sustained,min_gw,solar,2031,0,3.14772,3.14772,solar,3.14772,3.14772,True,49.2327,Historical deployment,main
+B-e1 sustained,min_gw,solar,2032,0,3.14772,3.14772,solar,3.14772,3.14772,True,52.3804,Historical deployment,main
+B-e1 sustained,min_gw,solar,2033,0,3.14772,3.14772,solar,3.14772,3.14772,True,55.5282,Historical deployment,main
+B-e1 sustained,min_gw,solar,2034,0,3.14772,3.14772,solar,3.14772,3.14772,True,58.6759,Historical deployment,main
+B-e1 sustained,min_gw,solar,2035,0,3.14772,3.14772,solar,3.14772,3.14772,False,61.8236,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2026,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.36525,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2027,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.52586,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2028,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.68648,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2029,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.8471,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2030,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.00771,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2031,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.16833,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2032,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.32895,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2033,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.48956,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2034,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.65018,Historical deployment,main
+B-e1 sustained,min_gw,onshore,2035,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.8108,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2026,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2027,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2028,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2029,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2030,0,0.005,0.005,offshore,0.005,0.005,True,0.251,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2031,0,0.005,0.005,offshore,0.005,0.005,True,0.256,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2032,0,0.005,0.005,offshore,0.005,0.005,True,0.261,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2033,0,0.005,0.005,offshore,0.005,0.005,True,0.266,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2034,0,0.005,0.005,offshore,0.005,0.005,True,0.271,Historical deployment,main
+B-e1 sustained,min_gw,offshore,2035,0,0.005,0.005,offshore,0.005,0.005,True,0.276,Historical deployment,main
+B-e1 sustained,min_capex,solar,2026,0,3.14772,3.14772,solar,3.14772,3.14772,True,33.4941,Historical deployment,main
+B-e1 sustained,min_capex,solar,2027,0,3.14772,3.14772,solar,3.14772,3.14772,True,36.6418,Historical deployment,main
+B-e1 sustained,min_capex,solar,2028,0,3.14772,3.14772,solar,3.14772,3.14772,True,39.7895,Historical deployment,main
+B-e1 sustained,min_capex,solar,2029,0,3.14772,3.14772,solar,3.14772,3.14772,True,42.9373,Historical deployment,main
+B-e1 sustained,min_capex,solar,2030,0,3.14772,3.14772,solar,3.14772,3.14772,True,46.085,Historical deployment,main
+B-e1 sustained,min_capex,solar,2031,0,3.14772,3.14772,solar,3.14772,3.14772,True,49.2327,Historical deployment,main
+B-e1 sustained,min_capex,solar,2032,0,3.14772,3.14772,solar,3.14772,3.14772,True,52.3804,Historical deployment,main
+B-e1 sustained,min_capex,solar,2033,0,3.14772,3.14772,solar,3.14772,3.14772,True,55.5282,Historical deployment,main
+B-e1 sustained,min_capex,solar,2034,0,3.14772,3.14772,solar,3.14772,3.14772,True,58.6759,Historical deployment,main
+B-e1 sustained,min_capex,solar,2035,0,3.14772,3.14772,solar,3.14772,3.14772,True,61.8236,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2026,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.36525,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2027,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.52586,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2028,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.68648,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2029,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.8471,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2030,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.00771,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2031,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.16833,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2032,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.32895,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2033,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.48956,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2034,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.65018,Historical deployment,main
+B-e1 sustained,min_capex,onshore,2035,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.8108,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2026,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2027,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2028,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2029,0,0,0,offshore,0.005,0,False,0.246,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2030,0,0.005,0.005,offshore,0.005,0.005,True,0.251,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2031,0,0.005,0.005,offshore,0.005,0.005,True,0.256,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2032,0,0.005,0.005,offshore,0.005,0.005,True,0.261,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2033,0,0.005,0.005,offshore,0.005,0.005,True,0.266,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2034,0,0.005,0.005,offshore,0.005,0.005,True,0.271,Historical deployment,main
+B-e1 sustained,min_capex,offshore,2035,0,0.00499924,0.00499924,offshore,0.005,0.00499924,True,0.275999,Historical deployment,main
+C-C1 hist rates,min_gw,solar,2026,0,3.14772,3.14772,solar,3.14772,3.14772,True,33.4941,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2027,0,3.14772,3.14772,solar,3.14772,3.14772,True,36.6418,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2028,0,3.14772,3.14772,solar,3.14772,3.14772,True,39.7895,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2029,0,3.14772,3.14772,solar,3.14772,3.14772,True,42.9373,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2030,0,3.14772,3.14772,solar,3.14772,3.14772,True,46.085,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2031,0,3.14772,3.14772,solar,3.14772,3.14772,True,49.2327,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2032,0,3.14772,3.14772,solar,3.14772,3.14772,True,52.3804,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2033,0,3.14772,3.14772,solar,3.14772,3.14772,True,55.5282,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2034,0,3.14772,3.14772,solar,3.14772,3.14772,True,58.6759,Strict project-evidence case,main
+C-C1 hist rates,min_gw,solar,2035,0,3.14772,3.14772,solar,3.14772,3.14772,False,61.8236,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2026,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.36525,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2027,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.52586,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2028,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.68648,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2029,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.8471,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2030,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.00771,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2031,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.16833,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2032,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.32895,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2033,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.48956,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2034,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.65018,Strict project-evidence case,main
+C-C1 hist rates,min_gw,onshore,2035,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.8108,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2026,0,0,0,none (project windows only),,0,False,0.246,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2027,0,0,0,none (project windows only),,0,False,0.246,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2028,0.3591,0,0.3591,none (project windows only),,0.3591,False,0.6051,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2029,0.39,0,0.39,none (project windows only),,0.39,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2030,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2031,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2032,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2033,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2034,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_gw,offshore,2035,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2026,0,3.14772,3.14772,solar,3.14772,3.14772,True,33.4941,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2027,0,3.14772,3.14772,solar,3.14772,3.14772,True,36.6418,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2028,0,3.14772,3.14772,solar,3.14772,3.14772,True,39.7895,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2029,0,3.14772,3.14772,solar,3.14772,3.14772,True,42.9373,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2030,0,3.14772,3.14772,solar,3.14772,3.14772,True,46.085,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2031,0,3.14772,3.14772,solar,3.14772,3.14772,True,49.2327,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2032,0,3.14772,3.14772,solar,3.14772,3.14772,True,52.3804,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2033,0,3.14772,3.14772,solar,3.14772,3.14772,True,55.5282,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2034,0,3.14772,3.14772,solar,3.14772,3.14772,True,58.6759,Strict project-evidence case,main
+C-C1 hist rates,min_capex,solar,2035,0,3.14772,3.14772,solar,3.14772,3.14772,True,61.8236,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2026,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.36525,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2027,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.52586,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2028,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.68648,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2029,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.8471,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2030,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.00771,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2031,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.16833,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2032,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.32895,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2033,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.48956,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2034,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.65018,Strict project-evidence case,main
+C-C1 hist rates,min_capex,onshore,2035,0,0.160615,0.160615,onshore,0.160617,0.160615,False,3.81079,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2026,0,0,0,none (project windows only),,0,False,0.246,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2027,0,0,0,none (project windows only),,0,False,0.246,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2028,0.3591,0,0.3591,none (project windows only),,0.3591,False,0.6051,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2029,0.39,0,0.39,none (project windows only),,0.39,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2030,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2031,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2032,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2033,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2034,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C1 hist rates,min_capex,offshore,2035,0,0,0,none (project windows only),,0,False,0.9951,Strict project-evidence case,main
+C-C2 hist rates,min_gw,solar,2026,0,3.14772,3.14772,solar,3.14772,3.14772,True,33.4941,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2027,0,3.14772,3.14772,solar,3.14772,3.14772,True,36.6418,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2028,0,3.14772,3.14772,solar,3.14772,3.14772,True,39.7895,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2029,0,3.14772,3.14772,solar,3.14772,3.14772,True,42.9373,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2030,0,3.14772,3.14772,solar,3.14772,3.14772,True,46.085,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2031,0,3.14772,3.14772,solar,3.14772,3.14772,True,49.2327,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2032,0,3.14772,3.14772,solar,3.14772,3.14772,True,52.3804,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2033,0,3.14772,3.14772,solar,3.14772,3.14772,True,55.5282,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2034,0,3.14772,3.14772,solar,3.14772,3.14772,True,58.6759,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,solar,2035,0,3.14772,3.14772,solar,3.14772,3.14772,False,61.8236,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2026,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.36525,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2027,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.52586,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2028,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.68648,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2029,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.8471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2030,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.00771,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2031,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.16833,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2032,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.32895,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2033,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.48956,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2034,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.65018,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,onshore,2035,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.8108,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2026,0.3591,0,0.3591,none (project windows only),,0.3591,False,0.6051,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2027,0,0,0,none (project windows only),,0,False,0.6051,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2028,0.676,0,0.676,none (project windows only),,0.676,False,1.2811,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2029,1.026,0,1.026,none (project windows only),,1.026,False,2.3071,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2030,1.341,0,1.341,none (project windows only),,1.341,False,3.6481,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2031,1.599,0,1.599,none (project windows only),,1.599,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2032,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2033,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2034,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_gw,offshore,2035,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2026,0,3.14772,3.14772,solar,3.14772,3.14772,True,33.4941,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2027,0,3.14772,3.14772,solar,3.14772,3.14772,True,36.6418,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2028,0,3.14772,3.14772,solar,3.14772,3.14772,True,39.7895,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2029,0,3.14772,3.14772,solar,3.14772,3.14772,True,42.9373,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2030,0,3.14772,3.14772,solar,3.14772,3.14772,True,46.085,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2031,0,3.14772,3.14772,solar,3.14772,3.14772,True,49.2327,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2032,0,3.14772,3.14772,solar,3.14772,3.14772,True,52.3804,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2033,0,3.14772,3.14772,solar,3.14772,3.14772,True,55.5282,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2034,0,3.14772,3.14772,solar,3.14772,3.14772,True,58.6759,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,solar,2035,0,3.14772,3.14772,solar,3.14772,3.14772,True,61.8236,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2026,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.36525,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2027,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.52586,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2028,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.68648,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2029,0,0.160617,0.160617,onshore,0.160617,0.160617,True,2.8471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2030,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.00771,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2031,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.16833,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2032,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.32895,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2033,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.48956,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2034,0,0.160617,0.160617,onshore,0.160617,0.160617,True,3.65018,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,onshore,2035,0,0.160615,0.160615,onshore,0.160617,0.160615,False,3.81079,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2026,0.3591,0,0.3591,none (project windows only),,0.3591,False,0.6051,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2027,0,0,0,none (project windows only),,0,False,0.6051,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2028,0.676,0,0.676,none (project windows only),,0.676,False,1.2811,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2029,1.026,0,1.026,none (project windows only),,1.026,False,2.3071,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2030,1.341,0,1.341,none (project windows only),,1.341,False,3.6481,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2031,1.599,0,1.599,none (project windows only),,1.599,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2032,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2033,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2034,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+C-C2 hist rates,min_capex,offshore,2035,0,0,0,none (project windows only),,0,False,5.2471,Less restrictive project case (C2),appendix
+B-e4 plan-implied,min_gw,solar,2026,0,4.74,4.74,solar,4.74,4.74,True,35.0864,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2027,0,4.74,4.74,solar,4.74,4.74,True,39.8264,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2028,0,4.74,4.74,solar,4.74,4.74,True,44.5664,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2029,0,4.74,4.74,solar,4.74,4.74,True,49.3064,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2030,0,4.74,4.74,solar,4.74,4.74,True,54.0464,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2031,0,2.86667,2.86667,solar,2.86667,2.86667,True,56.913,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2032,0,2.86667,2.86667,solar,2.86667,2.86667,True,59.7797,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2033,0,2.86667,2.86667,solar,2.86667,2.86667,True,62.6464,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2034,0,2.86667,2.86667,solar,2.86667,2.86667,True,65.513,Government-plan deployment,main
+B-e4 plan-implied,min_gw,solar,2035,0,2.86667,2.86667,solar,2.86667,2.86667,False,68.3797,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2026,0,3.06,3.06,wind,3.06,3.06,True,5.26463,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2027,0,3.06,3.06,wind,3.06,3.06,True,8.32463,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2028,0,3.06,3.06,wind,3.06,3.06,True,11.3846,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2029,0,3.06,3.06,wind,3.06,3.06,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2030,0,0,0,wind,3.06,3.06,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2031,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2032,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2033,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2034,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_gw,onshore,2035,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2026,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2027,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2028,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2029,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2030,0,3.06,3.06,wind,3.06,3.06,True,3.306,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2031,0,2.86667,2.86667,wind,2.86667,2.86667,True,6.17267,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2032,0,2.86667,2.86667,wind,2.86667,2.86667,True,9.03933,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2033,0,2.86667,2.86667,wind,2.86667,2.86667,True,11.906,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2034,0,2.86667,2.86667,wind,2.86667,2.86667,True,14.7727,Government-plan deployment,main
+B-e4 plan-implied,min_gw,offshore,2035,0,2.86667,2.86667,wind,2.86667,2.86667,True,17.6393,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2026,0,4.74,4.74,solar,4.74,4.74,True,35.0864,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2027,0,4.74,4.74,solar,4.74,4.74,True,39.8264,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2028,0,4.74,4.74,solar,4.74,4.74,True,44.5664,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2029,0,4.74,4.74,solar,4.74,4.74,True,49.3064,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2030,0,4.74,4.74,solar,4.74,4.74,True,54.0464,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2031,0,2.86667,2.86667,solar,2.86667,2.86667,True,56.913,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2032,0,2.86667,2.86667,solar,2.86667,2.86667,True,59.7797,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2033,0,2.86667,2.86667,solar,2.86667,2.86667,True,62.6464,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2034,0,2.86667,2.86667,solar,2.86667,2.86667,True,65.513,Government-plan deployment,main
+B-e4 plan-implied,min_capex,solar,2035,0,2.86667,2.86667,solar,2.86667,2.86667,True,68.3797,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2026,0,3.06,3.06,wind,3.06,3.06,True,5.26463,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2027,0,3.06,3.06,wind,3.06,3.06,True,8.32463,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2028,0,3.06,3.06,wind,3.06,3.06,True,11.3846,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2029,0,3.06,3.06,wind,3.06,3.06,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2030,0,0,0,wind,3.06,3.06,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2031,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2032,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2033,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2034,0,0,0,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_capex,onshore,2035,0,2.61776e-06,2.61776e-06,wind,2.86667,2.86667,True,14.4446,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2026,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2027,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2028,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2029,0,0,0,wind,3.06,3.06,True,0.246,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2030,0,3.06,3.06,wind,3.06,3.06,True,3.306,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2031,0,2.86667,2.86667,wind,2.86667,2.86667,True,6.17267,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2032,0,2.86667,2.86667,wind,2.86667,2.86667,True,9.03933,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2033,0,2.86667,2.86667,wind,2.86667,2.86667,True,11.906,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2034,0,2.86667,2.86667,wind,2.86667,2.86667,True,14.7727,Government-plan deployment,main
+B-e4 plan-implied,min_capex,offshore,2035,0,2.86666,2.86666,wind,2.86667,2.86667,True,17.6393,Government-plan deployment,main
+C-C4 plan rates,min_gw,solar,2026,0,4.74,4.74,solar,4.74,4.74,True,35.0864,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2027,0,4.74,4.74,solar,4.74,4.74,True,39.8264,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2028,0,4.74,4.74,solar,4.74,4.74,True,44.5664,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2029,0.599,4.141,4.74,solar,4.74,4.74,True,49.3064,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2030,0.386,4.354,4.74,solar,4.74,4.74,True,54.0464,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2031,0,2.86667,2.86667,solar,2.86667,2.86667,True,56.913,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2032,0.218,2.64867,2.86667,solar,2.86667,2.86667,True,59.7797,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2033,0,2.86667,2.86667,solar,2.86667,2.86667,True,62.6464,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2034,0,2.86667,2.86667,solar,2.86667,2.86667,True,65.513,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,solar,2035,0.068,2.79867,2.86667,solar,2.86667,2.86667,False,68.3797,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2026,0.1462,1.3547,1.5009,wind,3.06,3.06,True,3.70553,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2027,1.5657,1.0803,2.646,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2028,0,0,0,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2029,0,0,0,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2030,0,0,0,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2031,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2032,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2033,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2034,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,onshore,2035,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2026,1.5591,0,1.5591,wind,3.06,3.06,True,1.8051,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2027,0.414,0,0.414,wind,3.06,3.06,True,2.2191,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2028,3.06,0,3.06,wind,3.06,3.06,True,5.2791,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2029,3.06,0,3.06,wind,3.06,3.06,True,8.3391,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2030,3.06,0,3.06,wind,3.06,3.06,True,11.3991,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2031,2.86667,0,2.86667,wind,2.86667,2.86667,True,14.2658,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2032,2.86667,0,2.86667,wind,2.86667,2.86667,True,17.1324,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2033,2.86667,0,2.86667,wind,2.86667,2.86667,True,19.9991,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2034,2.86667,0,2.86667,wind,2.86667,2.86667,True,22.8658,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_gw,offshore,2035,2.86667,0,2.86667,wind,2.86667,2.86667,True,25.7324,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2026,0,4.74,4.74,solar,4.74,4.74,True,35.0864,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2027,0,4.74,4.74,solar,4.74,4.74,True,39.8264,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2028,0,4.74,4.74,solar,4.74,4.74,True,44.5664,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2029,0.299,4.441,4.74,solar,4.74,4.74,True,49.3064,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2030,0.386,4.354,4.74,solar,4.74,4.74,True,54.0464,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2031,0,2.86667,2.86667,solar,2.86667,2.86667,True,56.913,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2032,0.518,2.34867,2.86667,solar,2.86667,2.86667,True,59.7797,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2033,0,2.86667,2.86667,solar,2.86667,2.86667,True,62.6464,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2034,0,2.86667,2.86667,solar,2.86667,2.86667,True,65.513,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,solar,2035,0.1,2.76667,2.86667,solar,2.86667,2.86667,True,68.3797,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2026,0.1062,1.3947,1.5009,wind,3.06,3.06,True,3.70553,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2027,1.6057,1.0403,2.646,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2028,0,0,0,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2029,0,0,0,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2030,0,0,0,wind,3.06,3.06,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2031,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2032,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2033,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2034,0,0,0,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,onshore,2035,2.61776e-06,0,2.61776e-06,wind,2.86667,2.86667,True,6.35153,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2026,1.5591,0,1.5591,wind,3.06,3.06,True,1.8051,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2027,0.414,0,0.414,wind,3.06,3.06,True,2.2191,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2028,3.06,0,3.06,wind,3.06,3.06,True,5.2791,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2029,3.06,0,3.06,wind,3.06,3.06,True,8.3391,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2030,3.06,0,3.06,wind,3.06,3.06,True,11.3991,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2031,2.86667,0,2.86667,wind,2.86667,2.86667,True,14.2658,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2032,2.86667,0,2.86667,wind,2.86667,2.86667,True,17.1324,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2033,2.86667,0,2.86667,wind,2.86667,2.86667,True,19.9991,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2034,2.86667,0,2.86667,wind,2.86667,2.86667,True,22.8658,"Expanded pipeline, plan construction limits",main
+C-C4 plan rates,min_capex,offshore,2035,2.86666,0,2.86666,wind,2.86667,2.86667,True,25.7324,"Expanded pipeline, plan construction limits",main
+C-C4 peak rates,min_gw,solar,2026,0.06,3.84823,3.90823,solar,3.90823,3.90823,True,34.2546,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2027,0,3.90823,3.90823,solar,3.90823,3.90823,True,38.1628,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2028,0.2,3.70823,3.90823,solar,3.90823,3.90823,True,42.071,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2029,0.486,3.42223,3.90823,solar,3.90823,3.90823,True,45.9793,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2030,0.05,3.85823,3.90823,solar,3.90823,3.90823,True,49.8875,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2031,0,3.90823,3.90823,solar,3.90823,3.90823,True,53.7957,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2032,0,3.90823,3.90823,solar,3.90823,3.90823,True,57.7039,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2033,0.414,3.49423,3.90823,solar,3.90823,3.90823,True,61.6122,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2034,0,3.90823,3.90823,solar,3.90823,3.90823,True,65.5204,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,solar,2035,0.05,3.85822,3.90822,solar,3.90823,3.90822,False,69.4286,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2026,0.064,0.165845,0.229845,onshore,0.229845,0.229845,True,2.43448,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2027,0.229845,0,0.229845,onshore,0.229845,0.229845,True,2.66432,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2028,0.037,0.192845,0.229845,onshore,0.229845,0.229845,True,2.89417,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2029,0.229845,0,0.229845,onshore,0.229845,0.229845,True,3.12401,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2030,0.081,0.148845,0.229845,onshore,0.229845,0.229845,True,3.35386,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2031,0.229845,0,0.229845,onshore,0.229845,0.229845,True,3.5837,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2032,0.229845,0,0.229845,onshore,0.229845,0.229845,True,3.81355,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2033,0.229845,0,0.229845,onshore,0.229845,0.229845,True,4.04339,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2034,0.229845,0,0.229845,onshore,0.229845,0.229845,True,4.27324,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,onshore,2035,0.229845,0,0.229845,onshore,0.229845,0.229845,True,4.50308,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2026,1.5591,0,1.5591,none (project windows only),,1.5591,False,1.8051,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2027,0.414,0,0.414,none (project windows only),,0.414,False,2.2191,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2028,14.287,0,14.287,none (project windows only),,14.287,False,16.5061,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2029,3.684,0,3.684,none (project windows only),,3.684,False,20.1901,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2030,5.105,0,5.105,none (project windows only),,5.105,False,25.2951,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2031,6.1501,0,6.1501,none (project windows only),,6.1501,False,31.4452,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2032,0,0,0,none (project windows only),,0,False,31.4452,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2033,1.15,0,1.15,none (project windows only),,1.15,False,32.5952,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2034,0.16,0,0.16,none (project windows only),,0.16,False,32.7552,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_gw,offshore,2035,0,0,0,none (project windows only),,0,False,32.7552,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2026,0.06,3.84823,3.90823,solar,3.90823,3.90823,True,34.2546,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2027,0,3.90823,3.90823,solar,3.90823,3.90823,True,38.1628,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2028,0.626,3.28223,3.90823,solar,3.90823,3.90823,True,42.071,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2029,0.153,3.75523,3.90823,solar,3.90823,3.90823,True,45.9793,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2030,0,3.90823,3.90823,solar,3.90823,3.90823,True,49.8875,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2031,0,3.90823,3.90823,solar,3.90823,3.90823,True,53.7957,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2032,0,3.90823,3.90823,solar,3.90823,3.90823,True,57.7039,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2033,0.414,3.49423,3.90823,solar,3.90823,3.90823,True,61.6122,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2034,0,3.90823,3.90823,solar,3.90823,3.90823,True,65.5204,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,solar,2035,0.05,3.85823,3.90823,solar,3.90823,3.90823,True,69.4286,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2026,0.104,0.125845,0.229845,onshore,0.229845,0.229845,True,2.43448,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2027,0.229845,0,0.229845,onshore,0.229845,0.229845,True,2.66432,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2028,0.229845,0,0.229845,onshore,0.229845,0.229845,True,2.89417,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2029,0.229845,0,0.229845,onshore,0.229845,0.229845,True,3.12401,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2030,0.229845,0,0.229845,onshore,0.229845,0.229845,True,3.35386,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2031,0.229845,0,0.229845,onshore,0.229845,0.229845,True,3.5837,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2032,0.229845,0,0.229845,onshore,0.229845,0.229845,True,3.81355,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2033,0.229845,0,0.229845,onshore,0.229845,0.229845,True,4.04339,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2034,0.229845,0,0.229845,onshore,0.229845,0.229845,True,4.27324,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,onshore,2035,0.229844,0,0.229844,onshore,0.229845,0.229844,False,4.50308,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2026,1.5591,0,1.5591,none (project windows only),,1.5591,False,1.8051,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2027,0.414,0,0.414,none (project windows only),,0.414,False,2.2191,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2028,14.287,0,14.287,none (project windows only),,14.287,False,16.5061,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2029,3.684,0,3.684,none (project windows only),,3.684,False,20.1901,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2030,5.105,0,5.105,none (project windows only),,5.105,False,25.2951,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2031,6.1501,0,6.1501,none (project windows only),,6.1501,False,31.4452,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2032,0,0,0,none (project windows only),,0,False,31.4452,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2033,1.15,0,1.15,none (project windows only),,1.15,False,32.5952,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2034,0.16,0,0.16,none (project windows only),,0.16,False,32.7552,"Upper bound: expanded pipeline, uncapped offshore",appendix
+C-C4 peak rates,min_capex,offshore,2035,0,0,0,none (project windows only),,0,False,32.7552,"Upper bound: expanded pipeline, uncapped offshore",appendix

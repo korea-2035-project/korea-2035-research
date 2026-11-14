@@ -279,6 +279,25 @@ At the 2020–25 pace (0.69 pp/yr) the Ember-basis renewable share reaches about
 requires 1.95 pp/yr (about 2.8×). This is a trend extrapolation, not a forecast. The design agent's instructions are
 in `design_agent_handoff.md`; definitions and limitations are in `sources.md`. Tests: `tests/test_section3_1.py`.
 
+## Section 3.3 capacity-feasibility audit
+
+`scripts/audit_section3_3.py` audits the existing annual capacity-expansion LP (`src/korea2035/integrated/`) without
+changing it. It writes to `results/section3_3_capacity_feasibility/`.
+
+- **Reproduction.** It first runs the unmodified integrated runner in a sandbox (`KOREA2035_ROOT`) and byte-compares
+  every committed output (`reproduction_check.csv`). Reports are written only if all of them reproduce.
+- **Headline results.** At official demand (207.45 TWh required):
+  - historical rates: 102.7 TWh (`B-e1 sustained`);
+  - strict project evidence: 104.6 TWh (`C-C1 hist rates`);
+  - plan rates: 173.4 TWh (`B-e4 plan-implied`);
+  - expanded pipeline at plan limits: 179.5 TWh (`C-C4 plan rates`).
+- **Documents.**
+  - `model_audit.md`;
+  - `constraints_and_limitations.md`;
+  - `pypsa_korea_readiness.md` (an assessment only; PyPSA is not run);
+  - `design_agent_handoff.md`.
+- **Tests.** `tests/test_section3_3.py`.
+
 ## Evidence chain
 
 You can trace any result back to its official source:

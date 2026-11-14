@@ -1,0 +1,5 @@
+bar_label,model_id,existing_fleet_and_hydro_bio_twh,named_projects_construction_evidence_twh,named_projects_weak_evidence_twh,unnamed_additions_twh,total_2035_twh,requirement_twh,shortfall_twh,offshore_annual_limit
+Historical build rates,B-e1 sustained,60.4413,0,0,42.2641,102.705,207.45,104.745,"historical median 0.005 GW/yr (unnamed, from 2030)"
+Strict project evidence (historical rates),C-C1 hist rates,60.4413,1.96863,0,42.1918,104.602,207.45,102.848,no annual cap; limited by project MW and windows (0.75 GW in total; max 0.39 GW in 2029 vs historical peak 0.10 GW/yr)
+Government-plan build rates,B-e4 plan-implied,60.4413,0,0,112.917,173.359,207.45,34.0914,within plan combined wind cap 3.06 / 2.87 GW/yr (shared with onshore)
+Expanded pipeline (plan build limits),C-C4 plan rates,60.4413,0.943715,67.0865,51.0703,179.542,207.45,27.9081,within plan combined wind cap 3.06 / 2.87 GW/yr (shared with onshore)

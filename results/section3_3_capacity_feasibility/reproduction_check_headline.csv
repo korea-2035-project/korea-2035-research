@@ -1,0 +1,166 @@
+model_id,objective,quantity,committed,re_solved,abs_diff,match
+B-e1 sustained,min_gw,re_achieved_twh,102.705,102.70540182725892,0.000401827,True
+B-e1 sustained,min_gw,shortfall_twh,104.745,104.74459817274106,0.000401827,True
+B-e1 sustained,min_gw,solar_added_gw,31.4772,31.477233480041217,3.348e-05,True
+B-e1 sustained,min_gw,onshore_added_gw,1.60617,1.6061650000000007,5e-06,True
+B-e1 sustained,min_gw,offshore_added_gw,0.03,0.029999999999999943,5.55112e-17,True
+B-e1 sustained,min_gw,weak_evidence_generation_twh,0.0,0.0,0,True
+B-e1 sustained,min_gw,binding_constraints,envelope:offshore;envelope:onshore;envelope:solar,envelope:offshore;envelope:onshore;envelope:solar,,True
+B-e1 sustained,min_capex,re_achieved_twh,102.705,102.70540182725892,0.000401827,True
+B-e1 sustained,min_capex,shortfall_twh,104.745,104.74459817274106,0.000401827,True
+B-e1 sustained,min_capex,solar_added_gw,31.4772,31.477235000000007,3.5e-05,True
+B-e1 sustained,min_capex,onshore_added_gw,1.60617,1.6061650000000007,5e-06,True
+B-e1 sustained,min_capex,offshore_added_gw,0.0299992,0.029999238964991536,3.8965e-08,True
+B-e1 sustained,min_capex,weak_evidence_generation_twh,0.0,0.0,0,True
+B-e1 sustained,min_capex,binding_constraints,envelope:offshore;envelope:onshore;envelope:solar,envelope:offshore;envelope:onshore;envelope:solar,,True
+B-e1 sustained,min_gw,annual ledger closing stock (30 cells),,,4.8e-05,True
+C-C1 hist rates,min_gw,re_achieved_twh,104.602,104.60176662725887,0.000233373,True
+C-C1 hist rates,min_gw,shortfall_twh,102.848,102.84823337274112,0.000233373,True
+C-C1 hist rates,min_gw,solar_added_gw,31.4772,31.477233480041154,3.348e-05,True
+C-C1 hist rates,min_gw,onshore_added_gw,1.60617,1.6061650000000007,5e-06,True
+C-C1 hist rates,min_gw,offshore_added_gw,0.7491,0.7491000000000001,1.11022e-16,True
+C-C1 hist rates,min_gw,weak_evidence_generation_twh,0.0,0.0,0,True
+C-C1 hist rates,min_gw,binding_constraints,envelope:onshore;envelope:solar;project_mw,envelope:onshore;envelope:solar;project_mw,,True
+C-C1 hist rates,min_capex,re_achieved_twh,104.602,104.60176662725891,0.000233373,True
+C-C1 hist rates,min_capex,shortfall_twh,102.848,102.84823337274108,0.000233373,True
+C-C1 hist rates,min_capex,solar_added_gw,31.4772,31.477235000000007,3.5e-05,True
+C-C1 hist rates,min_capex,onshore_added_gw,1.60616,1.6061639270319827,3.92703e-06,True
+C-C1 hist rates,min_capex,offshore_added_gw,0.7491,0.7491000000000001,1.11022e-16,True
+C-C1 hist rates,min_capex,weak_evidence_generation_twh,0.0,0.0,0,True
+C-C1 hist rates,min_capex,binding_constraints,envelope:onshore;envelope:solar;project_mw,envelope:onshore;envelope:solar;project_mw,,True
+C-C1 hist rates,min_gw,annual ledger closing stock (30 cells),,,4.8e-05,True
+C-C2 hist rates,min_gw,re_achieved_twh,115.776,115.77602262725887,2.26273e-05,True
+C-C2 hist rates,min_gw,shortfall_twh,91.674,91.67397737274112,2.26273e-05,True
+C-C2 hist rates,min_gw,solar_added_gw,31.4772,31.477233480041154,3.348e-05,True
+C-C2 hist rates,min_gw,onshore_added_gw,1.60617,1.6061650000000007,5e-06,True
+C-C2 hist rates,min_gw,offshore_added_gw,5.0011,5.001100000000001,8.88178e-16,True
+C-C2 hist rates,min_gw,weak_evidence_generation_twh,11.1743,11.174256,4.4e-05,True
+C-C2 hist rates,min_gw,binding_constraints,envelope:onshore;envelope:solar;project_mw,envelope:onshore;envelope:solar;project_mw,,True
+C-C2 hist rates,min_capex,re_achieved_twh,115.776,115.77602262725891,2.26273e-05,True
+C-C2 hist rates,min_capex,shortfall_twh,91.674,91.67397737274108,2.26273e-05,True
+C-C2 hist rates,min_capex,solar_added_gw,31.4772,31.477235000000007,3.5e-05,True
+C-C2 hist rates,min_capex,onshore_added_gw,1.60616,1.6061639270319823,3.92703e-06,True
+C-C2 hist rates,min_capex,offshore_added_gw,5.0011,5.001100000000001,8.88178e-16,True
+C-C2 hist rates,min_capex,weak_evidence_generation_twh,11.1743,11.174256,4.4e-05,True
+C-C2 hist rates,min_capex,binding_constraints,envelope:onshore;envelope:solar;project_mw,envelope:onshore;envelope:solar;project_mw,,True
+C-C2 hist rates,min_gw,annual ledger closing stock (30 cells),,,4.8e-05,True
+B-e4 plan-implied,min_gw,re_achieved_twh,173.359,173.35864116612223,0.000358834,True
+B-e4 plan-implied,min_gw,shortfall_twh,34.0914,34.09135883387776,4.11661e-05,True
+B-e4 plan-implied,min_gw,solar_added_gw,38.0333,38.033331813374595,3.18134e-05,True
+B-e4 plan-implied,min_gw,onshore_added_gw,12.24,12.24,0,True
+B-e4 plan-implied,min_gw,offshore_added_gw,17.3933,17.393333333333334,3.33333e-05,True
+B-e4 plan-implied,min_gw,weak_evidence_generation_twh,0.0,0.0,0,True
+B-e4 plan-implied,min_gw,binding_constraints,envelope:solar;envelope:wind,envelope:solar;envelope:wind,,True
+B-e4 plan-implied,min_capex,re_achieved_twh,173.359,173.3586411661222,0.000358834,True
+B-e4 plan-implied,min_capex,shortfall_twh,34.0914,34.09135883387779,4.11661e-05,True
+B-e4 plan-implied,min_capex,solar_added_gw,38.0333,38.03333333333334,3.33333e-05,True
+B-e4 plan-implied,min_capex,onshore_added_gw,12.24,12.240002617761519,2.61776e-06,True
+B-e4 plan-implied,min_capex,offshore_added_gw,17.3933,17.393330715571814,3.07156e-05,True
+B-e4 plan-implied,min_capex,weak_evidence_generation_twh,0.0,0.0,0,True
+B-e4 plan-implied,min_capex,binding_constraints,envelope:solar;envelope:wind,envelope:solar;envelope:wind,,True
+B-e4 plan-implied,min_gw,annual ledger closing stock (30 cells),,,3.6e-05,True
+C-C4 plan rates,min_gw,re_achieved_twh,179.542,179.54186293788027,0.000137062,True
+C-C4 plan rates,min_gw,shortfall_twh,27.9081,27.90813706211972,3.70621e-05,True
+C-C4 plan rates,min_gw,solar_added_gw,38.0333,38.033331813374275,3.18134e-05,True
+C-C4 plan rates,min_gw,onshore_added_gw,4.1469,4.1469,0,True
+C-C4 plan rates,min_gw,offshore_added_gw,25.4864,25.486433333333338,3.33333e-05,True
+C-C4 plan rates,min_gw,weak_evidence_generation_twh,67.0865,67.08646956634806,3.04337e-05,True
+C-C4 plan rates,min_gw,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C4 plan rates,min_capex,re_achieved_twh,179.542,179.5418629378804,0.000137062,True
+C-C4 plan rates,min_capex,shortfall_twh,27.9081,27.90813706211958,3.70621e-05,True
+C-C4 plan rates,min_capex,solar_added_gw,38.0333,38.03333333333333,3.33333e-05,True
+C-C4 plan rates,min_capex,onshore_added_gw,4.1469,4.146902617761652,2.61776e-06,True
+C-C4 plan rates,min_capex,offshore_added_gw,25.4864,25.48643071557169,3.07156e-05,True
+C-C4 plan rates,min_capex,weak_evidence_generation_twh,67.1075,67.10752176883003,2.17688e-05,True
+C-C4 plan rates,min_capex,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C4 plan rates,min_gw,annual ledger closing stock (30 cells),,,3.6e-05,True
+C-C4 peak rates,min_gw,re_achieved_twh,198.8,198.79973915791652,0.000260842,True
+C-C4 peak rates,min_gw,shortfall_twh,8.65026,8.650260842083469,8.42083e-07,True
+C-C4 peak rates,min_gw,solar_added_gw,39.0823,39.08225848004105,4.152e-05,True
+C-C4 peak rates,min_gw,onshore_added_gw,2.29845,2.298450000000001,1.33227e-15,True
+C-C4 peak rates,min_gw,offshore_added_gw,32.5092,32.50920000000001,7.10543e-15,True
+C-C4 peak rates,min_gw,weak_evidence_generation_twh,88.2146,88.21461755031002,1.75503e-05,True
+C-C4 peak rates,min_gw,binding_constraints,envelope:onshore;envelope:solar;project_mw,envelope:onshore;envelope:solar;project_mw,,True
+C-C4 peak rates,min_capex,re_achieved_twh,198.8,198.79973915791666,0.000260842,True
+C-C4 peak rates,min_capex,shortfall_twh,8.65026,8.650260842083327,8.42083e-07,True
+C-C4 peak rates,min_capex,solar_added_gw,39.0823,39.08225999999999,4e-05,True
+C-C4 peak rates,min_capex,onshore_added_gw,2.29845,2.2984489270320223,1.07297e-06,True
+C-C4 peak rates,min_capex,offshore_added_gw,32.5092,32.50920000000001,7.10543e-15,True
+C-C4 peak rates,min_capex,weak_evidence_generation_twh,88.9827,88.98266278834447,3.72117e-05,True
+C-C4 peak rates,min_capex,binding_constraints,envelope:onshore;envelope:solar;project_mw,envelope:onshore;envelope:solar;project_mw,,True
+C-C4 peak rates,min_gw,annual ledger closing stock (30 cells),,,4.6e-05,True
+C-C1 plan rates,min_gw,re_achieved_twh,161.737,161.73733807484237,0.000338075,True
+C-C1 plan rates,min_gw,shortfall_twh,45.7127,45.71266192515762,3.80748e-05,True
+C-C1 plan rates,min_gw,solar_added_gw,38.0333,38.03333181337458,3.18134e-05,True
+C-C1 plan rates,min_gw,onshore_added_gw,28.8842,28.884233333333334,3.33333e-05,True
+C-C1 plan rates,min_gw,offshore_added_gw,0.7491,0.7491000000000001,1.11022e-16,True
+C-C1 plan rates,min_gw,weak_evidence_generation_twh,0.0,0.0,0,True
+C-C1 plan rates,min_gw,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C1 plan rates,min_capex,re_achieved_twh,161.737,161.73733807484234,0.000338075,True
+C-C1 plan rates,min_capex,shortfall_twh,45.7127,45.71266192515765,3.80748e-05,True
+C-C1 plan rates,min_capex,solar_added_gw,38.0333,38.03333333333334,3.33333e-05,True
+C-C1 plan rates,min_capex,onshore_added_gw,28.8842,28.88423464221409,3.46422e-05,True
+C-C1 plan rates,min_capex,offshore_added_gw,0.749099,0.7490986911192461,3.08881e-07,True
+C-C1 plan rates,min_capex,weak_evidence_generation_twh,0.0,0.0,0,True
+C-C1 plan rates,min_capex,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C1 plan rates,min_gw,annual ledger closing stock (30 cells),,,3.66667e-05,True
+C-C3 plan rates,min_gw,re_achieved_twh,165.261,165.2609592844343,4.07156e-05,True
+C-C3 plan rates,min_gw,shortfall_twh,42.189,42.18904071556568,4.07156e-05,True
+C-C3 plan rates,min_gw,solar_added_gw,38.0333,38.03333181337449,3.18134e-05,True
+C-C3 plan rates,min_gw,onshore_added_gw,24.2722,24.272233333333332,3.33333e-05,True
+C-C3 plan rates,min_gw,offshore_added_gw,5.3611,5.3611,0,True
+C-C3 plan rates,min_gw,weak_evidence_generation_twh,13.3613,13.361343054273329,4.30543e-05,True
+C-C3 plan rates,min_gw,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C3 plan rates,min_capex,re_achieved_twh,165.261,165.26095928443434,4.07156e-05,True
+C-C3 plan rates,min_capex,shortfall_twh,42.189,42.18904071556565,4.07156e-05,True
+C-C3 plan rates,min_capex,solar_added_gw,38.0333,38.03333333333333,3.33333e-05,True
+C-C3 plan rates,min_capex,onshore_added_gw,24.2722,24.272234642214094,3.46422e-05,True
+C-C3 plan rates,min_capex,offshore_added_gw,5.3611,5.36109869111924,1.30888e-06,True
+C-C3 plan rates,min_capex,weak_evidence_generation_twh,13.3613,13.361339614534689,3.96145e-05,True
+C-C3 plan rates,min_capex,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C3 plan rates,min_gw,annual ledger closing stock (30 cells),,,3.66667e-05,True
+C-C2 plan rates + unidentified offshore,min_gw,re_achieved_twh,174.933,174.9333453454566,0.000345345,True
+C-C2 plan rates + unidentified offshore,min_gw,shortfall_twh,32.5167,32.5166546545434,4.53455e-05,True
+C-C2 plan rates + unidentified offshore,min_gw,solar_added_gw,38.0333,38.03333181337457,3.18134e-05,True
+C-C2 plan rates + unidentified offshore,min_gw,onshore_added_gw,10.1789,10.178899999999999,1.77636e-15,True
+C-C2 plan rates + unidentified offshore,min_gw,offshore_added_gw,19.4544,19.454433333333334,3.33333e-05,True
+C-C2 plan rates + unidentified offshore,min_gw,weak_evidence_generation_twh,8.82351,8.823509999999997,3.55271e-15,True
+C-C2 plan rates + unidentified offshore,min_gw,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C2 plan rates + unidentified offshore,min_capex,re_achieved_twh,174.933,174.9333453454566,0.000345345,True
+C-C2 plan rates + unidentified offshore,min_capex,shortfall_twh,32.5167,32.5166546545434,4.53455e-05,True
+C-C2 plan rates + unidentified offshore,min_capex,solar_added_gw,38.0333,38.03333333333334,3.33333e-05,True
+C-C2 plan rates + unidentified offshore,min_capex,onshore_added_gw,10.1789,10.178902617761468,2.61776e-06,True
+C-C2 plan rates + unidentified offshore,min_capex,offshore_added_gw,19.4544,19.454430715571867,3.07156e-05,True
+C-C2 plan rates + unidentified offshore,min_capex,weak_evidence_generation_twh,8.82351,8.823509999999997,3.55271e-15,True
+C-C2 plan rates + unidentified offshore,min_capex,binding_constraints,envelope:solar;envelope:wind;project_mw,envelope:solar;envelope:wind;project_mw,,True
+C-C2 plan rates + unidentified offshore,min_gw,annual ledger closing stock (30 cells),,,3.6e-05,True
+B-e3 peak,min_gw,re_achieved_twh,114.811,114.81096155791657,3.84421e-05,True
+B-e3 peak,min_gw,shortfall_twh,92.639,92.63903844208342,3.84421e-05,True
+B-e3 peak,min_gw,solar_added_gw,39.0823,39.08225848004115,4.152e-05,True
+B-e3 peak,min_gw,onshore_added_gw,2.29845,2.2984500000000008,8.88178e-16,True
+B-e3 peak,min_gw,offshore_added_gw,0.6,0.6,0,True
+B-e3 peak,min_gw,weak_evidence_generation_twh,0.0,0.0,0,True
+B-e3 peak,min_gw,binding_constraints,envelope:offshore;envelope:onshore;envelope:solar,envelope:offshore;envelope:onshore;envelope:solar,,True
+B-e3 peak,min_capex,re_achieved_twh,114.811,114.81096155791661,3.84421e-05,True
+B-e3 peak,min_capex,shortfall_twh,92.639,92.63903844208338,3.84421e-05,True
+B-e3 peak,min_capex,solar_added_gw,39.0823,39.08225999999999,4e-05,True
+B-e3 peak,min_capex,onshore_added_gw,2.29845,2.2984500000000008,8.88178e-16,True
+B-e3 peak,min_capex,offshore_added_gw,0.599999,0.5999992389649937,2.38965e-07,True
+B-e3 peak,min_capex,weak_evidence_generation_twh,0.0,0.0,0,True
+B-e3 peak,min_capex,binding_constraints,envelope:offshore;envelope:onshore;envelope:solar,envelope:offshore;envelope:onshore;envelope:solar,,True
+B-e3 peak,min_gw,annual ledger closing stock (30 cells),,,4.6e-05,True
+A-market,min_gw,re_achieved_twh,207.45,207.449999,1e-06,True
+A-market,min_gw,shortfall_twh,0.0,0.0,0,True
+A-market,min_gw,solar_added_gw,0.0,0.0,0,True
+A-market,min_gw,onshore_added_gw,15.373,15.373026640473757,2.66405e-05,True
+A-market,min_gw,offshore_added_gw,45.0356,45.03558295281584,1.70472e-05,True
+A-market,min_gw,weak_evidence_generation_twh,0.0,0.0,0,True
+A-market,min_gw,binding_constraints,potential:offshore,potential:offshore,,True
+A-market,min_capex,re_achieved_twh,207.45,207.449999,1e-06,True
+A-market,min_capex,shortfall_twh,0.0,0.0,0,True
+A-market,min_capex,solar_added_gw,111.724,111.72354907750224,0.000450922,True
+A-market,min_capex,onshore_added_gw,0.0,0.0,0,True
+A-market,min_capex,offshore_added_gw,0.0,0.0,0,True
+A-market,min_capex,weak_evidence_generation_twh,0.0,0.0,0,True
+A-market,min_capex,binding_constraints,,,,True
+A-market,min_gw,annual ledger closing stock (30 cells),,,4.33595e-05,True

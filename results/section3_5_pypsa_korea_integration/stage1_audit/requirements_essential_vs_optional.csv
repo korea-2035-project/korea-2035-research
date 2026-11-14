@@ -1,0 +1,23 @@
+requirement,category,essential_or_optional,reason,current_status
+Isolated pypsa-earth v0.3.0 environment (pinned),software,essential,nothing runs without it,not installed
+LP solver (Gurobi licence or HiGHS),software,essential,solve,not available
+>=25 GB free disk (recommended),software,essential,env + data bundle + cutout + networks,~13 GB free
+Working copy overlay of PyPSA-KR on pypsa-earth v0.3.0 with hash verification,software,essential,no Snakefile in PyPSA-KR,not created
+Hourly weather for at least one named year (ERA5 via CDS key / 2013 bundle / KPG 193 2022),data,essential,renewable availability,missing
+Land-eligibility and bathymetry data (bundle_data_earth + natura),data,essential,potentials and offshore depth for allocation rule,not downloaded
+Validated reference year (2023 or 2025) vs KPX generation by source / demand / peak / curtailment,validation,essential,credibility of all 2035 numbers,not done
+2035 conventional fleet from 11th Basic Plan with cited unit list,data,essential,must-run and dispatchable capacity,not extracted
+2035 delivered demand (generation minus losses and own use) with sourced shares,data,essential,correct load boundary,shares not sourced
+Hourly demand shape (KPX hourly demand),data,essential,hourly balance,not archived
+Fixed 2035 renewable capacity by bus (named via GEM coordinates; unnamed via stated rule),data,essential,the experiment's main input,national totals available; allocation not built
+Explicit VoLL and treatment of load shedding,configuration,essential,unserved energy is a diagnostic,boolean bug identified
+Storage fixed identically in both cases (PHS 4.70 GW; documented batteries),configuration,essential,controlled comparison,battery data missing
+Documented Case B reinforcement (KEPCO plan projects) or explicitly stylised ll factor,data,essential,defines the experiment,KEPCO plan not archived
+Profile calibration reconciling effective vs available CFs,method,essential,avoids double-counting curtailment,curtailment data not sourced
+Second weather year,sensitivity,optional,weather-year uncertainty,-
+Second clustering resolution (56 vs 100),sensitivity,optional,intra-cluster congestion,-
+Second allocation rule for unnamed capacity,sensitivity,essential,congestion depends on siting; cannot be resolved with data,-
+Nuclear minimum-output sensitivity,sensitivity,optional,no unit commitment,-
+Korea-specific fuel and carbon prices,data,optional,operating-cost outputs only,-
+1H temporal resolution (vs 3H),configuration,optional,accuracy of curtailment; runtime,-
+Operating-cost reporting,output,optional,not needed for curtailment/congestion question,-

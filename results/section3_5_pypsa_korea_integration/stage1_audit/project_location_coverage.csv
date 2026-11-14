@@ -1,0 +1,9 @@
+tier,tech,projects,eligible_mw,projects_with_gem_coordinates,mw_with_gem_coordinates,projects_with_province,mw_with_province
+C1,offshore,2,749.1,2,749.1,2,749.1
+C2,offshore,18,5001.1,18,5001.1,13,3306.1
+C3,offshore,19,5361.1,19,5361.1,14,3666.1
+C3,onshore,9,391.5,9,391.5,9,391.5
+C3,solar,6,449.0,6,449.0,6,449.0
+C4,offshore,80,32509.2,80,32509.2,48,16932.2
+C4,onshore,73,4072.4,73,4072.4,66,3857.5
+C4,solar,16,1303.0,16,1303.0,14,1203.0

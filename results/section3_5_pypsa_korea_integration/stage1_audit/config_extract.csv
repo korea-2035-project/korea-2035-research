@@ -1,0 +1,34 @@
+key,value,file,line
+countries,"[""KR""]",configs/config.default.yaml,11
+scenario.clusters,[26],configs/config.default.yaml,33
+scenario.opts,"[""Co2L-CCL-1H""]",configs/config.default.yaml,34
+scenario.ll,"[""copt""]",configs/config.default.yaml,32
+snapshots.start,"""2018-01-01""",configs/config.default.yaml,37
+snapshots.end,"""2018-12-31""",configs/config.default.yaml,38
+load_options.ssp,"""ssp2-2.6""",configs/config.default.yaml,121
+load_options.weather_year,2018,configs/config.default.yaml,122
+load_options.prediction_year,2036,configs/config.default.yaml,123
+load_options.scale,1.7,configs/config.default.yaml,124
+electricity.co2limit,149900000.0,configs/config.default.yaml,129
+electricity.co2base,200400000.0,configs/config.default.yaml,130
+electricity.agg_p_nom_limits,"""data/agg_p_nom_minmax.csv""",configs/config.default.yaml,131
+electricity.extendable_carriers.Generator,"[""solar"", ""onwind"", ""offwind-ac"", ""offwind-dc"", ""CCGT"", ""biomass""]",configs/config.default.yaml,147
+electricity.extendable_carriers.StorageUnit,"[""battery""]",configs/config.default.yaml,148
+electricity.max_hours,"{""battery"": 6, ""H2"": 168}",configs/config.default.yaml,142
+electricity.operational_reserve,"{""activate"": true, ""epsilon_load"": 0.02, ""epsilon_vres"": 0.01, ""contingency"": 0}",configs/config.default.yaml,136
+electricity.conventional_carriers,"[""nuclear"", ""CCGT"", ""coal"", ""biomass""]",configs/config.default.yaml,155
+electricity.renewable_carriers,"[""solar"", ""onwind"", ""offwind-ac"", ""offwind-dc"", ""hydro""]",configs/config.default.yaml,156
+electricity.estimate_renewable_capacities,"{""stats"": ""irena"", ""year"": 2020, ""p_nom_min"": 1.8, ""p_nom_max"": false, ""technology_mapping"": {""Offshore"": [""offwind-ac"", ""offwind-dc""], ""Onshore"": [""onwind""], ""PV"": [""solar""]}}",configs/config.default.yaml,158
+electricity.custom_powerplants,false,configs/config.default.yaml,153
+lines.s_max_pu,0.7,configs/config.default.yaml,179
+lines.length_factor,1.25,configs/config.default.yaml,181
+atlite.cutouts,"[""korea-2018-era5""]",configs/config.default.yaml,196
+renewable.solar.cutout,"""korea-2018-era5""",configs/config.default.yaml,211
+costs.year,2030,configs/config.default.yaml,90
+solving.options.formulation,"""kirchhoff""",configs/config.default.yaml,383
+solving.options.load_shedding,true,configs/config.default.yaml,384
+solving.options.skip_iterations,true,configs/config.default.yaml,389
+solving.solver.name,"""gurobi""",configs/config.default.yaml,26
+enable.retrieve_databundle,false,configs/config.default.yaml,14
+enable.build_cutout,false,configs/config.default.yaml,18
+enable.retrieve_cost_data,true,configs/config.default.yaml,15

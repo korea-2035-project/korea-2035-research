@@ -1,0 +1,102 @@
+path,bytes,sha256,crlf,pypsa_earth_counterpart,comparison,nonwhitespace_diff_lines
+.gitignore,3078,5e2c671ddc9e301dafc241ad1a7c07aa85a91fef560a17721b41977b9eddba17,,,no counterpart in pypsa-earth v0.3.0,
+Image/KR_network.jpg,194216,ab67da0a5a62bd29c44c7e23f7e0043eed116116779520129a18cd5b77699881,,,no counterpart in pypsa-earth v0.3.0,
+LICENSE,1066,160a1dea895fd670feb222afeab0c47c053830c9f52021311fb8a0220d98cafa,,,no counterpart in pypsa-earth v0.3.0,
+Publications/(24.10.23)IAMC_Poster_Kyuil Kwak..pdf,1387115,ef67f43d60bf7871507a0c18e378876a834e91016230971af4dd452d6ed7d21f,,,no counterpart in pypsa-earth v0.3.0,
+Publications/text,6,1425122ae5aab0b056d654015aca0f30c72736c47545f42ea2bd581a3943ac9b,,,no counterpart in pypsa-earth v0.3.0,
+README.md,1237,7ee797bac60892a0a4be7c13965e4f7bca328cb0409de4eab02fb5f69ba33841,,,no counterpart in pypsa-earth v0.3.0,
+configs/bundle_config.yaml,13130,f7dcf84fe1daed75526a6bcd1a2e897d7ca498308d34bf377b93e6af37dd89d2,True,configs/bundle_config.yaml,whitespace / line-ending only,0.0
+configs/config.default.yaml,20875,5cdad1b609cb091f25f409681171502904ade74e6447bcf55904a81e82e90b95,True,config.default.yaml,substantive difference,118.0
+configs/powerplantmatching_config.yaml,5600,bd6cdd3cb6e097c2aa29b397dea05fdd67dd569cbda2c2be39573b3c3c20fac0,True,configs/powerplantmatching_config.yaml,whitespace / line-ending only,0.0
+configs/regions_definition_config.yaml,17102,ce686e3f488663fe9ded10820e5a8e8227770cfb1f6b1500895c973d149b78a6,True,configs/regions_definition_config.yaml,counterpart path missing in pypsa-earth v0.3.0,
+data/base_network/all_buses_build_network.csv,70825,72ce94bc1b27169991f632d6007e508bb99236ac520a40e3b3c428451b11af29,True,,no counterpart in pypsa-earth v0.3.0,
+data/base_network/all_converters_build_network.csv,455,9b644434575d05a80dd99b5aae00f5c218ecc9d43f6017849f9b159aa5ecb559,True,,no counterpart in pypsa-earth v0.3.0,
+data/base_network/all_lines_build_network.csv,1579964,c0e60ec7bd5a0ab398c658b27c80206aa3481fd6be27b9fc57476106def9faa3,True,,no counterpart in pypsa-earth v0.3.0,
+data/base_network/all_transformers_build_network.csv,31792,dc5bdf6c1bd0639a2d521d8bbe7e610c1bfa96d29eda7d43f43c4ebc4b2d4d1d,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s.csv,5579,058a5e8af984d967e6c0e8f16422c6180b5f1ac229928fcafc678601f49cc3c4,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_100.csv,4380,353d076da009336f4332e72ca88ba6f3106c954fe4f65dc81a8f6b651b69e7ea,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_20.csv,4209,485b654f7cde0726d09733537c25fa0a6a192bb331a8e472d47d96879b73e5e0,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_25.csv,4263,4be0438d33006c56b7809ac94c90a89c9122afa6661e40cf5544e5d8facca189,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_256.csv,4629,a6b53cba02e5c526505d7f60250ac0fd8a82d8fa7cc0d3bcf7f5b9d6d38f76d6,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_30.csv,4280,735c24a67094a732d67edca8b56c9d4da27e64ecba8d2a310981944d0235a205,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_300.csv,4644,cdb8ccd19f51974dd468efba9446406b3c41fbc60f4c6e85f966756e3d1c3f1b,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_36.csv,4302,07650f9a3361c66e1f7e385b7c3c38fde311f98a16439ca2e085f6da5af3714a,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_360.csv,4669,60558f30abc427bf702eda911c1e47c5974ae180178ce0b0f0c2a5496681befc,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_371.csv,3246,4463c466aa61f63e2298067338048e20352aa660148c3a0d07929808690676f9,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_54.csv,4331,d0fffd9fa17f31e3bee92f3158c7375325de0f8be7e952e84752cda1ce659971,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/busmap_elec_s_56.csv,4354,a89cb498794cbfbb359e0af1351fd455e54c169012178693c4898d3af3a6fc39,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/connection_costs_s.csv,4,91a4e2f100227487a802ac040b85700f03520b347fbfe4c23b7bf2d97b43d9fa,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_100.csv,2272,66ac3a1212f7510abca28c505135ee07bbc9719a33a1c4205487e4ffd7cdb218,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_20.csv,854,8da1d7368037fd3d60ff4273ef1f2b700f3093ab81c58cb0d01d290b122aad9c,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_25.csv,1043,e184e2cb7cc3a335b49323fd41755a527904a61d75a86087ae69e1162a0c3123,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_256.csv,3781,d49e61159d2cfe304fb2334e81d6e72d76ffc0df97c1de1d0a84ea07df7b2a98,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_30.csv,1150,12dae928e3b1d28468d594f7a7bea9cb3c945c77c28577966830bcdcce7548c9,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_300.csv,4149,18f1e40eac230fb2f8e74f3f8ac58fbe96b3e78de023987f9aab1e568dc60580,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_36.csv,1155,31913e1af658a884284617b7cd8d2b20cc16316ae1102c530711fcd775dad0a1,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_360.csv,4645,3595a27dbfc3d22524d6045642174d165d69ed06e13440df357d70162e48c154,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_371.csv,4718,03b832b090d0bf351c5b2ba408ebb0ef1f884101e04b5a79363c6d88ac459aba,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_54.csv,1546,313239daeb37a72a0ad7857fec79fe542f41f649c0ac6317442d7357a5706c01,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/linemap_elec_s_56.csv,1640,0a511a849ca8dfb86f633254a4e7c869cdadb1970bc2df658606597ce499c105,True,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore.geojson,344829,d2632f832ce883ca13e28309253e57f7d2cf9be407ea0b216fd34865fb45606d,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s.geojson,325873,307ca2443a21cedeb0d6e9cd1c19a6a4bdbb047aba477c235a44130f850a0c58,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_100.geojson,306327,9767a6b4508a358acd3e193f7f7c5b29609b67739fbe2e777378c082a579d8e2,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_20.geojson,292205,490face74d527bbc4696d39ce3170e3df357f8ee06f08b3f2f881c903516f46e,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_25.geojson,292792,9c7ae0e0c7813462f56b0d3f7473a6a0e72a9b8342d4888edf3cb19da6249dc6,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_256.geojson,321019,d15c88f1701f4d5c56f88e371d0a1974fd16d8c51dadd8bfcb9f83ca9c84b5ff,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_30.geojson,294110,e3aa205ab11409785cbe217f09abb140db76724a76dfb2e228a1a841c8db2575,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_300.geojson,321612,60b9ecf5376a5ca503ae70803c64a1176cb737e42c95000a63438c0595d3c1b0,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_36.geojson,295935,803fcc495fdc0393d59e7352b20f0956b70a04ae5dafa855dcea45c4649dc8e2,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_360.geojson,325726,aa463626a2ccbebacce16fe9c8c02c31883c81786f4fc0767887dddb3a664b05,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_371.geojson,325695,82e8e48fac2224bb4a3837c317440792ad006dc6e77e21e439a36ad2b505a7f5,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_54.geojson,300151,650489d5e0e407c5de38de701a2c23ffabff2e0199a6af2a851098c950fbfcf6,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_offshore_elec_s_56.geojson,300785,75bee710a18840f9e95016cc5812cbd376f532531a06136987e03ed8df71bbd8,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore.geojson,304220,7c5523e11e99d1175cfbb8b8388908e411166fd6826b7c00ed97ec5167d9dedd,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s.geojson,253616,5ac85caeabce0d2f54a973d6e077e1862f6b2fc3191fc3fb7650bc9479339893,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_100.geojson,151127,fae9e03d67dfb4768de29c98993f5e35ef924cc93b509d4908e65ee869e89245,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_20.geojson,94080,90a76edce892a01827bf90739e20cd311bd091aacd63044026231116d2685a0c,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_25.geojson,99118,72c25b646c6730d1b910a0998287622c5fbedbfff698d2cdba6172990ebe118e,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_256.geojson,216022,77a80a474837ab1b0064c16e0362606a51bb9238b2618d5f9e004d9d524dd0a7,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_30.geojson,105539,a68f85610961916456cd5c3a3e12cb2c4ac7145fb680620ffd1c4258e933a79e,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_300.geojson,231976,3bf8ae5edcf6410ab250fe169d1588c441ee7c9e44a95f1ad23665670d6a8248,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_36.geojson,111680,312d22b897966df839991e9f338317c0d2330064c184e24179ff7c5f23d30fcf,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_360.geojson,251288,b39ee1ca9223a9ce0abb7877f0877ca8fd1eeac5fd5bb538196032a180c8dafb,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_371.geojson,253003,de3a200d3edd15f2e89502055b3cba1bea1c14d867215fb8a783f3c24b398ef9,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_54.geojson,122366,2acc717a74eaafe7b35a341994f7bdf106e5afd35c2c605833c15b31cc390425,,,no counterpart in pypsa-earth v0.3.0,
+data/bus_regions/regions_onshore_elec_s_56.geojson,126322,395804a33ee27fd74ce4941a3eaf76e69c21b700d21212df5a64dc2519b3ea89,,,no counterpart in pypsa-earth v0.3.0,
+data/costs (data).csv,14197,24c7cdbebc54a198628bd39aece1ca700836a7be6871069961d8418c16cc66e5,True,,no counterpart in pypsa-earth v0.3.0,
+data/costs(resource).csv,75890,b39523f030ecd33f935fd00a30b9028a06cc17e186978492a930e9898c0440bf,False,,no counterpart in pypsa-earth v0.3.0,
+data/data,9,f40f39ed8bc2426fc383752378a9163f3f6c0c1a2cd2ddf3376a5fe64ad37a64,,,no counterpart in pypsa-earth v0.3.0,
+data/eez/eez_boundaries_v11.gpkg,16216064,8e415d065d6a8188201990fc2dd1034ba6504d00ab6ede99922796a6122afee4,,,no counterpart in pypsa-earth v0.3.0,
+data/osm/clean/all_clean_generators.csv,45311,50648706529ed55f99606504bb825777e227d49ef12238fc84b471e81ed444e1,True,,no counterpart in pypsa-earth v0.3.0,
+data/osm/clean/all_clean_generators.geojson,147897,308440368ea0b6b39548fc78a08f6712e1bffd13f8cf234c88beab505d089811,,,no counterpart in pypsa-earth v0.3.0,
+data/osm/clean/all_clean_lines.geojson,3092643,59e34f952d6724cd18534c01bfccf373c8f86636cb0530ad8bb6b470ef0e0f20,,,no counterpart in pypsa-earth v0.3.0,
+data/osm/clean/all_clean_substations.geojson,2310067,87d70135cf7ee02a7805dce35695d2f37b3582ebcf1534d2b91c8db68aaa2cf0,,,no counterpart in pypsa-earth v0.3.0,
+data/renewable_profiles/profile_csp.nc,10032935,80b2ee344bd02cf2f093523eb424b6d42424bad4b52f6766e549df1db348b937,,,no counterpart in pypsa-earth v0.3.0,
+script/__init__.py,136,8a1d41a96c330a4eaa7e974c28ab5084e0e3abbb0b3df7ce0dca4825f50f453a,True,scripts/__init__.py,whitespace / line-ending only,0.0
+script/_helpers.py,25952,a29938f7aaf0db9966dfdc86f4260ffb3b66b6e1c1858e4f3619dc8feb529e91,True,scripts/_helpers.py,substantive difference,39.0
+script/add_electricity.py,32808,1574056d43604da43f72af08de019e46cfdf209f9b0350716ff14f6b6ecb1273,True,scripts/add_electricity.py,substantive difference,2.0
+script/add_extra_components.py,9069,f499b8a5c96597c0658621641d1d313861acf478c49256b899dfdeaef1787a09,True,scripts/add_extra_components.py,whitespace / line-ending only,0.0
+script/augmented_line_connections.py,6301,196dce2277bff5b485e046d1fa245c088860214bc22cd4f4a3bf2a75ebcaa755,True,scripts/augmented_line_connections.py,substantive difference,4.0
+script/base_network.py,18638,bdf7efa59dcc899c8c60876b1b4eb13899cec8863ac61fa23fb95af39f5ae010,True,scripts/base_network.py,substantive difference,117.0
+script/build_bus_regions.py,8586,0af60096a9a58301981a5fbaf634df4507b26c9275e7484c261ec76e514b82b0,True,scripts/build_bus_regions.py,substantive difference,58.0
+script/build_cutout.py,6905,09c01fa93a9db903e476b9f3252bfd2c5a86c7ac5c94a2b408ad4d2e7862aeff,True,scripts/build_cutout.py,substantive difference,2.0
+script/build_demand_profiles.py,9267,ac8948b0f582fc22321ad954895eaf0bc4ab218a5ffa99c28cdf2009636a3827,True,scripts/build_demand_profiles.py,substantive difference,41.0
+script/build_natura_raster.py,7646,bf845125a6c9e1000fd777e9a19b59f50ff94516b84a72042ad7e75a37c6d422,True,scripts/build_natura_raster.py,whitespace / line-ending only,0.0
+script/build_osm_network.py,33292,f54bb1c37fc28e997edd6d3995e2924ede95b2a212e1fc9d29d07252664f272d,True,scripts/build_osm_network.py,whitespace / line-ending only,0.0
+script/build_powerplants.py,15299,90d9a39eaee74fc057b5ef4982208082acd6d97b17e5886bb0f863e8ec9c9037,True,scripts/build_powerplants.py,substantive difference,2.0
+script/build_renewable_profiles.py,32939,3f48e3745632aa27112394ab860ae2708976f810b8d29f8ca7490d5faba798da,True,scripts/build_renewable_profiles.py,whitespace / line-ending only,0.0
+script/build_shapes.py,48893,e36e0ea8076ff89f462b327103edb92e2f10332af78d5c9851cce48327c5e506,True,scripts/build_shapes.py,substantive difference,71.0
+script/build_test_configs.py,2927,150d1ab0dc04cdc69387a5528b60004c673e9f1a84d34bee389cabe44634601b,True,scripts/build_test_configs.py,whitespace / line-ending only,0.0
+script/clean_osm_data.py,36273,c66573f6c4c9c888ea089c5dd18356426830df5d5c663b6e83d53027e4aa7889,True,scripts/clean_osm_data.py,substantive difference,10.0
+script/cluster_network.py,27178,3edc1795631bf64a700af927638a57086a83916e707fd77d50e1fad0216198dc,True,scripts/cluster_network.py,substantive difference,4.0
+script/download_osm_data.py,5023,ba8bae607fc071482a8a65007299b3f119ce2bda8fcbca94fce1e3744960c41e,True,scripts/download_osm_data.py,substantive difference,37.0
+script/make_statistics.py,19583,88e747854c89b81af6ef0cf000fb0e6788384d6c4d5a150b3a54710a14bebcfb,True,scripts/make_statistics.py,whitespace / line-ending only,0.0
+script/make_summary.py,18543,083200239727453062182e6c69f20fdeff2e69cb5c9ee09608d3b5c9ad456c54,True,scripts/make_summary.py,substantive difference,16.0
+script/monte_carlo.py,16990,8b9b2c60d102f29cb0aa69a827e7ad22816ecd1b27579cb35f0d09b7b0f0ef82,True,scripts/monte_carlo.py,substantive difference,269.0
+script/plot_network.py,12467,8c8d5cdb7d34c0c9613f65542ba16d17acfeb1039a35b26363b2794eb31ce550,True,scripts/plot_network.py,whitespace / line-ending only,0.0
+script/plot_summary.py,6335,60bf196332b72c99e7d83661a26d8a75bc2b912749fa96cf3804dd91015f8b88,True,scripts/plot_summary.py,whitespace / line-ending only,0.0
+script/prepare_network.py,15058,68454723947b4b972ff3df2f4a99a8bdc654f54cb54514efef7bfbc613177630,True,scripts/prepare_network.py,whitespace / line-ending only,0.0
+script/retrieve_databundle_light.py,32801,2afcfe63c514aa09cbb723cbc7ef9d9e29950b47b2eec5b7b369683f97dc563c,True,scripts/retrieve_databundle_light.py,whitespace / line-ending only,0.0
+script/scripts,8,ae6cdde667b096b272e2c4fad3c28f89beec33b79da18ef901ea89798dd23c1e,,scripts/scripts,counterpart path missing in pypsa-earth v0.3.0,
+script/simplify_network.py,40156,d2f48a042abecf5fc049b6a84bf28664c1b6aa5c27cb2f32cebf37a1214e7a8c,True,scripts/simplify_network.py,substantive difference,133.0
+script/solve_network.py,19873,cd6eede73d2820379806e6e6d8cbfcd946f7570d14c82ec88287630e32b37eaa,True,scripts/solve_network.py,substantive difference,14.0

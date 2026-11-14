@@ -1,0 +1,39 @@
+item,group,count,value,unit
+base network buses,all,648,,
+base network buses,145 kV,2,,
+base network buses,154 kV,475,,
+base network buses,180 kV,2,,
+base network buses,250 kV,2,,
+base network buses,345 kV,141,,
+base network buses,354 kV,12,,
+base network buses,380 kV,2,,
+base network buses,765 kV,12,,
+base network lines,145 kV,1,18.8,km (route)
+base network lines,154 kV,610,9555.5,km (route)
+base network lines,180 kV,1,117.7,km (route)
+base network lines,250 kV,1,131.2,km (route)
+base network lines,345 kV,175,5273.7,km (route)
+base network lines,354 kV,5,41.4,km (route)
+base network lines,765 kV,10,685.2,km (route)
+lines under construction,all,0,,
+transformers,all,139,,
+converters (HVDC),all,4,,
+busmap (simplified),busmap_elec_s.csv,648,371.0,distinct target buses
+busmap (clustered),busmap_elec_s_100.csv,371,100.0,distinct target buses
+busmap (clustered),busmap_elec_s_20.csv,371,20.0,distinct target buses
+busmap (clustered),busmap_elec_s_25.csv,371,25.0,distinct target buses
+busmap (clustered),busmap_elec_s_256.csv,371,256.0,distinct target buses
+busmap (clustered),busmap_elec_s_30.csv,371,30.0,distinct target buses
+busmap (clustered),busmap_elec_s_300.csv,371,300.0,distinct target buses
+busmap (clustered),busmap_elec_s_36.csv,371,36.0,distinct target buses
+busmap (clustered),busmap_elec_s_360.csv,371,360.0,distinct target buses
+busmap (clustered),busmap_elec_s_371.csv,371,371.0,distinct target buses
+busmap (clustered),busmap_elec_s_54.csv,371,54.0,distinct target buses
+busmap (clustered),busmap_elec_s_56.csv,371,56.0,distinct target buses
+OSM generators (repository snapshot),biomass,2,210.0,MW
+OSM generators (repository snapshot),coal,53,28141.0,MW
+OSM generators (repository snapshot),gas,30,12382.0,MW
+OSM generators (repository snapshot),hydro,6,170.0,MW
+OSM generators (repository snapshot),nuclear,14,12631.0,MW
+OSM generators (repository snapshot),oil,7,2600.0,MW
+OSM generators (repository snapshot),wind,210,435.0,MW

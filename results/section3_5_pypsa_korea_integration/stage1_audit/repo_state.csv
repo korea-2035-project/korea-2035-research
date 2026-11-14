@@ -1,0 +1,5 @@
+phase,repository,path_key,head,describe,origin,head_date,status_porcelain,n_status_entries
+before,PyPSA-KR,config/local.yaml:model_repositories:PyPSA-KR,5c20b27552475a042b2e31856d12323d77a8615e,5c20b27,https://github.com/RogerKwak/PyPSA-KR.git,2025-02-09 17:16:02 +0900,clean,0
+before,pypsa-earth,config/local.yaml:model_repositories:pypsa-earth,6f8aa806e306f6e987095df14cde7ea6f6873d00,v0.3.0,https://github.com/pypsa-meets-earth/pypsa-earth.git,2023-12-24 06:08:10 +0300,?? envs/environment.mac.yaml,1
+after,PyPSA-KR,config/local.yaml:model_repositories:PyPSA-KR,5c20b27552475a042b2e31856d12323d77a8615e,5c20b27,https://github.com/RogerKwak/PyPSA-KR.git,2025-02-09 17:16:02 +0900,clean,0
+after,pypsa-earth,config/local.yaml:model_repositories:pypsa-earth,6f8aa806e306f6e987095df14cde7ea6f6873d00,v0.3.0,https://github.com/pypsa-meets-earth/pypsa-earth.git,2023-12-24 06:08:10 +0300,?? envs/environment.mac.yaml,1

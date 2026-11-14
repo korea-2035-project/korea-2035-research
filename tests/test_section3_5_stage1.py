@@ -20,8 +20,10 @@ def test_stage1_documents_present():
 
 def test_no_2035_result_files():
     root = REPO / "results/section3_5_pypsa_korea_integration"
-    assert [p.name for p in root.iterdir()] == ["stage1_audit"]
+    # Stage Two (approved) adds stage2_validation; no 2035 Case A/B results may exist anywhere
+    assert set(p.name for p in root.iterdir()) <= {"stage1_audit", "stage2_validation"}
     assert not list(root.rglob("*.nc"))
+    assert not [p for p in root.rglob("*") if "case_a" in p.name.lower() or "case_b" in p.name.lower()]
 
 
 def test_proposed_inputs_match_section33():

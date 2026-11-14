@@ -1,0 +1,23 @@
+component,original (PyPSA-KR 5c20b27 / pypsa-earth v0.3.0),stage_two_model,status,note
+Software framework,pypsa 0.24 (pypsa.linopf) + Snakemake workflow (pypsa-earth v0.3.0),pypsa 1.4.0 + linopy 0.10.1 scripts (no Snakemake),replaced,maintained API; pinned lockfile
+Solver,Gurobi (commercial),HiGHS 1.16 (open source),replaced,smoke-tested against analytic optimum
+Base network (buses/lines/transformers/converters),OSM-derived intermediates in data/base_network,same files (hash-verified copies),retained,"2018-era OSM; 648 buses, 803 lines"
+Simplification busmap (base -> 371),data/bus_regions/busmap_elec_s.csv,same file,retained,
+Clustering busmap (371 -> 56/100),committed busmaps (k-means outputs),same files + documented correction moving 2 mainland buses out of the Jeju cluster,retained with correction,configured 26 clusters has no committed busmap; 56 used
+Cluster regions,regions_onshore/offshore_elec_s_56/100.geojson,same files,retained,
+Line electrical parameters,pypsa-earth line types by voltage; num_parallel = OSM circuits,same line types; num_parallel = circuits/3 (primary) and circuits (sensitivity),retained/adapted,OSM 'circuits' behaves like a cable count; both conventions reported
+Line aggregation,pypsa-earth simplify/cluster (all to 380 kV),aggregation per cluster pair: s_nom summed; reactance combined in parallel on a 380 kV base,replaced,equivalent for linear power flow; documented in build_network.py
+HVDC (Jeju),DC lines -> links (p_nom = V x I_nom),same rule but OSM circuits not divided for DC (295 / 410 MW),retained/adapted,HVDC #3 (post-2018) absent
+s_max_pu,0.7,0.7,retained,
+Demand,GEGIS synthetic (SSP2-2.6; 2036; weather 2018) x 1.7; GDP/pop split,KPX observed hourly grid demand 2025; provincial sales split + 154 kV substations within province,replaced,observed data instead of synthetic
+Weather / renewable profiles,atlite on ERA5 cutout korea-2018-era5 (absent),atlite PV/wind models on ERA5 2025 points (Open-Meteo),replaced,different year; no relabelling
+Renewable potentials / land eligibility,"Copernicus land cover, natura, GEBCO (not present)",not used (capacities fixed; no expansion),omitted,needed only for capacity expansion
+Conventional fleet,powerplantmatching + OSM (incomplete: nuclear ~48% coal ~71% gas ~35% of KPX),KPX 2025 capacity by fuel located via EPSIS plant list -> GPPD sites (+ OSM for unlisted coal),replaced,
+Operating parameters,pypsa-earth/DEA cost data (2030),prior-year (2024) KPX/EPSIS load-factor envelopes and KPX 2024 fuel costs,replaced,anti-circular: not fitted to 2025
+Costs (investment),DEA technology data 2030,not used (dispatch only),omitted,
+Storage,battery extendable (6 h); PHS from ppm,PHS 4.70 GW fixed (6 h; 0.75 RTE); no batteries,replaced,BESS fleet data gap
+Load shedding,boolean true -> effective ~1000 EUR/MWh (code reading),explicit 5000000 KRW/MWh diagnostic penalty,replaced,
+CO2 / CCL constraints,Co2L-CCL (agg_p_nom_minmax.csv missing),none (historical dispatch),omitted,
+Temporal resolution,1H (2018),3H main (2920 snapshots) with KST time base,adapted,
+Investment / expansion,extendable generators/lines (ll copt),none (fixed capacities),omitted,Stage Three would also be dispatch-only
+Published 2023 validation (Kwak et al. 2025),not reproducible from repository,not reproduced,not attempted,paper full text inaccessible (HTTP 403)

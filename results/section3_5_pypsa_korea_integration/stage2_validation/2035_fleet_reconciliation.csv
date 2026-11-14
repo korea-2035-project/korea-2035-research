@@ -1,0 +1,5 @@
+tech,unit_level_2035_central_gw,plan_2030_gw,plan_2038_gw,plan_interpolated_2035_gw,difference_gw,comment
+nuclear,31.65,28.9,35.2,32.837,-1.188,unit list excludes SMR (2035-36) and large units (2037-38); interpolation spreads them linearly -> unit list lower
+coal,25.889,31.7,22.2,25.762,0.126,"after all 28 listed retirements; plan 2038 counts ammonia co-firing as coal, so 2038 total is not reproducible from the lists"
+lng,65.3,58.8,69.2,65.3,0.0,2035 LNG set equal to the interpolation by construction (additions not unit-listed in the annex)
+phs,5.2,5.2,10.4,8.45,-3.25,plan 2030 value (5.2 GW) used; new PHS from 2036

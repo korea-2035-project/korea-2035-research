@@ -1,0 +1,451 @@
+model_id,year,constraint_group,technologies,combined_constraint,cap_gw_per_yr,applies_to,envelope_set,unnamed_permitted
+B-e1 sustained,2026,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2026,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2026,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:no
+B-e1 sustained,2027,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2027,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2027,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:no
+B-e1 sustained,2028,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2028,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2028,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:no
+B-e1 sustained,2029,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2029,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2029,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:no
+B-e1 sustained,2030,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2030,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2030,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:yes
+B-e1 sustained,2031,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2031,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2031,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:yes
+B-e1 sustained,2032,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2032,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2032,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:yes
+B-e1 sustained,2033,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2033,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2033,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:yes
+B-e1 sustained,2034,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2034,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2034,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:yes
+B-e1 sustained,2035,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+B-e1 sustained,2035,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+B-e1 sustained,2035,offshore,offshore,False,0.0049999999999999906,named + unnamed additions together,e1_sustained_median,offshore:yes
+B-e2 max 5-yr,2026,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2026,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2026,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:no
+B-e2 max 5-yr,2027,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2027,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2027,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:no
+B-e2 max 5-yr,2028,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2028,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2028,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:no
+B-e2 max 5-yr,2029,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2029,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2029,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:no
+B-e2 max 5-yr,2030,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2030,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2030,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:yes
+B-e2 max 5-yr,2031,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2031,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2031,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:yes
+B-e2 max 5-yr,2032,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2032,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2032,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:yes
+B-e2 max 5-yr,2033,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2033,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2033,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:yes
+B-e2 max 5-yr,2034,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2034,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2034,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:yes
+B-e2 max 5-yr,2035,solar,solar,False,3.1665774000000004,named + unnamed additions together,e2_max_5yr,solar:yes
+B-e2 max 5-yr,2035,onshore,onshore,False,0.15781520000000002,named + unnamed additions together,e2_max_5yr,onshore:yes
+B-e2 max 5-yr,2035,offshore,offshore,False,0.0346,named + unnamed additions together,e2_max_5yr,offshore:yes
+B-e3 peak,2026,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2026,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2026,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:no
+B-e3 peak,2027,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2027,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2027,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:no
+B-e3 peak,2028,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2028,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2028,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:no
+B-e3 peak,2029,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2029,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2029,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:no
+B-e3 peak,2030,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2030,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2030,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:yes
+B-e3 peak,2031,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2031,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2031,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:yes
+B-e3 peak,2032,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2032,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2032,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:yes
+B-e3 peak,2033,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2033,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2033,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:yes
+B-e3 peak,2034,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2034,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2034,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:yes
+B-e3 peak,2035,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+B-e3 peak,2035,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+B-e3 peak,2035,offshore,offshore,False,0.1,named + unnamed additions together,e3_peak,offshore:yes
+B-e4 plan-implied,2026,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2026,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+B-e4 plan-implied,2027,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2027,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+B-e4 plan-implied,2028,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2028,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+B-e4 plan-implied,2029,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2029,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+B-e4 plan-implied,2030,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2030,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+B-e4 plan-implied,2031,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2031,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+B-e4 plan-implied,2032,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2032,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+B-e4 plan-implied,2033,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2033,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+B-e4 plan-implied,2034,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2034,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+B-e4 plan-implied,2035,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+B-e4 plan-implied,2035,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+C-C1 hist rates,2026,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2026,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2027,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2027,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2028,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2028,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2029,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2029,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2030,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2030,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2031,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2031,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2032,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2032,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2033,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2033,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2034,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2034,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 hist rates,2035,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C1 hist rates,2035,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C1 hist rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C1 peak rates,2026,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2026,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2027,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2027,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2028,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2028,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2029,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2029,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2030,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2030,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2031,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2031,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2032,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2032,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2033,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2033,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2034,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2034,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 peak rates,2035,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C1 peak rates,2035,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C1 peak rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C1 plan rates,2026,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2026,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2027,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2027,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2028,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2028,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2029,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2029,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2030,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2030,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2031,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2031,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2032,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2032,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2033,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2033,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2034,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2034,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C1 plan rates,2035,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C1 plan rates,2035,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 hist rates,2026,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2026,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2027,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2027,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2028,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2028,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2029,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2029,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2030,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2030,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2031,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2031,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2032,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2032,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2033,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2033,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2034,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2034,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 hist rates,2035,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C2 hist rates,2035,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C2 hist rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C2 peak rates,2026,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2026,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2027,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2027,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2028,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2028,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2029,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2029,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2030,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2030,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2031,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2031,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2032,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2032,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2033,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2033,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2034,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2034,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 peak rates,2035,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C2 peak rates,2035,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C2 peak rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C2 plan rates,2026,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2026,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2027,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2027,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2028,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2028,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2029,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2029,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2030,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2030,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2031,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2031,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2032,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2032,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2033,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2033,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2034,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2034,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates,2035,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates,2035,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 hist rates,2026,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2026,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2027,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2027,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2028,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2028,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2029,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2029,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2030,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2030,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2031,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2031,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2032,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2032,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2033,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2033,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2034,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2034,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 hist rates,2035,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C3 hist rates,2035,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C3 hist rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C3 peak rates,2026,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2026,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2027,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2027,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2028,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2028,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2029,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2029,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2030,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2030,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2031,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2031,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2032,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2032,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2033,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2033,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2034,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2034,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 peak rates,2035,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C3 peak rates,2035,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C3 peak rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C3 plan rates,2026,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2026,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2027,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2027,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2028,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2028,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2029,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2029,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2030,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2030,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2031,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2031,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2032,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2032,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2033,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2033,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2034,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2034,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C3 plan rates,2035,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C3 plan rates,2035,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 hist rates,2026,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2026,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2027,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2027,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2028,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2028,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2029,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2029,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2030,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2030,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2031,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2031,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2032,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2032,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2033,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2033,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2034,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2034,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 hist rates,2035,solar,solar,False,3.1477235,named + unnamed additions together,e1_sustained_median,solar:yes
+C-C4 hist rates,2035,onshore,onshore,False,0.16061650000000005,named + unnamed additions together,e1_sustained_median,onshore:yes
+C-C4 hist rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e1_sustained_median,offshore:no
+C-C4 peak rates,2026,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2026,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2026,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2027,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2027,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2027,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2028,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2028,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2028,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2029,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2029,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2029,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2030,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2030,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2030,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2031,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2031,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2031,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2032,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2032,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2032,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2033,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2033,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2033,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2034,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2034,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2034,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 peak rates,2035,solar,solar,False,3.908225999999999,named + unnamed additions together,e3_peak,solar:yes
+C-C4 peak rates,2035,onshore,onshore,False,0.22984500000000008,named + unnamed additions together,e3_peak,onshore:yes
+C-C4 peak rates,2035,none,offshore,False,,no annual limit: named projects limited only by project MW and commissioning windows,e3_peak,offshore:no
+C-C4 plan rates,2026,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2026,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2027,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2027,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2028,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2028,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2029,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2029,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2030,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2030,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2031,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2031,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2032,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2032,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2033,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2033,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2034,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2034,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C4 plan rates,2035,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C4 plan rates,2035,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates + unidentified offshore,2026,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2026,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates + unidentified offshore,2027,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2027,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates + unidentified offshore,2028,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2028,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates + unidentified offshore,2029,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2029,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:no
+C-C2 plan rates + unidentified offshore,2030,solar,solar,False,4.74,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2030,wind,onshore+offshore,True,3.06,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+C-C2 plan rates + unidentified offshore,2031,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2031,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+C-C2 plan rates + unidentified offshore,2032,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2032,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+C-C2 plan rates + unidentified offshore,2033,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2033,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+C-C2 plan rates + unidentified offshore,2034,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2034,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes
+C-C2 plan rates + unidentified offshore,2035,solar,solar,False,2.866666666666667,named + unnamed additions together,e4_plan_implied,solar:yes
+C-C2 plan rates + unidentified offshore,2035,wind,onshore+offshore,True,2.8666666666666667,named + unnamed additions together,e4_plan_implied,onshore:yes; offshore:yes

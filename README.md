@@ -298,6 +298,24 @@ changing it. It writes to `results/section3_3_capacity_feasibility/`.
   - `design_agent_handoff.md`.
 - **Tests.** `tests/test_section3_3.py`.
 
+## Section 3.4 model documentation (appendix tables)
+
+`scripts/build_section3_4_documentation.py` writes `results/section3_4_model_documentation/`. It re-derives every
+value from `D.load()` and the scenario configurations, and changes no model code, data or validated output. The
+folder contains:
+- Tables A1–A3 (technology parameters and construction limits; project pipeline; scenarios and sensitivities), as
+  Markdown and full-precision CSV;
+- annual construction limits;
+- a parameter source register;
+- the formal LP formulation;
+- `reproducibility_README.md`;
+- the validation checks.
+
+`scripts/verify_fresh_clone_reproduction.py` clones the repository, recreates the git-ignored KPX inputs with
+`python -m korea2035.cli download --source kpx`, and byte-compares the model outputs. It needs network access.
+
+Tests: `tests/test_section3_4.py`.
+
 ## Evidence chain
 
 You can trace any result back to its official source:

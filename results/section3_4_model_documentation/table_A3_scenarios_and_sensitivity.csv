@@ -1,0 +1,47 @@
+table,panel,row_id,item,unit,value_type,notes,python_location,B-e1 sustained,C-C1 hist rates,B-e4 plan-implied,C-C4 plan rates,low,central,high,applies_to,implemented_in,shortfall_swing_twh_c3_plan_official
+A3,1. Scenario inputs,S1,Scenario,-,label,20,,Historical construction rates,Strict project evidence,Government-plan construction rates,"Expanded pipeline, plan construction limits",,,,,,
+A3,1. Scenario inputs,S2,Model family,-,model structure,20,src/korea2035/integrated/analysis.py:53,B,C,B,C,,,,,,
+A3,1. Scenario inputs,S3,Project-evidence tier,-,model structure,14,src/korea2035/integrated/analysis.py:53,none,C1,none,C4,,,,,,
+A3,1. Scenario inputs,S4,Construction-limit set,-,model structure,7,src/korea2035/integrated/analysis.py:53,e1_sustained_median,e1_sustained_median,e4_plan_implied,e4_plan_implied,,,,,,
+A3,1. Scenario inputs,S5,Solar limit 2026-2030,GW/yr,input,"7, 8",,3.1477235,3.1477235,4.74,4.74,,,,,,
+A3,1. Scenario inputs,S6,Solar limit 2031-2035,GW/yr,input,"7, 8",,3.1477235,3.1477235,2.866666666666667,2.866666666666667,,,,,,
+A3,1. Scenario inputs,S7,Onshore-only limit (per year),GW/yr,input,7,,0.16061650000000005,0.16061650000000005,N/A,N/A,,,,,,
+A3,1. Scenario inputs,S8,Combined onshore + offshore wind limit 2026-2030,GW/yr,input,9,,N/A,N/A,3.06,3.06,,,,,,
+A3,1. Scenario inputs,S9,Combined onshore + offshore wind limit 2031-2035,GW/yr,input,9,,N/A,N/A,2.8666666666666667,2.8666666666666667,,,,,,
+A3,1. Scenario inputs,S10,Offshore-only annual limit,GW/yr,input,10,,0.0049999999999999906,none,N/A,N/A,,,,,,
+A3,1. Scenario inputs,S11,Offshore construction capped per year,yes/no,input,10,,yes,no,yes,yes,,,,,,
+A3,1. Scenario inputs,S12,Unnamed solar/onshore permitted from,year,input,11,,2026,2026,2026,2026,,,,,,
+A3,1. Scenario inputs,S13,Unnamed (unidentified) offshore permitted from,year,input,11,,2030,not permitted,2030,not permitted,,,,,,
+A3,1. Scenario inputs,S14,Eligible named capacity,GW,input,15,,0.0,0.7491,0.0,37.8846,,,,,,
+A3,1. Scenario inputs,S15,Named commissioning window,years,input,18,,N/A,2028-2035,N/A,2026-2035,,,,,,
+A3,1. Scenario inputs,S16,Total generation 2035 (central case),TWh,government projection,21,,691.5,691.5,691.5,691.5,,,,,,
+A3,1. Scenario inputs,S17,Renewable share target,fraction,policy target,21,src/korea2035/integrated/data.py:13,0.3,0.3,0.3,0.3,,,,,,
+A3,1. Scenario inputs,S18,Renewable generation requirement (0.30 x 691.5),TWh,derived from target,21,src/korea2035/integrated/optimise.py:85,207.45,207.45,207.45,207.45,,,,,,
+A3,1. Scenario inputs,S19,Capacity-factor basis,-,input,4,,"official (KPX), central","official (KPX), central","official (KPX), central","official (KPX), central",,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R1-B_official,"Minimum uniform multiplier of the scenario's limits to reach 30% (B_official, E = 691.5 TWh)",x,optimisation output,22,src/korea2035/integrated/optimise.py:244,3.48145,3.44238,1.30371,1.24023,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R1-A_constant,"Minimum uniform multiplier of the scenario's limits to reach 30% (A_constant, E = 593.571 TWh)",x,optimisation output,22,src/korea2035/integrated/optimise.py:244,2.78809,2.74414,1.04492,0.991211,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R1-V_bp10_interp,"Minimum uniform multiplier of the scenario's limits to reach 30% (V_bp10_interp, E = 659.717 TWh)",x,optimisation output,22,src/korea2035/integrated/optimise.py:244,3.25684,3.21289,1.2207,1.15723,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R1-S_stress,"Minimum uniform multiplier of the scenario's limits to reach 30% (S_stress, E = 718.443 TWh)",x,optimisation output,22,src/korea2035/integrated/optimise.py:244,3.67188,3.63281,1.37695,1.30859,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R2,Maximum renewable generation 2035 at unscaled limits,TWh,optimisation output,23,,102.705,104.602,173.359,179.542,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R3-B_official,Shortfall against 30% (B_official),TWh,optimisation output,23,,104.745,102.848,34.0914,27.9081,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R3-A_constant,Shortfall against 30% (A_constant),TWh,optimisation output,23,,75.366,73.4697,4.71279,0.0,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R3-V_bp10_interp,Shortfall against 30% (V_bp10_interp),TWh,optimisation output,23,,95.2096,93.3132,24.5564,18.3731,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R3-S_stress,Shortfall against 30% (S_stress),TWh,optimisation output,23,,112.827,110.931,42.1742,35.991,,,,,,
+A3,"2. Calculated optimisation results (outputs, not inputs)",R4,Share of 2035 renewable output from weakly evidenced projects,%,optimisation output,16,,0.0,0.0,0.0,37.3654,,,,,,
+A3,3. Implemented sensitivity assumptions,Z1-solar,"Capacity factor, Solar PV",fraction,,4,,,,,,0.14106043816462288,0.15020835104172275,0.1602560807643329,C-C3 plan rates (one-at-a-time); scenario matrix (all three jointly),src/korea2035/integrated/analysis.py:274; src/korea2035/integrated/analysis.py:169,11.25728
+A3,3. Implemented sensitivity assumptions,Z1-onshore,"Capacity factor, Onshore wind",fraction,,4,,,,,,0.17424149384301638,0.212784071095257,0.2290835297006851,C-C3 plan rates (one-at-a-time); scenario matrix (all three jointly),src/korea2035/integrated/analysis.py:274; src/korea2035/integrated/analysis.py:169,12.031320000000001
+A3,3. Implemented sensitivity assumptions,Z1-offshore,"Capacity factor, Offshore wind",fraction,,4,,,,,,0.233,0.3,0.42,C-C3 plan rates (one-at-a-time); scenario matrix (all three jointly),src/korea2035/integrated/analysis.py:274; src/korea2035/integrated/analysis.py:169,9.1851
+A3,3. Implemented sensitivity assumptions,Z2,2035 total generation: constant 2025 (KPX utilities),TWh,,21,,,,,,,593.571434511898,,all scenarios (h3 grid),src/korea2035/integrated/data.py:194,
+A3,3. Implemented sensitivity assumptions,Z3,2035 total generation: 11th Basic Plan (central),TWh,,21,,,,,,,691.5,,all scenarios,src/korea2035/integrated/data.py:194,
+A3,3. Implemented sensitivity assumptions,Z4,2035 total generation: 10th Basic Plan interpolation / stress (+3.9% revision),TWh,,21,,,,,,659.7166666666666,691.5,718.442904240971,all scenarios (h3 grid); C-C3 plan rates sensitivity,src/korea2035/integrated/data.py:194,17.61787
+A3,3. Implemented sensitivity assumptions,Z5,Non-VRE renewables held constant,TWh/yr,,3,,,,,,9.787746999999998,15.754940701400002,17.194637967000002,C-C3 plan rates,src/korea2035/integrated/analysis.py:274,7.406890000000001
+A3,3. Implemented sensitivity assumptions,Z6,Historical solar construction limit: e1 (used in principal scenarios) / e2 / e3,GW/yr,,7,,,,,,3.1477235,3.1665774000000004,3.908225999999999,B-e1 / B-e2 / B-e3; C hist / peak rates,src/korea2035/integrated/analysis.py:53,
+A3,3. Implemented sensitivity assumptions,Z7,Construction-limit multiplier m (uniform scaling of the scenario's limits),x,,22,,,,,,0.5,1.0,20.0,frontier grid 0.5-5.0 (step 0.25); bisection to 20,src/korea2035/integrated/optimise.py:244; src/korea2035/integrated/analysis.py:147,
+A3,3. Implemented sensitivity assumptions,Z8,Project-evidence tier (C2 / C3 / C4),tier,,14,,,,,,C2,C3,C4,C-C3 plan rates,src/korea2035/integrated/analysis.py:274,14.555944
+A3,3. Implemented sensitivity assumptions,Z9,Named-project commissioning delay,years,,24,,,,,,0,0,2,"C-C3 plan rates; scenario matrix (+1, +2)",src/korea2035/integrated/analysis.py:274,0.0
+A3,3. Implemented sensitivity assumptions,Z10,2035 commissioning availability a,fraction,,5,,,,,,0.0,0.5,1.0,C-C3 plan rates,src/korea2035/integrated/analysis.py:274,9.11546
+A3,3. Implemented sensitivity assumptions,Z11,Retirements (25-year life),GW,,6,,,,,,0.0,0.0,1.0070000000000001,C-C3 plan rates,src/korea2035/integrated/analysis.py:274,1.40713
+A3,3. Implemented sensitivity assumptions,Z12,Statistical coverage of CFs (KPX / Ember),basis,,25,,,,,,KPX,KPX,Ember,C-C3 plan rates,src/korea2035/integrated/analysis.py:274,21.6361
+A3,3. Implemented sensitivity assumptions,Z13,Objective: minimum GW vs minimum indicative CAPEX,-,,26,,,,,,min GW,min GW,min CAPEX,all scenarios,src/korea2035/integrated/optimise.py:129,
+A3,3. Implemented sensitivity assumptions,Z14,"Discount rates applied to the CAPEX schedule: 0, 0.05 and 0.08 (present value, post-processing; no central value)",fraction,,27,,,,,,0.0,,0.08,investment table (all solved scenarios),src/korea2035/integrated/analysis.py:336,
+A3,3. Implemented sensitivity assumptions,Z15,Korean offshore project budgets (recorded; not used in the LP),bn KRW/MW (nominal),,27,,,,,,5.5,6.297961630695443,8.717948717948717,investment table (offshore GW x KRW/MW),src/korea2035/integrated/data.py:177,

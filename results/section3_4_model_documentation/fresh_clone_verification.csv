@@ -1,0 +1,16 @@
+step,item,result,detail
+clone,HEAD,ok,2ce04c17abdccb8c8fcaa1909666b8a6191909ee
+clone,data/raw/kpx/kpx_generation_by_source_2000_2025.csv,absent (git-ignored),
+clone,data/raw/kpx/kpx_generation_by_energy_2000_2025.csv,absent (git-ignored),
+environment,package imported from clone,ok,/var/folders/cv/mh1sc_cn1rl3p363hrlbv8dh0000gn/T/korea2035_clone_kx0g4q4t/repo/src/korea2035/__init__.py
+download,python -m korea2035.cli download --source kpx,exit 0,"korea2035 download (root=repo) |   [              downloaded] kpx_epsis_060102: 3260 records, years 2018-2025 |   [              downloaded] kpx_epsis_060101: 650 records, years 2000-2025 |   [              downloaded] kpx_epsis_020702: 2592 records, years 2018-2025 | "
+kpx input sha256,data/raw/kpx/kpx_generation_by_source_2000_2025.csv,differs,regenerated d427e9af37d1ce8765ae8bf332ced85f94300edb6e058dd13c84ecf05657ce1c; local 18bf439823a49d0561f7b381b4199add8f36a877ec0b348ae6976eca3d1703b5
+kpx input values,data/raw/kpx/kpx_generation_by_source_2000_2025.csv,identical,"650 vs 650 rows; columns compared: year,table_id,row_index,original_label_ko,label_en,column_field,column_header,value,unit"
+kpx input columns that differ,data/raw/kpx/kpx_generation_by_source_2000_2025.csv,"source_file,source_file_sha256",source_file: kpx_060101_generation_by_source__e67665b3e911.html -> kpx_060101_generation_by_source__d6885a26f8d6.html; source_file_sha256: e67665b3e9110d09a289c7ac845f9eb8d9fd7ea6784dfdc81f2483e0ac356587 -> d6885a26f8d624594de505a8a7da1ebf9bac6fd546397ac3bc7631bbc7e9a4ee
+kpx input in data/sources.csv,data/raw/kpx/kpx_generation_by_source_2000_2025.csv,listed,kpx_epsis_060101
+kpx input sha256,data/raw/kpx/kpx_generation_by_energy_2000_2025.csv,differs,regenerated 8d019713caa1f1a57c90c298e585b1617d5f8c2bf9a8b4346cb1765e93c68a27; local 80cd989c6d6c828cf1f21be927fbf38196637de53af58ec4905974a2bd24187c
+kpx input values,data/raw/kpx/kpx_generation_by_energy_2000_2025.csv,identical,"3260 vs 3260 rows; columns compared: year,table_id,row_index,original_label_ko,label_en,column_field,column_header,value,unit"
+kpx input columns that differ,data/raw/kpx/kpx_generation_by_energy_2000_2025.csv,"source_file,source_file_sha256",source_file: kpx_060102_generation_by_energy__0b33b5ec30e1.html -> kpx_060102_generation_by_energy__1e03226079b3.html; source_file_sha256: 0b33b5ec30e1a9024d977f5b04dc5ede1bdb5f79d07fb6d7feb8838a8de23507 -> 1e03226079b311c0396046a645a304fd1aea72498e2b1da4efdeb2d824eb7503
+kpx input in data/sources.csv,data/raw/kpx/kpx_generation_by_energy_2000_2025.csv,listed,kpx_epsis_060102
+model run,scripts/run_integrated_assessment.py,exit 0,integrated: 21 result CSVs; 6 figures; 152 optimisation results; register 38 parameters | 
+model outputs,results/phase3_integrated_assessment/**,"33 byte-identical, 0 differ",

@@ -1,0 +1,141 @@
+benchmark,cost_scenario,rate_label,real_discount_rate,life_case,scenario,technology,asset_life_years,capex_usd_bn_2025,crf,annualised_capital_recovery_usd_bn_per_yr
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.06505143508027657,1.6502399178346847
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.06505143508027657,0.7771200558134032
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,gov_plan,Offshore wind,30.0,50.97986,0.06505143508027657,3.3163130531915885
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.06505143508027657,2.1484710667310427
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.06505143508027657,1.0117437921895236
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,accelerated,Offshore wind,30.0,66.37141390940461,0.06505143508027657,4.3175557231137995
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.498231148896358
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.23462373637612044
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,incremental,Offshore wind,,15.391553909404607,,1.001242669922211
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,30-yr all techs,incremental,Total,,26.65732974306762,,1.7340975551946896
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,gov_plan,Solar PV,30.0,25.368232319520853,0.06505143508027657,1.6502399178346847
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,gov_plan,Onshore wind,30.0,11.94624,0.06505143508027657,0.7771200558134032
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,gov_plan,Offshore wind,25.0,50.97986,0.0709524572992296,3.617146339770703
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,accelerated,Solar PV,30.0,33.02726625599769,0.06505143508027657,2.1484710667310427
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,accelerated,Onshore wind,30.0,15.55298189718618,0.06505143508027657,1.0117437921895236
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,accelerated,Offshore wind,25.0,66.37141390940461,0.0709524572992296,4.709214911296524
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,incremental,Solar PV,,7.659033936476835,,0.498231148896358
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,incremental,Onshore wind,,3.606741897186181,,0.23462373637612044
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,incremental,Offshore wind,,15.391553909404607,,1.0920685715258207
+IRENA 2025 global (central),IRENA2025_central,low (illustrative),0.05,offshore 25-yr,incremental,Total,,26.65732974306762,,1.8249234567982988
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.08882743338727227,2.253394966515086
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.08882743338727227,1.0611538378283674
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,gov_plan,Offshore wind,30.0,50.97986,0.08882743338727227,4.5284101182424665
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.08882743338727227,2.9337272933183396
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.08882743338727227,1.381531463445757
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,accelerated,Offshore wind,30.0,66.37141390940461,0.08882743338727227,5.895602347856714
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.6803323268032537
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.3203776256173896
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,incremental,Offshore wind,,15.391553909404607,,1.3671922296142478
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,30-yr all techs,incremental,Total,,26.65732974306762,,2.367902182034891
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,gov_plan,Solar PV,30.0,25.368232319520853,0.08882743338727227,2.253394966515086
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,gov_plan,Onshore wind,30.0,11.94624,0.08882743338727227,1.0611538378283674
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,gov_plan,Offshore wind,25.0,50.97986,0.09367877905196811,4.775731041040268
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,accelerated,Solar PV,30.0,33.02726625599769,0.08882743338727227,2.9337272933183396
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,accelerated,Onshore wind,30.0,15.55298189718618,0.08882743338727227,1.381531463445757
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,accelerated,Offshore wind,25.0,66.37141390940461,0.09367877905196811,6.217593018985838
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,incremental,Solar PV,,7.659033936476835,,0.6803323268032537
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,incremental,Onshore wind,,3.606741897186181,,0.3203776256173896
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,incremental,Offshore wind,,15.391553909404607,,1.4418619779455701
+IRENA 2025 global (central),IRENA2025_central,central (illustrative),0.08,offshore 25-yr,incremental,Total,,26.65732974306762,,2.4425719303662135
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.11502459847639437,2.917970736608777
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.11502459847639437,1.3741114593026416
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,gov_plan,Offshore wind,30.0,50.97986,0.11502459847639437,5.863937926882799
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.11502459847639437,3.798948039869103
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.11502459847639437,1.7889754978344707
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,accelerated,Offshore wind,30.0,66.37141390940461,0.11502459847639437,7.6343452352398415
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.8809773032603259
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.4148640385318292
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,incremental,Offshore wind,,15.391553909404607,,1.7704073083570426
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,30-yr all techs,incremental,Total,,26.65732974306762,,3.0662486501491983
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,gov_plan,Solar PV,30.0,25.368232319520853,0.11502459847639437,2.917970736608777
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,gov_plan,Onshore wind,30.0,11.94624,0.11502459847639437,1.3741114593026416
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,gov_plan,Offshore wind,25.0,50.97986,0.11874024205405564,6.05336091628187
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,accelerated,Solar PV,30.0,33.02726625599769,0.11502459847639437,3.798948039869103
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,accelerated,Onshore wind,30.0,15.55298189718618,0.11502459847639437,1.7889754978344707
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,accelerated,Offshore wind,25.0,66.37141390940461,0.11874024205405564,7.880957753072619
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,incremental,Solar PV,,7.659033936476835,,0.8809773032603259
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,incremental,Onshore wind,,3.606741897186181,,0.4148640385318292
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,incremental,Offshore wind,,15.391553909404607,,1.8275968367907494
+IRENA 2025 global (central),IRENA2025_central,high (illustrative),0.11,offshore 25-yr,incremental,Total,,26.65732974306762,,3.123438178582905
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.04746591286180475,1.204126304736396
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.04746591286180475,0.5670391868662064
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,gov_plan,Offshore wind,30.0,50.97986,0.04746591286180475,2.419805592467006
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.04746591286180475,1.5676693421708108
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.04746591286180475,0.738236483473066
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,accelerated,Offshore wind,30.0,66.37141390940461,0.04746591286180475,3.150379749138575
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.36354303743441485
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.17119729660685967
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Offshore wind,,15.391553909404607,,0.7305741566715693
+IRENA 2025 global (central),IRENA2025_central,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Total,,26.65732974306762,,1.2653144907128437
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.06505143508027657,1.6502399178346847
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.06505143508027657,0.7771200558134032
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,gov_plan,Offshore wind,30.0,79.14359586906853,0.06505143508027657,5.1484044886963565
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.06505143508027657,2.1484710667310427
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.06505143508027657,1.0117437921895236
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,accelerated,Offshore wind,30.0,103.03818723128298,0.06505143508027657,6.702781947465186
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.498231148896358
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.23462373637612044
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,incremental,Offshore wind,,23.89459136221444,,1.5543774587688297
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,30-yr all techs,incremental,Total,,35.160367195877456,,2.287232344041307
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,gov_plan,Solar PV,30.0,25.368232319520853,0.06505143508027657,1.6502399178346847
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,gov_plan,Onshore wind,30.0,11.94624,0.06505143508027657,0.7771200558134032
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,gov_plan,Offshore wind,25.0,79.14359586906853,0.0709524572992296,5.615432606407569
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,accelerated,Solar PV,30.0,33.02726625599769,0.06505143508027657,2.1484710667310427
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,accelerated,Onshore wind,30.0,15.55298189718618,0.06505143508027657,1.0117437921895236
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,accelerated,Offshore wind,25.0,103.03818723128298,0.0709524572992296,7.31081257971763
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,incremental,Solar PV,,7.659033936476835,,0.498231148896358
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,incremental,Onshore wind,,3.606741897186181,,0.23462373637612044
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,incremental,Offshore wind,,23.89459136221444,,1.695379973310061
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,low (illustrative),0.05,offshore 25-yr,incremental,Total,,35.160367195877456,,2.428234858582538
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.08882743338727227,2.253394966515086
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.08882743338727227,1.0611538378283674
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,gov_plan,Offshore wind,30.0,79.14359586906853,0.08882743338727227,7.030122490088882
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.08882743338727227,2.9337272933183396
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.08882743338727227,1.381531463445757
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,accelerated,Offshore wind,30.0,103.03818723128298,0.08882743338727227,9.152617712632077
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.6803323268032537
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.3203776256173896
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,incremental,Offshore wind,,23.89459136221444,,2.1224952225431952
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,30-yr all techs,incremental,Total,,35.160367195877456,,3.1232051749638394
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,gov_plan,Solar PV,30.0,25.368232319520853,0.08882743338727227,2.253394966515086
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,gov_plan,Onshore wind,30.0,11.94624,0.08882743338727227,1.0611538378283674
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,gov_plan,Offshore wind,25.0,79.14359586906853,0.09367877905196811,7.414075430796728
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,accelerated,Solar PV,30.0,33.02726625599769,0.08882743338727227,2.9337272933183396
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,accelerated,Onshore wind,30.0,15.55298189718618,0.08882743338727227,1.381531463445757
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,accelerated,Offshore wind,25.0,103.03818723128298,0.09367877905196811,9.65249157555468
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,incremental,Solar PV,,7.659033936476835,,0.6803323268032537
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,incremental,Onshore wind,,3.606741897186181,,0.3203776256173896
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,incremental,Offshore wind,,23.89459136221444,,2.238416144757953
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,central (illustrative),0.08,offshore 25-yr,incremental,Total,,35.160367195877456,,3.2391260971785965
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.11502459847639437,2.917970736608777
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.11502459847639437,1.3741114593026416
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,gov_plan,Offshore wind,30.0,79.14359586906853,0.11502459847639437,9.103460336817633
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.11502459847639437,3.798948039869103
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.11502459847639437,1.7889754978344707
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,accelerated,Offshore wind,30.0,103.03818723128298,0.11502459847639437,11.85192611401387
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.8809773032603259
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.4148640385318292
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,incremental,Offshore wind,,23.89459136221444,,2.7484657771962357
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,30-yr all techs,incremental,Total,,35.160367195877456,,4.044307118988392
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,gov_plan,Solar PV,30.0,25.368232319520853,0.11502459847639437,2.917970736608777
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,gov_plan,Onshore wind,30.0,11.94624,0.11502459847639437,1.3741114593026416
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,gov_plan,Offshore wind,25.0,79.14359586906853,0.11874024205405564,9.397529730521557
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,accelerated,Solar PV,30.0,33.02726625599769,0.11502459847639437,3.798948039869103
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,accelerated,Onshore wind,30.0,15.55298189718618,0.11502459847639437,1.7889754978344707
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,accelerated,Offshore wind,25.0,103.03818723128298,0.11874024205405564,12.234779292653647
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,incremental,Solar PV,,7.659033936476835,,0.8809773032603259
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,incremental,Onshore wind,,3.606741897186181,,0.4148640385318292
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,incremental,Offshore wind,,23.89459136221444,,2.83724956213209
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,high (illustrative),0.11,offshore 25-yr,incremental,Total,,35.160367195877456,,4.1330909039242485
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,gov_plan,Solar PV,30.0,25.368232319520853,0.04746591286180475,1.204126304736396
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,gov_plan,Onshore wind,30.0,11.94624,0.04746591286180475,0.5670391868662064
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,gov_plan,Offshore wind,30.0,79.14359586906853,0.04746591286180475,3.7566230250910975
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,accelerated,Solar PV,30.0,33.02726625599769,0.04746591286180475,1.5676693421708108
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,accelerated,Onshore wind,30.0,15.55298189718618,0.04746591286180475,0.738236483473066
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,accelerated,Offshore wind,30.0,103.03818723128298,0.04746591286180475,4.8908016165584005
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Solar PV,,7.659033936476835,,0.36354303743441485
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Onshore wind,,3.606741897186181,,0.17119729660685967
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Offshore wind,,23.89459136221444,,1.134178591467303
+IRENA 2025 + Korean offshore median,IRENA2025_with_Korean_offshore_median_2025USD,LBNL documented Korean WACC (4.5% nominal -> real),0.02450980392156854,30-yr all techs,incremental,Total,,35.160367195877456,,1.668918925508578

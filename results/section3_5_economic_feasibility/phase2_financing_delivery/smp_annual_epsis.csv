@@ -1,0 +1,10 @@
+year,months,smp_mainland_mean_krw_per_kwh,smp_total_mean_krw_per_kwh,note
+2018,12,95.11416666666666,146.58333333333334,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2019,12,90.46916666666668,152.96083333333334,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2020,12,68.71166666666666,100.97250000000001,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2021,12,93.90666666666668,127.09249999999999,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2022,12,196.76166666666666,250.7458333333333,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2023,12,166.40083333333334,175.3841666666667,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2024,12,127.81333333333333,132.36916666666667,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2025,12,112.67750000000001,112.11416666666666,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted
+2026,9,119.73222222222222,118.81222222222222,unweighted mean of monthly SMP (KPX EPSIS 040201); not generation-weighted

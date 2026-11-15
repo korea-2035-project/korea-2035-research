@@ -1,0 +1,16 @@
+check,result,detail
+Phase One reproduced (IRENA2025_central),PASS,"A 88.2943, B 114.9517, +26.6573 USD bn"
+Phase One reproduced (IRENA2025_with_Korean_offshore_median_2025USD),PASS,"A 116.4581, B 151.6184, +35.1604 USD bn"
+"CRF annuity identity r=0.0500, n=30: PV(annuity) = 1",PASS,CRF 0.065051
+"CRF annuity identity r=0.0800, n=30: PV(annuity) = 1",PASS,CRF 0.088827
+"CRF annuity identity r=0.1100, n=30: PV(annuity) = 1",PASS,CRF 0.115025
+"CRF annuity identity r=0.0245, n=30: PV(annuity) = 1",PASS,CRF 0.047466
+"CRF(8%, 30) = 0.088827 (textbook value)",PASS,
+LBNL real rate by Fisher = (1.045/1.02) - 1,PASS,0.024510
+incremental annualised = accelerated - gov plan (all cases),PASS,
+annualised capital recovery never added to CAPEX (separate columns),PASS,
+delay base reproduces the annual LP's 207.45 TWh (accelerated),PASS,207.449999
+SMP: 12 months for each full year 2018-2025,PASS,
+auction award volumes are not counted as financing,PASS,
+pipeline: one row per project (no double counting),PASS,158 offshore asset-phase projects
+pipeline: milestone classes are mutually exclusive and sum to total,PASS,69.15 GW

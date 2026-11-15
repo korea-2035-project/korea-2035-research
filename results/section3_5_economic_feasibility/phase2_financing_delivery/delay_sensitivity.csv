@@ -1,0 +1,7 @@
+case,shift,re_2035_twh,loss_vs_base_twh,shortfall_vs_207_45_twh,re_share_of_691_5_pct,note
+"no delay (accelerated, min-GW)",none,207.44999900000005,0.0,9.999999406318238e-07,29.99999985538685,MECHANICAL SENSITIVITY (not a forecast); annual LP accounting reproduced outside the model
+offshore commissioning +1 yr,{'offshore': 1},197.64189666649244,9.808102333507605,9.808103333507546,28.58161918532067,MECHANICAL SENSITIVITY (not a forecast); annual LP accounting reproduced outside the model
+offshore commissioning +2 yr,{'offshore': 2},187.83379433298484,19.61620466701521,19.61620566701515,27.163238515254495,MECHANICAL SENSITIVITY (not a forecast); annual LP accounting reproduced outside the model
+offshore commissioning +3 yr,{'offshore': 3},178.02569199947723,29.424307000522816,29.424308000522757,25.74485784518832,MECHANICAL SENSITIVITY (not a forecast); annual LP accounting reproduced outside the model
+all technologies +1 yr,"{'solar': 1, 'onshore': 1, 'offshore': 1}",192.73103576638474,14.718963233615312,14.718964233615253,27.8714440732299,MECHANICAL SENSITIVITY (not a forecast); annual LP accounting reproduced outside the model
+all technologies +2 yr,"{'solar': 2, 'onshore': 2, 'offshore': 2}",178.01207050499497,29.43792849500508,29.437929495005022,25.742887997830074,MECHANICAL SENSITIVITY (not a forecast); annual LP accounting reproduced outside the model

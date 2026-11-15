@@ -1,0 +1,18 @@
+cost_scenario,technology,installed_cost_usd_per_kw,currency,price_year,data_source,role,sensitivity_assumption,exclusions_and_limitations
+IRENA2025_central,Solar PV,667,USD,2025,"IRENA (2026) Renewable Power Generation Costs in 2025, Executive summary, Figure S1 p.6 (global weighted-average total installed cost)",CENTRAL,none,"global average, not Korea-specific; excludes grid reinforcement beyond connection, storage, financing, land, permitting, O&M"
+IRENA2025_central,Onshore wind,976,USD,2025,"IRENA (2026) RPGC 2025, Figure S1 p.6",CENTRAL,none,as above
+IRENA2025_central,Offshore wind,2931,USD,2025,"IRENA (2026) RPGC 2025, Figure S1 p.6",CENTRAL,none,"as above; global mix of fixed/floating and sites; Korean evidence is markedly higher (see below)"
+IRENA2025_low,Solar PV,533.6,USD,2025,IRENA 2025 central x 0.8,ILLUSTRATIVE SENSITIVITY,-20% (illustrative; not a forecast or confidence interval),as central
+IRENA2025_low,Onshore wind,780.8,USD,2025,IRENA 2025 central x 0.8,ILLUSTRATIVE SENSITIVITY,-20%,as central
+IRENA2025_low,Offshore wind,2344.8,USD,2025,IRENA 2025 central x 0.8,ILLUSTRATIVE SENSITIVITY,-20%,as central
+IRENA2025_high,Solar PV,800.4,USD,2025,IRENA 2025 central x 1.2,ILLUSTRATIVE SENSITIVITY,+20% (illustrative),as central
+IRENA2025_high,Onshore wind,1171.2,USD,2025,IRENA 2025 central x 1.2,ILLUSTRATIVE SENSITIVITY,+20%,as central
+IRENA2025_high,Offshore wind,3517.2,USD,2025,IRENA 2025 central x 1.2,ILLUSTRATIVE SENSITIVITY,+20%,as central
+IRENA2024_comparison_2024USD,Solar PV,691,USD,2024,"IRENA (2025) RPGC 2024 Summary p.3 (evidence INT-IRENA-TIC); used in the committed annual LP",COMPARISON ONLY (different price year; not mixed with 2025 USD),none,reproduces committed USD 88.63 bn
+IRENA2024_comparison_2024USD,Onshore wind,1041,USD,2024,as above,COMPARISON ONLY,none,
+IRENA2024_comparison_2024USD,Offshore wind,2852,USD,2024,as above,COMPARISON ONLY,none,
+IRENA2025_with_Korean_offshore_median_2025USD,Offshore wind,4550.2,USD,2025,"median of 5 Korean offshore project cost observations (project register, project_costs.csv; korean_offshore_cost_observations.csv): nominal KRW -> 2025 KRW by OECD Korea CPI -> 2025 USD at OECD annual average 1422.44 KRW/USD",KOREA-SPECIFIC OFFSHORE BENCHMARK (separate),"observations 4,428-6,129 USD/kW","mixed scopes (announced total project cost vs reported investment); 2026 budgets treated as 2025 KRW; small demonstration projects (30-60 MW) included; may include grid connection; n = 5"
+LBNL_Korea_OCC_2023USD,Solar PV,1001,USD,2023,"Moon, Baik & Park (2026), LBNL, 'Assessing the levelized cost of energy in South Korea', sec. 3.4.3 (PV > 100 MW, National Assembly office data)",KOREA-SPECIFIC COMPARISON (separate; 2023 USD not converted: OECD US CPI ends 2024),none,"overnight capital cost incl. grid connection; excludes construction-period financing"
+LBNL_Korea_OCC_2023USD,Onshore wind,2053,USD,2023,LBNL (2026) sec. 3.4.3,KOREA-SPECIFIC COMPARISON,none,as above
+LBNL_Korea_OCC_2023USD,Offshore wind,4985,USD,2023,LBNL (2026) sec. 3.4.3 (fixed-bottom; Korean RE LCOE study),KOREA-SPECIFIC COMPARISON,none,as above
+ALL,ALL,,,,,EXCLUDED FROM ALL ESTIMATES,,"transmission/grid reinforcement, storage, curtailment and balancing, financing during construction (except LBNL CAPEX variant not used), land, permitting/development, port and vessel infrastructure, decommissioning, O&M and fuel (variable/fixed operating costs), taxes and subsidies; no future cost declines assumed"

@@ -1,0 +1,29 @@
+check,result,detail
+Scenario A re-solve equals committed annual ledger (30 cells; committed CSV stores 6 significant figures),PASS,max relative diff = 1.69e-06; max abs diff = 4.85e-06 GW (rounding of %.6g)
+committed-multiplier re-solve equals committed threshold totals,PASS,solar 49.2763 vs 49.2763; onshore 15.9574 vs 15.9574; offshore 22.6759 vs 22.6759
+Scenario A (min_gw): independent generation recomputation equals model output,PASS,173.358641 vs 173.358641 TWh
+Scenario A (min_gw): annual additions sum to reported additions,PASS,
+Scenario A (min_gw): K0 + additions = ledger 2035 stock,PASS,
+Scenario A (min_gw): additions within m x caps every year,PASS,
+Scenario A (min_capex): independent generation recomputation equals model output,PASS,173.358641 vs 173.358641 TWh
+Scenario A (min_capex): annual additions sum to reported additions,PASS,
+Scenario A (min_capex): K0 + additions = ledger 2035 stock,PASS,
+Scenario A (min_capex): additions within m x caps every year,PASS,
+Scenario B (min_gw): independent generation recomputation equals model output,PASS,207.449999 vs 207.449999 TWh
+Scenario B (min_gw): annual additions sum to reported additions,PASS,
+Scenario B (min_gw): K0 + additions = ledger 2035 stock,PASS,
+Scenario B (min_gw): additions within m x caps every year,PASS,
+Scenario B (min_capex): independent generation recomputation equals model output,PASS,207.449999 vs 207.449999 TWh
+Scenario B (min_capex): annual additions sum to reported additions,PASS,
+Scenario B (min_capex): K0 + additions = ledger 2035 stock,PASS,
+Scenario B (min_capex): additions within m x caps every year,PASS,
+Scenario B meets 207.45 TWh (stage-1 shortfall s* = 0; stage-2 tolerance 1e-6 TWh),PASS,s* = 0.00e+00; RE = 207.4499990 TWh; shortfall vs 207.45 = 1.00 MWh (solver tolerance)
+"Only the multiplier differs between A and B (K0, CF, H, E, a, caps base, unnamed rules identical)",PASS,"m_A = 1.0, m_B = 1.3019144"
+No named projects in either scenario (all offshore unidentified),PASS,
+gov_plan: technology CAPEX sums to total; annual CAPEX sums to total; equals sum(GW x USD/kW)/1000,PASS,88.294332 USD bn
+accelerated: technology CAPEX sums to total; annual CAPEX sums to total; equals sum(GW x USD/kW)/1000,PASS,114.951662 USD bn
+accelerated - gov plan = incremental (central),PASS,
+unit conversion: 1 GW x 1000 USD/kW = 1 USD bn,PASS,
+existing 2025 capacity not priced (CAPEX uses annual additions 2026-2035 only),PASS,
+same cost basis applied to both scenarios within each cost scenario,PASS,
+cross-check: IRENA 2024 cost set reproduces committed gov-plan CAPEX (USD 88.6287 bn),PASS,

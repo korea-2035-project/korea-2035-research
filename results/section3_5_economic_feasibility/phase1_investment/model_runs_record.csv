@@ -1,0 +1,8 @@
+,value
+m_star_refined,1.301914401283264
+m_committed,1.30371
+solver,"scipy linprog (HiGHS), lexicographic: min s then min GW | min CAPEX (EPS 1e-6)"
+A,"{'m': 1.0, 's_star': 34.091357833877716, 'min_gw': {'re_twh': 173.35864116612223, 'added_gw': {'solar': np.float64(38.033331813374595), 'onshore': np.float64(12.24), 'offshore': np.float64(17.393333333333334)}, 'capex_irena2024_bn': 88.62865894970854}, 'min_capex': {'re_twh': 173.3586411661222, 'added_gw': {'solar': np.float64(38.03333333333334), 'onshore': np.float64(12.240002617761519), 'offshore': np.float64(17.393330715571814)}, 'capex_irena2024_bn': 88.62865525923391}}"
+B,"{'m': 1.301914401283264, 's_star': 0.0, 'min_gw': {'re_twh': 207.449999, 'added_gw': {'solar': np.float64(49.516141313339844), 'onshore': np.float64(15.935432271707151), 'offshore': np.float64(22.644631152986904)}, 'capex_irena2024_bn': 115.38692669068362}, 'min_capex': {'re_twh': 207.449999, 'added_gw': {'solar': np.float64(49.51614439547346), 'onshore': np.float64(15.93543757993715), 'offshore': np.float64(22.64462584475691)}, 'capex_irena2024_bn': 115.38691920723343}}"
+B_committed_m,"{'m': 1.30371, 's_star': 0.0, 'min_gw': {'re_twh': 207.44999899999996, 'added_gw': {'solar': np.float64(49.27625595482644), 'onshore': np.float64(15.957410399999999), 'offshore': np.float64(22.6758626)}, 'capex_irena2024_bn': 115.33311722638507}, 'min_capex': {'re_twh': 207.44999899999993, 'added_gw': {'solar': np.float64(49.584437), 'onshore': np.float64(16.488177740314594), 'offshore': np.float64(22.1450952596854)}, 'capex_irena2024_bn': 114.58485067529027}}"
+korean_offshore_median_usd_per_kw_2025,4550.225902782783

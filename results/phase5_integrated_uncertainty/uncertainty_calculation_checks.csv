@@ -1,0 +1,35 @@
+area,check,result,detail
+Input reconciliation,Input reconciliation: accelerated RE = 207.45 TWh within solver tolerance,PASS,207.4499990 TWh; m* = 1.3019144
+Input reconciliation,Input reconciliation: government-plan RE = 173.36 TWh,PASS,173.358641 TWh
+Input reconciliation,Input reconciliation: gov_plan schedule equals Phase One annual_capex.csv,PASS,
+Input reconciliation,Input reconciliation: accelerated schedule equals Phase One annual_capex.csv,PASS,
+Input reconciliation,"Input reconciliation: accelerated schedule fills m* x caps every year (zero headroom, within LP tolerance 1e-5 GW)",PASS,max |slack| = 3.1e-06 GW
+Input reconciliation,Input reconciliation: CF and H are the LP's official central values,PASS,
+Commissioning delay,"Commissioning delay: offshore +1 yr reconciles with Phase Two delay_sensitivity.csv (197.642 TWh, 28.6%)",PASS,"197.6419 TWh, 28.58%"
+Commissioning delay,Commissioning delay: offshore +1 loss = 8.76 x 0.30 x (0.5 x add_2034 + 0.5 x add_2035),PASS,
+Commissioning delay,Commissioning delay: targeted (unverified-only) delay equals full offshore delay,PASS,
+Commissioning delay,Commissioning delay: built capacity unchanged by delay (no capacity or CAPEX disappears),PASS,
+Commissioning delay,Commissioning delay: operating + post-2035 = built (no double counting),PASS,
+Capacity factor,Capacity factor: -10% effect equals -0.1 x technology generation (incl. existing K0),PASS,
+Capacity factor,"Capacity factor: wind -10% = onshore -10% + offshore -10% (linear, no delay)",PASS,
+Renewable share,Renewable share: every share = RE / total generation x 100 with the LP's generation denominator,PASS,
+Renewable share,Renewable share: requirement scenarios leave RE unchanged (denominator only),PASS,
+Generation,Generation: favourable CF within physical limits (offshore 0.33 < 0.42 IRENA global; flag solar/onshore above KPX max),PASS,
+Restoration,"Restoration: replica multiplier equals unchanged-LP bisection (C-wind, start 2026)",PASS,replica 1.385590 vs LP 1.385590
+Restoration,"Restoration: replica multiplier equals unchanged-LP bisection (C-all, start 2026)",PASS,replica 1.490543 vs LP 1.490543
+Restoration,"Restoration: replica multiplier equals unchanged-LP bisection (E+5, start 2026)",PASS,replica 1.393774 vs LP 1.393774
+Restoration,"Restoration: replica multiplier equals unchanged-LP bisection (C-hist, start 2026)",PASS,replica 1.558067 vs LP 1.558067
+Restoration,Restoration: restored RE >= requirement in every solved case,PASS,
+Restoration,Restoration: additions respect (m_r - m*) x caps and offshore-from-2030 rule,PASS,enforced as LP constraints; status 'solved' for all
+Investment,Investment: Phase One central increment reproduced (USD 26.657 bn),PASS,
+Investment,Investment: Korean offshore increment reproduced (USD 35.160 bn),PASS,
+Investment,Investment: +/-20% scale the increment exactly,PASS,
+Investment,Investment: existing K0 capacity never priced (CAPEX = sum of 2026-35 additions x cost),PASS,
+Financing,"Financing: incremental annualised values equal Phase Two financing_sensitivity.csv (real rates, 2025 USD)",PASS,
+Financing,Financing: CRF annuity identity (PV of CRF annuity = 1) for 5/8/11%,PASS,
+Unit and price-year consistency,Unit and price-year consistency: all costs 2025 USD; all rates real,PASS,
+Integrated,Integrated: Scenario B equals the central model result,PASS,
+Integrated,Integrated: Scenario D technology outcome identical to B (costs do not change generation),PASS,
+Integrated,Integrated: Scenario E technology outcome identical to C,PASS,
+Integrated,Integrated: deferred + operating CAPEX = original accelerated CAPEX,PASS,
+Figures,Figures: every plotted value read from uncertainty_band_data.csv,PASS,

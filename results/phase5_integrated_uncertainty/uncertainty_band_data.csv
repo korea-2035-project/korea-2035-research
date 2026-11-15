@@ -1,0 +1,37 @@
+panel,series,scenario_id,label,value,unit,band_role
+A,central,T0,"Central: accelerated schedule, central CFs, 691.5 TWh",29.99999985538684,% of total generation,central
+A,single-factor sensitivity,D1,Offshore commissioning +1 yr,28.58161918532067,% of total generation,adverse
+A,single-factor sensitivity,D2,Offshore commissioning +2 yr,27.163238515254484,% of total generation,adverse
+A,single-factor sensitivity,D3,All technologies +1 yr,27.871444073229892,% of total generation,adverse
+A,single-factor sensitivity,D5,Evidence-limited offshore: only verified 5.0 GW new offshore delivered (hypothetical bound),24.006049153536402,% of total generation,adverse
+A,single-factor sensitivity,C-solar,Solar PV CF -10%,28.515839855293287,% of total generation,adverse
+A,single-factor sensitivity,C-onshore,Onshore wind CF -10%,29.511021304572164,% of total generation,adverse
+A,single-factor sensitivity,C-offshore,Offshore wind CF -10%,29.200975596481623,% of total generation,adverse
+A,single-factor sensitivity,C-wind,Onshore + offshore wind CF -10%,28.711997045666944,% of total generation,adverse
+A,single-factor sensitivity,C-all,All VRE CF -10%,27.22783704557339,% of total generation,adverse
+A,single-factor sensitivity,C+all,All VRE CF +10%,32.772162665200284,% of total generation,favourable
+A,single-factor sensitivity,C-hist,All VRE CF at documented low (KPX 2018-25 min; offshore KWEA 0.233),26.425926947935462,% of total generation,adverse
+A,single-factor sensitivity,C+hist,All VRE CF at documented high (KPX 2018-25 max; offshore IRENA global 0.42),34.56344261487318,% of total generation,favourable
+A,single-factor sensitivity,E-5,Total generation -5% (656.9 TWh),31.578947216196674,% of total generation,favourable
+A,single-factor sensitivity,E+5,Total generation +5% (726.1 TWh),28.57142843370175,% of total generation,adverse
+A,single-factor sensitivity,E-bp10,Total generation: 10th Basic Plan vintage (659.7 TWh),31.445317282671855,% of total generation,favourable
+A,single-factor sensitivity,E-stress,Total generation: model stress case (718.4 TWh),28.874945771671197,% of total generation,adverse
+A,integrated scenario,S-A,A Favourable,34.49701333178978,% of total generation,favourable
+A,integrated scenario,S-B,B Central,29.99999985538684,% of total generation,central
+A,integrated scenario,S-C,C Adverse technological,26.12900423105465,% of total generation,adverse
+A,integrated scenario,S-D,D Adverse economic,29.99999985538684,% of total generation,adverse
+A,integrated scenario,S-E,E Combined adverse,26.12900423105465,% of total generation,adverse
+B,accelerated-deployment increment,S-A,A Favourable,21.325863794454094,USD bn (2025),favourable
+B,restoration premium,S-A,A Favourable,0.0,USD bn (2025),favourable
+B,accelerated-deployment increment,S-B,B Central,26.65732974306762,USD bn (2025),central
+B,restoration premium,S-B,B Central,0.0,USD bn (2025),central
+B,accelerated-deployment increment,S-C,C Adverse technological,26.65732974306762,USD bn (2025),adverse
+B,restoration premium,S-C,C Adverse technological,21.644772578591315,USD bn (2025),adverse
+B,accelerated-deployment increment,S-D,D Adverse economic,35.160367195877456,USD bn (2025),adverse
+B,restoration premium,S-D,D Adverse economic,0.0,USD bn (2025),adverse
+B,accelerated-deployment increment,S-E,E Combined adverse,35.160367195877456,USD bn (2025),adverse
+B,restoration premium,S-E,E Combined adverse,27.405575320431417,USD bn (2025),adverse
+B-cost,cost sensitivity (no restoration),IRENA 2025 -20% (illustrative),IRENA 2025 -20% (illustrative),21.325863794454094,USD bn (2025),sensitivity
+B-cost,cost sensitivity (no restoration),IRENA 2025 central,IRENA 2025 central,26.65732974306762,USD bn (2025),central
+B-cost,cost sensitivity (no restoration),IRENA 2025 +20% (illustrative),IRENA 2025 +20% (illustrative),31.988795691681133,USD bn (2025),sensitivity
+B-cost,cost sensitivity (no restoration),IRENA 2025 + Korean offshore median,IRENA 2025 + Korean offshore median,35.160367195877456,USD bn (2025),sensitivity

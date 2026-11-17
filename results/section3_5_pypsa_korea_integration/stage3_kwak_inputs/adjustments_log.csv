@@ -1,0 +1,5 @@
+id,when,adjustment,reason,affects_results,decided_before_or_after_viewing_validation
+KA1,pre-registered (9848bf0),Conventional-plant siting from Kwak unit coordinates; KPX 2025 totals kept,test whether Kwak siting removes the Stage Two failures,plant siting only,before
+KA2,pre-registered (9848bf0),Kwak demand not used,bus IDs unmappable; profile not 2025,none,before
+KA3,pre-registered (9848bf0),Kwak costs not used,2035 technology data; dispatch-only historical model,none,before
+-,after viewing results,None. No assumption or tolerance changed; K-SENSITIVITY not substituted for K-PRIMARY (rule A4),—,none,after

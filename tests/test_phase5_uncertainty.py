@@ -80,4 +80,8 @@ def test_band_data_complete():
                                       ("results/section3_5_economic_feasibility/phase2_financing_delivery", "f4e628b"), ("pypsa_korea", "f4e628b"),
                                       ("results/section3_5_pypsa_korea_integration", "f4e628b")])
 def test_upstream_unchanged(path, ref):
-    assert subprocess.run(["git", "-C", str(REPO), "diff", "--quiet", ref, "--", path]).returncode == 0
+    # The PyPSA folders may gain approved Stage Three files (Kwak inputs, commit 9848bf0 onward); every file that
+    # existed at `ref` must still be unmodified, undeleted and unrenamed. All other paths: no change at all.
+    additive = path in ("pypsa_korea", "results/section3_5_pypsa_korea_integration")
+    cmd = ["git", "-C", str(REPO), "diff", "--quiet"] + (["--diff-filter=MDRTCU"] if additive else []) + [ref, "--", path]
+    assert subprocess.run(cmd).returncode == 0

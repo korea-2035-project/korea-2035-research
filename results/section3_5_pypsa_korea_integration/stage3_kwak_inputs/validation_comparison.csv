@@ -1,0 +1,35 @@
+network,metric,observed_or_reference,unit,tolerance,stage2_model,stage2_result,kwak_model,kwak_result,kwak_minus_stage2
+"circuits_div3 (PRIMARY, judged)",net generation nuclear,175.5494,TWh,0.1,152.4222,FAIL,153.2048,FAIL,0.7826000000000022
+"circuits_div3 (PRIMARY, judged)",net generation coal,161.1104,TWh,0.15,123.2812,FAIL,117.3197,FAIL,-5.961500000000001
+"circuits_div3 (PRIMARY, judged)",net generation LNG,158.0032,TWh,0.2,206.7014,FAIL,222.6546,FAIL,15.953199999999981
+"circuits_div3 (PRIMARY, judged)",generation oil,1.1094,TWh,,2.2734,,0.1883,,-2.0851
+"circuits_div3 (PRIMARY, judged)",generation solar (dispatched),37.8686,TWh,0.15,36.9269,PASS,37.0214,PASS,0.09449999999999648
+"circuits_div3 (PRIMARY, judged)","generation wind (on+offshore, dispatched)",3.665,TWh,0.25,2.3996,FAIL,2.5903,FAIL,0.1907000000000001
+"circuits_div3 (PRIMARY, judged)",renewable generation (solar+wind+hydro; excl. bio/marine held as input),45.3391,TWh,0.1,42.5325,PASS,43.0098,PASS,0.4772999999999996
+"circuits_div3 (PRIMARY, judged)",hydro + pumped-storage generation,8.2296,TWh,0.25,9.8742,PASS,10.0367,PASS,0.16249999999999964
+"circuits_div3 (PRIMARY, judged)",capacity factor nuclear (net),76.9285,%,5.0,66.7938,FAIL,67.1368,FAIL,0.3429999999999893
+"circuits_div3 (PRIMARY, judged)",capacity factor coal (net),46.5508,%,5.0,35.6205,FAIL,33.898,FAIL,-1.7224999999999966
+"circuits_div3 (PRIMARY, judged)",capacity factor lng (net),38.6933,%,5.0,50.6189,FAIL,54.5257,FAIL,3.906800000000004
+"circuits_div3 (PRIMARY, judged)",capacity factor solar (net),14.2452,%,5.0,13.891,PASS,13.9265,PASS,0.03550000000000075
+"circuits_div3 (PRIMARY, judged)",unserved energy share of demand,0.0,fraction,0.0001,0.0273,FAIL,0.0111,FAIL,-0.0162
+"circuits_div3 (PRIMARY, judged)",hourly solar shape: Pearson r (model available vs KPX traded),0.85,r,,0.9499,PASS,0.9499,PASS,0.0
+"circuits_div3 (PRIMARY, judged)",max nodal energy-balance residual,0.0,MW,1.0,0.0,PASS,0.0,PASS,0.0
+"circuits_div3 (PRIMARY, judged)",max line-limit violation (|flow| - s_max_pu*s_nom),0.0,MW,1.0,0.0,PASS,0.0,PASS,0.0
+"circuits_div3 (PRIMARY, judged)",storage SOC within bounds (max excess),0.0,MWh,1.0,0.0,PASS,0.0,PASS,0.0
+circuits_as_committed (SENSITIVITY),net generation nuclear,175.5494,TWh,0.1,178.5965,PASS,178.5937,PASS,-0.0027999999999792635
+circuits_as_committed (SENSITIVITY),net generation coal,161.1104,TWh,0.15,151.6103,PASS,151.108,PASS,-0.5022999999999911
+circuits_as_committed (SENSITIVITY),net generation LNG,158.0032,TWh,0.2,161.7174,PASS,162.6979,PASS,0.9805000000000064
+circuits_as_committed (SENSITIVITY),generation oil,1.1094,TWh,,0.1149,,0.0034,,-0.1115
+circuits_as_committed (SENSITIVITY),generation solar (dispatched),37.8686,TWh,0.15,41.9931,PASS,41.9338,PASS,-0.05930000000000035
+circuits_as_committed (SENSITIVITY),"generation wind (on+offshore, dispatched)",3.665,TWh,0.25,3.3858,PASS,3.3865,PASS,0.0006999999999997009
+circuits_as_committed (SENSITIVITY),renewable generation (solar+wind+hydro; excl. bio/marine held as input),45.3391,TWh,0.1,48.8695,PASS,48.8099,PASS,-0.059600000000003206
+circuits_as_committed (SENSITIVITY),hydro + pumped-storage generation,8.2296,TWh,0.25,5.9415,FAIL,6.0178,FAIL,0.0763000000000007
+circuits_as_committed (SENSITIVITY),capacity factor nuclear (net),76.9285,%,5.0,78.2638,PASS,78.2626,PASS,-0.0011999999999972033
+circuits_as_committed (SENSITIVITY),capacity factor coal (net),46.5508,%,5.0,43.8058,PASS,43.6607,PASS,-0.14509999999999934
+circuits_as_committed (SENSITIVITY),capacity factor lng (net),38.6933,%,5.0,39.6028,PASS,39.8429,PASS,0.2400999999999982
+circuits_as_committed (SENSITIVITY),capacity factor solar (net),14.2452,%,5.0,15.7967,PASS,15.7744,PASS,-0.022299999999999542
+circuits_as_committed (SENSITIVITY),unserved energy share of demand,0.0,fraction,0.0001,0.0006,FAIL,0.0001,PASS,-0.0004999999999999999
+circuits_as_committed (SENSITIVITY),hourly solar shape: Pearson r (model available vs KPX traded),0.85,r,,0.9499,PASS,0.9499,PASS,0.0
+circuits_as_committed (SENSITIVITY),max nodal energy-balance residual,0.0,MW,1.0,0.0,PASS,0.0,PASS,0.0
+circuits_as_committed (SENSITIVITY),max line-limit violation (|flow| - s_max_pu*s_nom),0.0,MW,1.0,0.0,PASS,0.0,PASS,0.0
+circuits_as_committed (SENSITIVITY),storage SOC within bounds (max excess),0.0,MWh,1.0,0.0,PASS,0.0,PASS,0.0

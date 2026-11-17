@@ -1,0 +1,5 @@
+run_label,tag,status,condition,objective_krw,runtime_s,n_snapshots,n_generators,n_lines,demand_twh,peak_gw
+S2-PRIMARY,baseline_2025_56_circuits_div3_3h,ok,optimal,113501376215458.69,2032.1,2920,227,114,565.04856,95.951
+S2-SENSITIVITY,baseline_2025_56_circuits_as_committed_3h,ok,optimal,33840758595974.86,505.5,2920,227,114,565.04856,95.951
+K-PRIMARY,baseline_2025_56_circuits_div3_3h_kwaksiting,ok,optimal,68605180543120.03,2057.9,2920,246,114,565.04856,95.951
+K-SENSITIVITY,baseline_2025_56_circuits_as_committed_3h_kwaksiting,ok,optimal,32503934441008.355,577.6,2920,246,114,565.04856,95.951

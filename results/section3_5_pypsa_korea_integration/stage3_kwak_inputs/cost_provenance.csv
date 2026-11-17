@@ -1,0 +1,207 @@
+technology,year,parameter,value,unit,pypsa_earth_value,pypsa_earth_unit,classification
+CCGT,2035,CO2 intensity,0.20175,tCO2/MWth,,,not in pypsa-earth default (added)
+CCGT,2035,FOM,2.844489,%/year,2.5,%/year,modified from default
+CCGT,2035,VOM,4.0,EUR/MWhel,4.0,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+CCGT,2035,efficiency,0.529474,per unit,0.5,per unit,modified from default
+CCGT,2035,investment,614.17,EUR/kWel,800.0,EUR/kWel,modified from default
+CCGT,2035,lifetime,30.0,years,30.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+DAC,2035,FOM,4.0,%/year,4.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+DAC,2035,investment,250.0,EUR/(tCO2/a),250.0,EUR/(tCO2/a),"identical to pypsa-earth default (DEA etc., 2030)"
+DAC,2035,lifetime,30.0,years,30.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+H2 pipeline,2035,FOM,5.0,%/year,5.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+H2 pipeline,2035,efficiency,0.98,per unit,0.98,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+H2 pipeline,2035,investment,267.0,EUR/MW/km,267.0,EUR/MW/km,"identical to pypsa-earth default (DEA etc., 2030)"
+H2 pipeline,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+HVAC overhead,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+HVAC overhead,2035,investment,442.14,EUR/MW/km,400.0,EUR/MW/km,modified from default
+HVAC overhead,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC inverter pair,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC inverter pair,2035,investment,150000.0,EUR/MW,150000.0,EUR/MW,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC inverter pair,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC overhead,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC overhead,2035,investment,400.0,EUR/MW/km,400.0,EUR/MW/km,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC overhead,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC submarine,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC submarine,2035,investment,2000.0,EUR/MW/km,2000.0,EUR/MW/km,"identical to pypsa-earth default (DEA etc., 2030)"
+HVDC submarine,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+OCGT,2035,CO2 intensity,0.20175,tCO2/MWth,,,not in pypsa-earth default (added)
+OCGT,2035,FOM,4.352564,%/year,3.75,%/year,modified from default
+OCGT,2035,VOM,3.0,EUR/MWhel,3.0,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+OCGT,2035,efficiency,0.4,per unit,0.39,per unit,modified from default
+OCGT,2035,investment,321.19,EUR/kWel,400.0,EUR/kWel,modified from default
+OCGT,2035,lifetime,30.0,years,30.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+PHS,2035,FOM,1.0,%/year,1.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+PHS,2035,efficiency,0.75,per unit,0.75,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+PHS,2035,investment,2000.0,EUR/kWel,2000.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+PHS,2035,lifetime,80.0,years,80.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+battery inverter,2035,FOM,3.0,%/year,3.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+battery inverter,2035,efficiency,0.9,per unit charge/discharge,0.9,per unit charge/discharge,"identical to pypsa-earth default (DEA etc., 2030)"
+battery inverter,2035,investment,411.0,USD/kWel,411.0,USD/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+battery inverter,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+battery storage,2035,investment,192.0,USD/kWh,192.0,USD/kWh,"identical to pypsa-earth default (DEA etc., 2030)"
+battery storage,2035,lifetime,15.0,years,15.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+biomass,2035,FOM,4.324402,%/year,4.526935,%/year,modified from default
+biomass,2035,efficiency,0.468,per unit,0.468,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+biomass,2035,fuel,7.0,EUR/MWhth,7.0,EUR/MWhth,"identical to pypsa-earth default (DEA etc., 2030)"
+biomass,2035,investment,2940.06,EUR/kWel,2209.0,EUR/kWel,modified from default
+biomass,2035,lifetime,30.0,years,30.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+central CHP,2035,FOM,3.0,%/year,3.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+central CHP,2035,investment,650.0,EUR/kWel,650.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+central CHP,2035,lifetime,25.0,years,25.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+central air-sourced heat pump,2035,FOM,3.5,%/year,3.5,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+central air-sourced heat pump,2035,efficiency,3.0,per unit,3.0,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+central air-sourced heat pump,2035,investment,700.0,EUR/kWth,700.0,EUR/kWth,"identical to pypsa-earth default (DEA etc., 2030)"
+central air-sourced heat pump,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+central gas boiler,2035,FOM,1.0,%/year,1.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+central gas boiler,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+central gas boiler,2035,investment,63.0,EUR/kWhth,63.0,EUR/kWhth,"identical to pypsa-earth default (DEA etc., 2030)"
+central gas boiler,2035,lifetime,22.0,years,22.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+central resistive heater,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+central resistive heater,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+central resistive heater,2035,investment,100.0,EUR/kWhth,100.0,EUR/kWhth,"identical to pypsa-earth default (DEA etc., 2030)"
+central resistive heater,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+central solar thermal,2035,FOM,1.4,%/year,1.4,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+central solar thermal,2035,investment,140000.0,EUR/1000m2,140000.0,EUR/1000m2,"identical to pypsa-earth default (DEA etc., 2030)"
+central solar thermal,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+central water tank storage,2035,FOM,1.0,%/year,1.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+central water tank storage,2035,investment,30.0,EUR/m3,30.0,EUR/m3,"identical to pypsa-earth default (DEA etc., 2030)"
+central water tank storage,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+coal,2035,CO2 intensity,0.340715,tCO2/MWth,0.354,tCO2/MWth,modified from default
+coal,2035,FOM,3.396615,%/year,1.923076,%/year,modified from default
+coal,2035,VOM,6.0,EUR/MWhel,6.0,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+coal,2035,efficiency,0.47,per unit,0.464,per unit,modified from default
+coal,2035,fuel,14.4,EUR/MWhth,8.4,EUR/MWhth,modified from default
+coal,2035,investment,1204.14,EUR/kWel,1300.0,EUR/kWel,modified from default
+coal,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+csp-tower,2035,FOM,1.1,%/year,,,not in pypsa-earth default (added)
+csp-tower,2035,investment,108.37,"EUR/kW_th,dp",,,not in pypsa-earth default (added)
+csp-tower,2035,lifetime,30.0,years,,,not in pypsa-earth default (added)
+csp-tower TES,2035,FOM,1.1,%/year,,,not in pypsa-earth default (added)
+csp-tower TES,2035,investment,14.52,EUR/kWh_th,,,not in pypsa-earth default (added)
+csp-tower TES,2035,lifetime,30.0,years,,,not in pypsa-earth default (added)
+csp-tower power block,2035,FOM,1.1,%/year,,,not in pypsa-earth default (added)
+csp-tower power block,2035,investment,759.17,EUR/kW_e,,,not in pypsa-earth default (added)
+csp-tower power block,2035,lifetime,30.0,years,,,not in pypsa-earth default (added)
+decentral CHP,2035,FOM,3.0,%/year,3.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral CHP,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral CHP,2035,investment,1400.0,EUR/kWel,1400.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral CHP,2035,lifetime,25.0,years,25.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral air-sourced heat pump,2035,FOM,3.5,%/year,3.5,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral air-sourced heat pump,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral air-sourced heat pump,2035,efficiency,3.0,per unit,3.0,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral air-sourced heat pump,2035,investment,1050.0,EUR/kWth,1050.0,EUR/kWth,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral air-sourced heat pump,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral gas boiler,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral gas boiler,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral gas boiler,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral gas boiler,2035,investment,175.0,EUR/kWhth,175.0,EUR/kWhth,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral gas boiler,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral ground-sourced heat pump,2035,FOM,3.5,%/year,3.5,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral ground-sourced heat pump,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral ground-sourced heat pump,2035,efficiency,4.0,per unit,4.0,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral ground-sourced heat pump,2035,investment,1400.0,EUR/kWth,1400.0,EUR/kWth,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral ground-sourced heat pump,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral resistive heater,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral resistive heater,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral resistive heater,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral resistive heater,2035,investment,100.0,EUR/kWhth,100.0,EUR/kWhth,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral resistive heater,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral solar thermal,2035,FOM,1.3,%/year,1.3,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral solar thermal,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral solar thermal,2035,investment,270000.0,EUR/1000m2,270000.0,EUR/1000m2,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral solar thermal,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral water tank storage,2035,FOM,1.0,%/year,1.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral water tank storage,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral water tank storage,2035,investment,860.0,EUR/m3,860.0,EUR/m3,"identical to pypsa-earth default (DEA etc., 2030)"
+decentral water tank storage,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+electrolysis,2035,FOM,4.0,%/year,4.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+electrolysis,2035,efficiency,0.8,per unit,0.8,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+electrolysis,2035,investment,350.0,EUR/kWel,350.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+electrolysis,2035,lifetime,18.0,years,18.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+fuel cell,2035,FOM,3.0,%/year,3.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+fuel cell,2035,efficiency,0.58,per unit,0.58,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+fuel cell,2035,investment,339.0,EUR/kWel,339.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+fuel cell,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+gas,2035,CO2 intensity,0.187,tCO2/MWth,0.187,tCO2/MWth,"identical to pypsa-earth default (DEA etc., 2030)"
+gas,2035,fuel,26.5,EUR/MWhth,21.6,EUR/MWhth,modified from default
+geothermal,2035,CO2 intensity,0.026,tCO2/MWth,0.026,tCO2/MWth,"identical to pypsa-earth default (DEA etc., 2030)"
+geothermal,2035,FOM,5.019685,%/year,2.358491,%/year,modified from default
+geothermal,2035,efficiency,0.239,per unit,0.239,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+geothermal,2035,investment,3505.2,EUR/kWel,3392.0,EUR/kWel,modified from default
+geothermal,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+helmeth,2035,FOM,3.0,%/year,3.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+helmeth,2035,efficiency,0.8,per unit,0.8,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+helmeth,2035,investment,1000.0,EUR/kW,1000.0,EUR/kW,"identical to pypsa-earth default (DEA etc., 2030)"
+helmeth,2035,lifetime,25.0,years,25.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+hydro,2035,FOM,2.433628,%/year,1.0,%/year,modified from default
+hydro,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+hydro,2035,investment,1988.8,EUR/kWel,2000.0,EUR/kWel,modified from default
+hydro,2035,lifetime,80.0,years,80.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+hydrogen storage tank,2035,investment,11.2,USD/kWh,11.2,USD/kWh,"identical to pypsa-earth default (DEA etc., 2030)"
+hydrogen storage tank,2035,lifetime,20.0,years,20.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+hydrogen storage underground,2035,investment,0.5,EUR/kWh,0.5,EUR/kWh,"identical to pypsa-earth default (DEA etc., 2030)"
+hydrogen storage underground,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+lignite,2035,CO2 intensity,0.340716,tCO2/MWth,0.334,tCO2/MWth,modified from default
+lignite,2035,FOM,2.729433,%/year,2.0,%/year,modified from default
+lignite,2035,VOM,7.0,EUR/MWhel,7.0,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+lignite,2035,efficiency,0.38,per unit,0.447,per unit,modified from default
+lignite,2035,fuel,2.9,EUR/MWhth,2.9,EUR/MWhth,"identical to pypsa-earth default (DEA etc., 2030)"
+lignite,2035,investment,858.42,EUR/kWel,1500.0,EUR/kWel,modified from default
+lignite,2035,lifetime,40.0,years,40.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+methanation,2035,FOM,3.0,%/year,3.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+methanation,2035,efficiency,0.6,per unit,0.6,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+methanation,2035,investment,1000.0,EUR/kWH2,1000.0,EUR/kWH2,"identical to pypsa-earth default (DEA etc., 2030)"
+methanation,2035,lifetime,25.0,years,25.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+nuclear,2035,FOM,2.602444,%/year,,,not in pypsa-earth default (added)
+nuclear,2035,VOM,8.0,EUR/MWhel,8.0,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+nuclear,2035,efficiency,0.337,per unit,0.337,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+nuclear,2035,fuel,1.6,EUR/MWhth,3.0,EUR/MWhth,modified from default
+nuclear,2035,investment,3217.36,EUR/kWel,6000.0,EUR/kWel,modified from default
+nuclear,2035,lifetime,45.0,years,45.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind,2035,FOM,2.710401,%/year,2.304878,%/year,modified from default
+offwind,2035,VOM,2.7,EUR/MWhel,2.7,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind,2035,investment,1734.43,EUR/kWel,1640.0,EUR/kWel,modified from default
+offwind,2035,lifetime,30.0,years,30.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind-ac-connection-submarine,2035,investment,2685.0,EUR/MW/km,2685.0,EUR/MW/km,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind-ac-connection-underground,2035,investment,1342.0,EUR/MW/km,1342.0,EUR/MW/km,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind-ac-station,2035,investment,250.0,EUR/kWel,250.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind-dc-connection-submarine,2035,investment,2000.0,EUR/MW/km,2000.0,EUR/MW/km,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind-dc-connection-underground,2035,investment,1000.0,EUR/MW/km,1000.0,EUR/MW/km,"identical to pypsa-earth default (DEA etc., 2030)"
+offwind-dc-station,2035,investment,400.0,EUR/kWel,400.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+oil,2035,CO2 intensity,0.264117,tCO2/MWth,0.248,tCO2/MWth,modified from default
+oil,2035,FOM,4.666667,%/year,1.5,%/year,modified from default
+oil,2035,VOM,3.0,EUR/MWhel,3.0,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+oil,2035,efficiency,0.4,per unit,0.393,per unit,modified from default
+oil,2035,fuel,49.1,EUR/MWhth,50.0,EUR/MWhth,modified from default
+oil,2035,investment,600.0,EUR/kWel,400.0,EUR/kWel,modified from default
+oil,2035,lifetime,30.0,years,30.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+onwind,2035,FOM,2.26697,%/year,2.450549,%/year,modified from default
+onwind,2035,VOM,2.3,EUR/MWhel,2.3,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+onwind,2035,investment,1156.61,EUR/kWel,1040.0,EUR/kWel,modified from default
+onwind,2035,lifetime,30.0,years,30.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting I,2035,FOM,1.0,%/year,1.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting I,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting I,2035,investment,50.0,EUR/m2/fraction reduction,50.0,EUR/m2/fraction reduction,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting I,2035,lifetime,50.0,years,50.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting II,2035,FOM,1.0,%/year,1.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting II,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting II,2035,investment,250.0,EUR/m2/fraction reduction,250.0,EUR/m2/fraction reduction,"identical to pypsa-earth default (DEA etc., 2030)"
+retrofitting II,2035,lifetime,50.0,years,50.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+ror,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+ror,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+ror,2035,investment,3000.0,EUR/kWel,3000.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+ror,2035,lifetime,80.0,years,80.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+solar,2035,FOM,0.636058,%/year,4.166667,%/year,modified from default
+solar,2035,VOM,0.01,EUR/MWhel,0.01,EUR/MWhel,"identical to pypsa-earth default (DEA etc., 2030)"
+solar,2035,investment,619.44,EUR/kWel,600.0,EUR/kWel,modified from default
+solar,2035,lifetime,25.0,years,25.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+solar-rooftop,2035,FOM,2.0,%/year,2.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+solar-rooftop,2035,discount rate,0.04,per unit,0.04,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+solar-rooftop,2035,investment,725.0,EUR/kWel,725.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+solar-rooftop,2035,lifetime,25.0,years,25.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+solar-utility,2035,FOM,3.0,%/year,3.0,%/year,"identical to pypsa-earth default (DEA etc., 2030)"
+solar-utility,2035,investment,425.0,EUR/kWel,425.0,EUR/kWel,"identical to pypsa-earth default (DEA etc., 2030)"
+solar-utility,2035,lifetime,25.0,years,25.0,years,"identical to pypsa-earth default (DEA etc., 2030)"
+uranium,2035,fuel,1.6,EUR/MWhth,3.0,EUR/MWhth,modified from default
+water tank charger,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"
+water tank discharger,2035,efficiency,0.9,per unit,0.9,per unit,"identical to pypsa-earth default (DEA etc., 2030)"

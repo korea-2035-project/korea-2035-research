@@ -1,0 +1,69 @@
+# Stage Three: re-run of the Stage Two validation using the Kwak PyPSA-Korea inputs. PRE-REGISTERED.
+# Written and committed BEFORE any Stage Three solve. Stage Two tolerances are reused unchanged
+# (stage2_validation/historical_baseline_configuration.yaml). Every departure from Stage Two is listed under
+# `amendments` with its reason. Later changes go to adjustments_log.csv with before/after results.
+
+question: >
+  Do Kwak's plant locations, used in place of the Stage Two siting, let the adapted 56-cluster model pass the
+  pre-registered 2025 validation that Stage Two failed (2.7% unserved energy; fuel-mix errors up to 31%)?
+
+tests:
+  a_original_network_reproduction:
+    status: not_run
+    reason: >
+      This test needs Kwak's network/bus table, configuration, the pypsa-earth v0.3.0 Snakemake workflow, a 2018 ERA5
+      cutout and Gurobi. None of these was supplied; the three files are inputs only. Kwak's bus IDs do not follow
+      PyPSA-KR 5c20b27 numbering: the median plant-to-same-ID-bus distance is 178 km, against 2.6 km to the nearest bus.
+  b_adapted_network_validation:
+    status: run
+    year: 2025
+    observations: "identical to Stage Two (KPX/EPSIS 2025; validate_baseline.py unchanged)"
+    tolerances: "identical to Stage Two (historical_baseline_configuration.yaml: tolerances)"
+
+runs:
+  K-PRIMARY:
+    network: "circuits_div3 (Stage Two PRIMARY)"
+    judged: true
+  K-SENSITIVITY:
+    network: "circuits_as_committed (Stage Two pre-registered sensitivity)"
+    judged: false
+
+amendments:   # the only differences from the Stage Two runs
+  KA1:
+    change: >
+      Conventional-plant siting (nuclear, coal, LNG, oil, hydro, pumped storage) comes from the coordinates of Kwak's
+      in-service units in 2025 (DateIn < 2026 and DateOut > 2025).
+    mapping: "Each unit goes to a 56-cluster with the Stage Two rule, build_fleet.cluster_of (nearest onshore cluster region)."
+    capacity_by_technology: >
+      Kept at the Stage Two KPX 2025 totals. Each technology's total is distributed in proportion to Kwak unit
+      capacity, so input reconciliation is unchanged and only siting differs.
+    tech_mapping: >
+      CCGT, CCGT_CCS and CCGT_scrubber -> lng; Hard Coal -> coal; Nuclear -> nuclear; Oil -> oil;
+      Hydro/Run-Of-River -> hydro; Hydro/Pumped Storage -> phs.
+    reason: >
+      Kwak's plant list is unit-level and matches KPX 2025 capacity (nuclear 0.0%, coal +1.9%, LNG -6.1%, hydro -1.2%,
+      PHS 0.0%). Stage Two located LNG and oil pro rata over GPPD sites and part of coal on OSM points. Kwak siting
+      moves 24% of coal and 21% of LNG capacity to other clusters.
+  KA2:
+    change: "Not used: Kwak demand."
+    reason: >
+      The spatial split cannot be mapped: the columns are Kwak-network bus IDs with no coordinates, and the
+      numbering differs from PyPSA-KR. The temporal profile is not 2025: the timestamps are 2018 and the
+      weekday/holiday pattern fits 2020. Using it would break the 2025 validation, so the Stage Two demand is kept.
+  KA3:
+    change: "Not used: Kwak costs."
+    reason: >
+      The file holds 2035 technology data, mostly pypsa-earth defaults. Stage Two is dispatch-only with 2024 KPX fuel
+      costs, and the 2035 dataset is not evidence for historical calibration.
+  everything_else: >
+    Identical to Stage Two: network files, busmap correction A1, DC rule A2, numerical settings A3, renewables,
+    demand, must-run, operating envelope, VOLL, 3-hour resolution, HiGHS simplex.
+
+decision_rule:
+  - "K-PRIMARY passes every independent check -> 'adapted network validated with Kwak plant siting'."
+  - >
+    K-PRIMARY fails any independent check -> 'not validated'. The report states whether Kwak siting reduced the
+    unserved energy and the fuel-mix errors relative to Stage Two PRIMARY.
+  - "K-SENSITIVITY is reported only. It is never substituted for K-PRIMARY after results are seen (Stage Two rule A4)."
+  - >
+    Original baseline reproduced: no. Test (a) is not run, so this cannot be claimed in any outcome.

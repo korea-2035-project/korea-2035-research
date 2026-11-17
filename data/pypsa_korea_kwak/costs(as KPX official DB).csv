@@ -1,0 +1,207 @@
+technology,year,parameter,value,unit
+CCGT,2035,CO2 intensity,0.20175,tCO2/MWth
+CCGT,2035,FOM,2.844489,%/year
+CCGT,2035,VOM,4,EUR/MWhel
+CCGT,2035,efficiency,0.529474,per unit
+CCGT,2035,investment,614.17,EUR/kWel
+CCGT,2035,lifetime,30,years
+DAC,2035,FOM,4,%/year
+DAC,2035,investment,250,EUR/(tCO2/a)
+DAC,2035,lifetime,30,years
+H2 pipeline,2035,FOM,5,%/year
+H2 pipeline,2035,efficiency,0.98,per unit
+H2 pipeline,2035,investment,267,EUR/MW/km
+H2 pipeline,2035,lifetime,40,years
+HVAC overhead,2035,FOM,2,%/year
+HVAC overhead,2035,investment,442.14,EUR/MW/km
+HVAC overhead,2035,lifetime,40,years
+HVDC inverter pair,2035,FOM,2,%/year
+HVDC inverter pair,2035,investment,150000,EUR/MW
+HVDC inverter pair,2035,lifetime,40,years
+HVDC overhead,2035,FOM,2,%/year
+HVDC overhead,2035,investment,400,EUR/MW/km
+HVDC overhead,2035,lifetime,40,years
+HVDC submarine,2035,FOM,2,%/year
+HVDC submarine,2035,investment,2000,EUR/MW/km
+HVDC submarine,2035,lifetime,40,years
+OCGT,2035,CO2 intensity,0.20175,tCO2/MWth
+OCGT,2035,FOM,4.352564,%/year
+OCGT,2035,VOM,3,EUR/MWhel
+OCGT,2035,efficiency,0.4,per unit
+OCGT,2035,investment,321.19,EUR/kWel
+OCGT,2035,lifetime,30,years
+PHS,2035,FOM,1,%/year
+PHS,2035,efficiency,0.75,per unit
+PHS,2035,investment,2000,EUR/kWel
+PHS,2035,lifetime,80,years
+battery inverter,2035,FOM,3,%/year
+battery inverter,2035,efficiency,0.9,per unit charge/discharge
+battery inverter,2035,investment,411,USD/kWel
+battery inverter,2035,lifetime,20,years
+battery storage,2035,investment,192,USD/kWh
+battery storage,2035,lifetime,15,years
+biomass,2035,FOM,4.324402,%/year
+biomass,2035,efficiency,0.468,per unit
+biomass,2035,fuel,7,EUR/MWhth
+biomass,2035,investment,2940.06,EUR/kWel
+biomass,2035,lifetime,30,years
+central CHP,2035,FOM,3,%/year
+central CHP,2035,investment,650,EUR/kWel
+central CHP,2035,lifetime,25,years
+central air-sourced heat pump,2035,FOM,3.5,%/year
+central air-sourced heat pump,2035,efficiency,3,per unit
+central air-sourced heat pump,2035,investment,700,EUR/kWth
+central air-sourced heat pump,2035,lifetime,20,years
+central gas boiler,2035,FOM,1,%/year
+central gas boiler,2035,efficiency,0.9,per unit
+central gas boiler,2035,investment,63,EUR/kWhth
+central gas boiler,2035,lifetime,22,years
+central resistive heater,2035,FOM,2,%/year
+central resistive heater,2035,efficiency,0.9,per unit
+central resistive heater,2035,investment,100,EUR/kWhth
+central resistive heater,2035,lifetime,20,years
+central solar thermal,2035,FOM,1.4,%/year
+central solar thermal,2035,investment,140000,EUR/1000m2
+central solar thermal,2035,lifetime,20,years
+central water tank storage,2035,FOM,1,%/year
+central water tank storage,2035,investment,30,EUR/m3
+central water tank storage,2035,lifetime,40,years
+coal,2035,CO2 intensity,0.340715,tCO2/MWth
+coal,2035,FOM,3.396615,%/year
+coal,2035,VOM,6,EUR/MWhel
+coal,2035,efficiency,0.47,per unit
+coal,2035,fuel,14.4,EUR/MWhth
+coal,2035,investment,1204.14,EUR/kWel
+coal,2035,lifetime,40,years
+csp-tower,2035,FOM,1.1,%/year
+csp-tower,2035,investment,108.37,"EUR/kW_th,dp"
+csp-tower,2035,lifetime,30,years
+csp-tower TES,2035,FOM,1.1,%/year
+csp-tower TES,2035,investment,14.52,EUR/kWh_th
+csp-tower TES,2035,lifetime,30,years
+csp-tower power block,2035,FOM,1.1,%/year
+csp-tower power block,2035,investment,759.17,EUR/kW_e
+csp-tower power block,2035,lifetime,30,years
+decentral CHP,2035,FOM,3,%/year
+decentral CHP,2035,discount rate,0.04,per unit
+decentral CHP,2035,investment,1400,EUR/kWel
+decentral CHP,2035,lifetime,25,years
+decentral air-sourced heat pump,2035,FOM,3.5,%/year
+decentral air-sourced heat pump,2035,discount rate,0.04,per unit
+decentral air-sourced heat pump,2035,efficiency,3,per unit
+decentral air-sourced heat pump,2035,investment,1050,EUR/kWth
+decentral air-sourced heat pump,2035,lifetime,20,years
+decentral gas boiler,2035,FOM,2,%/year
+decentral gas boiler,2035,discount rate,0.04,per unit
+decentral gas boiler,2035,efficiency,0.9,per unit
+decentral gas boiler,2035,investment,175,EUR/kWhth
+decentral gas boiler,2035,lifetime,20,years
+decentral ground-sourced heat pump,2035,FOM,3.5,%/year
+decentral ground-sourced heat pump,2035,discount rate,0.04,per unit
+decentral ground-sourced heat pump,2035,efficiency,4,per unit
+decentral ground-sourced heat pump,2035,investment,1400,EUR/kWth
+decentral ground-sourced heat pump,2035,lifetime,20,years
+decentral resistive heater,2035,FOM,2,%/year
+decentral resistive heater,2035,discount rate,0.04,per unit
+decentral resistive heater,2035,efficiency,0.9,per unit
+decentral resistive heater,2035,investment,100,EUR/kWhth
+decentral resistive heater,2035,lifetime,20,years
+decentral solar thermal,2035,FOM,1.3,%/year
+decentral solar thermal,2035,discount rate,0.04,per unit
+decentral solar thermal,2035,investment,270000,EUR/1000m2
+decentral solar thermal,2035,lifetime,20,years
+decentral water tank storage,2035,FOM,1,%/year
+decentral water tank storage,2035,discount rate,0.04,per unit
+decentral water tank storage,2035,investment,860,EUR/m3
+decentral water tank storage,2035,lifetime,20,years
+electrolysis,2035,FOM,4,%/year
+electrolysis,2035,efficiency,0.8,per unit
+electrolysis,2035,investment,350,EUR/kWel
+electrolysis,2035,lifetime,18,years
+fuel cell,2035,FOM,3,%/year
+fuel cell,2035,efficiency,0.58,per unit
+fuel cell,2035,investment,339,EUR/kWel
+fuel cell,2035,lifetime,20,years
+gas,2035,CO2 intensity,0.187,tCO2/MWth
+gas,2035,fuel,26.5,EUR/MWhth
+geothermal,2035,CO2 intensity,0.026,tCO2/MWth
+geothermal,2035,FOM,5.019685,%/year
+geothermal,2035,efficiency,0.239,per unit
+geothermal,2035,investment,3505.2,EUR/kWel
+geothermal,2035,lifetime,40,years
+helmeth,2035,FOM,3,%/year
+helmeth,2035,efficiency,0.8,per unit
+helmeth,2035,investment,1000,EUR/kW
+helmeth,2035,lifetime,25,years
+hydro,2035,FOM,2.433628,%/year
+hydro,2035,efficiency,0.9,per unit
+hydro,2035,investment,1988.8,EUR/kWel
+hydro,2035,lifetime,80,years
+hydrogen storage tank,2035,investment,11.2,USD/kWh
+hydrogen storage tank,2035,lifetime,20,years
+hydrogen storage underground,2035,investment,0.5,EUR/kWh
+hydrogen storage underground,2035,lifetime,40,years
+lignite,2035,CO2 intensity,0.340716,tCO2/MWth
+lignite,2035,FOM,2.729433,%/year
+lignite,2035,VOM,7,EUR/MWhel
+lignite,2035,efficiency,0.38,per unit
+lignite,2035,fuel,2.9,EUR/MWhth
+lignite,2035,investment,858.42,EUR/kWel
+lignite,2035,lifetime,40,years
+methanation,2035,FOM,3,%/year
+methanation,2035,efficiency,0.6,per unit
+methanation,2035,investment,1000,EUR/kWH2
+methanation,2035,lifetime,25,years
+nuclear,2035,FOM,2.602444,%/year
+nuclear,2035,VOM,8,EUR/MWhel
+nuclear,2035,efficiency,0.337,per unit
+nuclear,2035,fuel,1.6,EUR/MWhth
+nuclear,2035,investment,3217.36,EUR/kWel
+nuclear,2035,lifetime,45,years
+offwind,2035,FOM,2.710401,%/year
+offwind,2035,VOM,2.7,EUR/MWhel
+offwind,2035,investment,1734.43,EUR/kWel
+offwind,2035,lifetime,30,years
+offwind-ac-connection-submarine,2035,investment,2685,EUR/MW/km
+offwind-ac-connection-underground,2035,investment,1342,EUR/MW/km
+offwind-ac-station,2035,investment,250,EUR/kWel
+offwind-dc-connection-submarine,2035,investment,2000,EUR/MW/km
+offwind-dc-connection-underground,2035,investment,1000,EUR/MW/km
+offwind-dc-station,2035,investment,400,EUR/kWel
+oil,2035,CO2 intensity,0.264117,tCO2/MWth
+oil,2035,FOM,4.666667,%/year
+oil,2035,VOM,3,EUR/MWhel
+oil,2035,efficiency,0.4,per unit
+oil,2035,fuel,49.1,EUR/MWhth
+oil,2035,investment,600,EUR/kWel
+oil,2035,lifetime,30,years
+onwind,2035,FOM,2.26697,%/year
+onwind,2035,VOM,2.3,EUR/MWhel
+onwind,2035,investment,1156.61,EUR/kWel
+onwind,2035,lifetime,30,years
+retrofitting I,2035,FOM,1,%/year
+retrofitting I,2035,discount rate,0.04,per unit
+retrofitting I,2035,investment,50,EUR/m2/fraction reduction
+retrofitting I,2035,lifetime,50,years
+retrofitting II,2035,FOM,1,%/year
+retrofitting II,2035,discount rate,0.04,per unit
+retrofitting II,2035,investment,250,EUR/m2/fraction reduction
+retrofitting II,2035,lifetime,50,years
+ror,2035,FOM,2,%/year
+ror,2035,efficiency,0.9,per unit
+ror,2035,investment,3000,EUR/kWel
+ror,2035,lifetime,80,years
+solar,2035,FOM,0.636058,%/year
+solar,2035,VOM,0.01,EUR/MWhel
+solar,2035,investment,619.44,EUR/kWel
+solar,2035,lifetime,25,years
+solar-rooftop,2035,FOM,2,%/year
+solar-rooftop,2035,discount rate,0.04,per unit
+solar-rooftop,2035,investment,725,EUR/kWel
+solar-rooftop,2035,lifetime,25,years
+solar-utility,2035,FOM,3,%/year
+solar-utility,2035,investment,425,EUR/kWel
+solar-utility,2035,lifetime,25,years
+uranium,2035,fuel,1.6,EUR/MWhth
+water tank charger,2035,efficiency,0.9,per unit
+water tank discharger,2035,efficiency,0.9,per unit

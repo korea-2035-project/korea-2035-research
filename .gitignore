@@ -41,6 +41,3 @@ data/raw/phase2/**
 !data/raw/phase2/
 !data/raw/phase2/*/
 !data/raw/phase2/**/*.meta.json
-
-# --- Kwak PyPSA-Korea inputs (shared privately; redistribution unconfirmed): README + SHA256SUMS committed ---
-data/pypsa_korea_kwak/*.csv

@@ -1,0 +1,35 @@
+parameter,technology,value,unit,price_year,status,source,page_or_table,notes
+capex_IRENA2025,solar,667,USD/kW,2025,DOCUMENTED (international benchmark),"IRENA (2026) Renewable Power Generation Costs in 2025, Executive summary",Figure S1 p.6,global weighted-average total installed cost; identical to Phase One central
+capex_IRENA2025,onshore,976,USD/kW,2025,DOCUMENTED (international benchmark),as above,Figure S1 p.6,
+capex_IRENA2025,offshore,2931,USD/kW,2025,DOCUMENTED (international benchmark),as above,Figure S1 p.6,
+capex_LBNL_Korea_OCC,solar,1001,USD/kW,2023,DOCUMENTED (Korea-specific study),"Moon, Baik & Park (2025) Energy Strategy Reviews 62:101897",sec. 3.4.3 / Appendix B (PV >100 MW),overnight cost; identical to Phase One comparison set
+capex_LBNL_Korea_OCC,onshore,2053,USD/kW,2023,DOCUMENTED (Korea-specific study),as above,sec. 3.4.3,
+capex_LBNL_Korea_OCC,offshore,4985,USD/kW,2023,DOCUMENTED (Korea-specific study),as above,sec. 3.4.3 (fixed-bottom),
+capex_Korean_offshore_median,offshore,4550.225902782783,USD/kW,2025,DERIVED (Phase One; n = 5 Korean projects),results/section3_5_economic_feasibility/phase1_investment/korean_offshore_cost_observations.csv,median,mixed scopes; carried unchanged from Phase One
+fom_LBNL_Korea,solar,29,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3 (PV 1 MW; range 24-34 by size),applied to all cost sets (no archived IRENA O&M value); LBNL raises FOM 20% for insurance/property tax
+fom_LBNL_Korea,onshore,46,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3,
+fom_LBNL_Korea,offshore,105,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3,
+vom,solar,0,USD/MWh,2025,DOCUMENTED (none reported for RE),Moon et al. (2025),Tables 3-4 (no VOM or fuel cost for PV/WT),zero by source; not an invented value
+vom,onshore,0,USD/MWh,2025,DOCUMENTED (none reported for RE),Moon et al. (2025),Tables 3-4,
+vom,offshore,0,USD/MWh,2025,DOCUMENTED (none reported for RE),Moon et al. (2025),Tables 3-4,
+cf_low,solar,0.14106043816462288,fraction,,MODEL INPUT (annual LP),results/section3_4_model_documentation/parameter_source_register.csv,B1.2,effective CF incl. curtailment; same CFs that generate 207.45 TWh
+cf_central,solar,0.15020835104172275,fraction,,MODEL INPUT (annual LP),as above,B1.1,
+cf_high,solar,0.1602560807643329,fraction,,MODEL INPUT (annual LP),as above,B1.3,
+cf_low,onshore,0.17424149384301638,fraction,,MODEL INPUT (annual LP),as above,B1.2,
+cf_central,onshore,0.212784071095257,fraction,,MODEL INPUT (annual LP),as above,B1.1,Section 3.3 flags the onshore central CF as optimistic
+cf_high,onshore,0.2290835297006851,fraction,,MODEL INPUT (annual LP),as above,B1.3,
+cf_low,offshore,0.233,fraction,,MODEL INPUT (annual LP; external assumption),as above,B1.2,
+cf_central,offshore,0.30,fraction,,MODEL INPUT (annual LP; external assumption),as above,B1.1,LBNL Korea fixed offshore baseline 0.294
+cf_high,offshore,0.42,fraction,,MODEL INPUT (annual LP; external assumption),as above,B1.3,
+asset_life,solar,30,years,,DOCUMENTED,Moon et al. (2025),Table 2 (cost recovery period),economic asset life; distinct from the 20-yr contract term
+asset_life,onshore,30,years,,DOCUMENTED,Moon et al. (2025),Table 2,
+asset_life,offshore,30,years,,DOCUMENTED,Moon et al. (2025),Table 2,25 yr tested as sensitivity (as Phase Two)
+construction_finance_factor,solar,1.027,multiplier on OCC,,DOCUMENTED (sensitivity only),Moon et al. (2025),Table 2,NOT in base case: interest during construction; shown as a separate variant
+construction_finance_factor,onshore,1.045,multiplier on OCC,,DOCUMENTED (sensitivity only),Moon et al. (2025),Table 2,
+construction_finance_factor,offshore,1.073,multiplier on OCC,,DOCUMENTED (sensitivity only),Moon et al. (2025),Table 2,
+contract_term,all,20,years,,PRIMARY (auction notices),Korea Energy Agency 2026 H1 wind notice p.27; 2026 R1 solar notice p.20,,revenue contract duration; does not set the asset life
+contract_price_lag,solar,1,years from price-setting to first full year of output,,ASSUMPTION,author assumption,,nominal price erodes in real terms before COD; 0 tested
+contract_price_lag,onshore,3,years,,ASSUMPTION,author assumption,,
+contract_price_lag,offshore,4,years,,ASSUMPTION (informed by register),"award-to-COD: Nakwol 2023-12 -> 2025-12 (unit 1); Jeonnam 1 2022 -> 2025-05; Sinan Wui 2023-12 -> 2029-01 target",,0 tested
+inflation_kr,all,0.02,per year,,ASSUMPTION (central),"LBNL (2025) Table 2 inflation 2.0%; Korean CPI 2024-25 = +2.1% (OECD)",,1% and 3% tested
+lbnl_real_wacc,all,0.02450980392156854,"real, fraction",,DERIVED (Phase Two),(1.045/1.02)-1,,documented modelling assumption of LBNL; reference only

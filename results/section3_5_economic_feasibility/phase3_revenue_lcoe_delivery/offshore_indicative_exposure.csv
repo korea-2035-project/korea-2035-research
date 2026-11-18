@@ -1,0 +1,9 @@
+component,capacity_gw,cost_basis,capex_usd_bn_2025,interpretation
+F1 documented financing commitment,0.39,"IRENA 2025 global (2,931 USD/kW)",1.1430900000000002,"capital with documented financing (Sinan Wui disclosed KRW 3.4 tn, above this benchmark-based figure)"
+F1 documented financing commitment,0.39,"Korean project median (4,550 USD/kW)",1.7745881020852856,"capital with documented financing (Sinan Wui disclosed KRW 3.4 tn, above this benchmark-based figure)"
+"milestone-supported, financing status unverified",4.6168000000000005,"IRENA 2025 global (2,931 USD/kW)",13.531840800000001,"indicative exposure: award or construction documented, financing not documented (includes Nakwol, under construction)"
+"milestone-supported, financing status unverified",4.6168000000000005,"Korean project median (4,550 USD/kW)",21.007482947967553,"indicative exposure: award or construction documented, financing not documented (includes Nakwol, under construction)"
+required but not yet milestone-supported,17.637831152986905,"IRENA 2025 global (2,931 USD/kW)",51.69648310940462,indicative exposure: no construction or award evidence yet
+required but not yet milestone-supported,17.637831152986905,"Korean project median (4,550 USD/kW)",80.25611618123014,indicative exposure: no construction or award evidence yet
+total financing status unverified (22.645 GW - F1),22.254631152986903,"IRENA 2025 global (2,931 USD/kW)",65.22832390940461,"INDICATIVE EXPOSURE, NOT A CONFIRMED FINANCING DEFICIT"
+total financing status unverified (22.645 GW - F1),22.254631152986903,"Korean project median (4,550 USD/kW)",101.26359912919769,"INDICATIVE EXPOSURE, NOT A CONFIRMED FINANCING DEFICIT"

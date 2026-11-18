@@ -1,0 +1,11 @@
+technology,tech,case_id,label,bid_basis_krw_per_mwh,rec_weight,contract_price_nominal_krw_per_mwh,price_year_y0,contract_term_years,evidence_class,benchmark_ids,role
+Solar PV,solar,SOL-AWARD-W1.0,"2026 R1 award average, weight 1.0 (100 kW-3 MW plants)",146920.0,1.0,146920.0,2026,20,auction award average (primary) -> contract price by formula,SOL-AW-2026R1; PARAM-BASE-SMP,central
+Solar PV,solar,SOL-AWARD-W0.8,"2026 R1 award average, weight 0.8 (utility >3 MW)",146920.0,0.8,134806.0,2026,20,auction award average (primary) with utility-scale weight,SOL-AW-2026R1; PARAM-W-SOL-UTIL,low
+Solar PV,solar,SOL-AWARD-2025H1-W1.0,"2025 H1 award average, weight 1.0",154664.0,1.0,154664.0,2025,20,auction award average (primary; 46 MW only),SOL-AW-2025H1,alternative
+Onshore wind,onshore,ONS-CEIL-UB,"2025 H2 ceiling, weight 1.2 (UPPER BOUND)",163846.0,1.2,179345.2,2025,20,ceiling-derived upper bound (no award published),ONS-CEIL-2025H2; PARAM-W-ONS,upper bound
+Onshore wind,onshore,ONS-CEIL-85,"85% of 2025 H2 ceiling, weight 1.2 (INFERRED)",139269.1,1.2,149852.92,2025,20,inferred from scoring rule; not an observed price,ONS-CEIL-2025H2; PARAM-SCORE-FLOOR,inferred lower
+Offshore wind,offshore,OFF-CEIL-UB,"2026 H1 fixed-bottom ceiling, base weight 2.5 (UPPER BOUND at base weight)",171229.0,2.5,298547.5,2026,20,ceiling-derived upper bound (awards undisclosed),OFF-CEIL-2026H1-FIX; PARAM-W-OFF-BASE,upper bound
+Offshore wind,offshore,OFF-CEIL-85,"85% of 2026 H1 ceiling, base weight 2.5 (INFERRED)",145544.65,2.5,234336.625,2026,20,inferred from scoring rule; not an observed price,OFF-CEIL-2026H1-FIX; PARAM-SCORE-FLOOR,inferred lower
+Offshore wind,offshore,OFF-CEIL-UB-W3.0,"2026 H1 ceiling, weight 3.0 (illustrative distance/depth uplift)",171229.0,3.0,340987.0,2026,20,ceiling-derived upper bound; weight illustrative,OFF-CEIL-2026H1-FIX,weight sensitivity
+Offshore wind,offshore,OFF-CEIL-85-W3.0,"85% of 2026 H1 ceiling, weight 3.0 (INFERRED, illustrative weight)",145544.65,3.0,263933.94999999995,2026,20,inferred; weight illustrative,OFF-CEIL-2026H1-FIX,weight sensitivity
+Offshore wind,offshore,OFF-CEIL-H2-UB,"2026 H2 fixed-bottom ceiling, base weight 2.5 (UPPER BOUND)",168937.0,2.5,292817.5,2026,20,ceiling-derived upper bound,OFF-CEIL-2026H2-FIX,alternative

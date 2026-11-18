@@ -1,0 +1,10 @@
+item,projects,capacity_gw,note
+construction documented (highest milestone),2,0.7547999999999999,Sinan Wui + Yeonggwang Nakwol
+"auction/offtake documented, not construction (highest milestone)",16,4.252,16 projects
+= milestone-supported new pipeline (counted once per project),18,5.0068,Phase Two reported 5.0 GW
+of which financing commitment documented (F1),1,0.39,Phase Two reported 0.39 GW
+"check: projects with BOTH award and construction flags (overlap, not added twice)",2,0.7547999999999999,overlap handled by highest-milestone rule
+excluded: operating by 2025 (in K0),4,0.28608,LP K0 offshore = 0.246 GW (IRENA); register operating rows differ by +0.040 GW (source difference; not resolved here)
+excluded: terminal,59,27.979,
+duplicate / umbrella / unresolved rows,6,0.0,excluded upstream by pipeline() (asset_phase rows only)
+duplicate project_key among asset rows,0,0.0,must be 0

@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Date: Wed, 18 Nov 2026 20:42:47 GMT
+Server: Apache
+Content-Disposition: attachment; filename="%5B%EB%B3%84%ED%91%9C%202%5D%20%EC%9E%AC%EC%83%9D%EC%97%90%EB%84%88%EC%A7%80%EC%9B%90%EB%B3%84%20%EA%B0%80%EC%A4%91%EC%B9%98%28%EC%9E%AC%EC%83%9D%EC%97%90%EB%84%88%EC%A7%80%20%EA%B3%B5%EA%B8%89%EC%9D%98%EB%AC%B4%ED%99%94%EC%A0%9C%EB%8F%84%20%EB%B0%8F%20%EC%97%B0%EB%A3%8C%20%ED%98%BC%ED%95%A9%EC%9D%98%EB%AC%B4%ED%99%94%EC%A0%9C%EB%8F%84%20%EA%B4%80%EB%A6%AC%E3%86%8D%EC%9A%B4%EC%98%81%EC%A7%80%EC%B9%A8%29.hwpx"
+FileName-Encoding: UTF-8
+Content-Transfer-Encoding: binary;
+Pragma: no-cache;
+Expires: -1;
+Transfer-Encoding: chunked
+Content-Type: application/hwp+zip;;charset=UTF-8
+

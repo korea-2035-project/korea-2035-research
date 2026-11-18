@@ -8,3 +8,6 @@ excluded: operating by 2025 (in K0),4,0.28608,LP K0 offshore = 0.246 GW (IRENA);
 excluded: terminal,59,27.979,
 duplicate / umbrella / unresolved rows,6,0.0,excluded upstream by pipeline() (asset_phase rows only)
 duplicate project_key among asset rows,0,0.0,must be 0
+verification: units of new-pipeline projects verified operating by end-2025 (2025 baseline),1,0.0057,"Nakwol unit 1, 5.7 MW, commercial operation 2025-12-02 (M-AUD-NW-1); Phase 2B PART register; C1 tier uses 359.1 MW"
+verification: milestone-supported new pipeline NET of capacity operating by end-2025,18,5.0011,"used for financing split, exposure and award pace"
+"verification: construction documented, NET of capacity operating by end-2025",2,0.7491,= tier C1 offshore (749.1 MW) used in Section 3.3/3.4

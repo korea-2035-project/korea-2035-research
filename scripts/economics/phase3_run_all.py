@@ -17,6 +17,8 @@ import phase3_lcoe  # noqa: E402
 import phase3_mincost_test  # noqa: E402
 import phase3_offshore_delivery  # noqa: E402
 import phase3_revenue_benchmarks  # noqa: E402
+import phase3_verify_075gw  # noqa: E402
+import phase3_verify_rec_weight  # noqa: E402
 
 OUT = phase3_lcoe.OUT
 
@@ -55,7 +57,7 @@ def main() -> int:
     if bad:
         print("SOURCE HASH MISMATCH:", bad)
         return 1
-    for m in (phase3_lcoe, phase3_revenue_benchmarks, phase3_offshore_delivery, phase3_mincost_test):
+    for m in (phase3_lcoe, phase3_revenue_benchmarks, phase3_offshore_delivery, phase3_mincost_test, phase3_verify_rec_weight, phase3_verify_075gw):
         print(f"== {m.__name__}")
         if m.main() != 0:
             return 1

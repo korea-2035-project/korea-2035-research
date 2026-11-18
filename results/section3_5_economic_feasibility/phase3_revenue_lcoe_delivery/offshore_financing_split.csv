@@ -1,10 +1,10 @@
 set,financing_class,projects,capacity_gw,share_of_22645_gw_requirement_pct
 milestone-supported (construction or award),F1 documented financing commitment / close,1.0,0.39,1.7222625414614345
 milestone-supported (construction or award),F2a no commitment evidence; preparatory evidence only,3.0,0.752,3.3208754645615355
-milestone-supported (construction or award),F2b no financing evidence identified,14.0,3.8648000000000002,17.067180180102955
-milestone-supported (construction or award),residual: required capacity not matched to identified projects in this set,,17.637831152986905,77.88968181387408
+milestone-supported (construction or award),F2b no financing evidence identified,14.0,3.8590999999999998,17.042008650650825
+milestone-supported (construction or award),residual: required capacity not matched to identified projects in this set,,17.643531152986903,77.9148533433262
 "identified, documented COD <= 2035 (accelerated dates, C4)",F1 documented financing commitment / close,1.0,0.39,1.7222625414614345
 "identified, documented COD <= 2035 (accelerated dates, C4)",F2a no commitment evidence; preparatory evidence only,3.0,0.752,3.3208754645615355
-"identified, documented COD <= 2035 (accelerated dates, C4)",F2b no financing evidence identified,76.0,31.3729,138.54453971029602
-"identified, documented COD <= 2035 (accelerated dates, C4)","no residual: identified capacity exceeds the requirement by 9.87 GW, but 27.51 GW of it has no construction or award evidence",,0.0,0.0
+"identified, documented COD <= 2035 (accelerated dates, C4)",F2b no financing evidence identified,76.0,31.3672,138.51936818084388
+"identified, documented COD <= 2035 (accelerated dates, C4)","no residual: identified capacity exceeds the requirement by 9.86 GW, but 27.51 GW of it has no construction or award evidence",,0.0,0.0
 context: outside the requirement (terminal),F3 affirmative evidence financing or revenue contract not secured,1.0,0.75,

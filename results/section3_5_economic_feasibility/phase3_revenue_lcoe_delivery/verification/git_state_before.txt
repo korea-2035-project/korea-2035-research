@@ -1,0 +1,6 @@
+head: 68140047614ef5533bc23d0752916ba02225d3c0
+branch: main
+status:
+?? data/economics/raw/IRENA_TEC_RPGC_2025_Executive_summary_2026.pdf
+?? data/economics/raw/lbnl_assessing_lcoe_south_korea_2026.pdf
+?? results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/verification/

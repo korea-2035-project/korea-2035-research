@@ -2,6 +2,9 @@
 
 *Proposed appendix text for review. The essay has not been edited.*
 
+> **Lettering.** In the essay this material belongs in **Appendix D, Economic Investment Calculations**; the essay's
+> Appendix C is the optimisation model. The file name is kept for audit continuity.
+
 ## C.1 Scope and price basis
 - **Price basis.** All costs are in constant 2025 US dollars. All discount rates are **real**. Korean won values use the
   OECD 2025 average of 1,422.44 KRW/USD, the rate used in the existing investment estimates.
@@ -49,18 +52,27 @@ set by the formula in every 2023–2026 notice:
 
 $$P_{contract}=SMP_{base}+\big[(bid+preference)-SMP_{base}\big]\times w,\qquad SMP_{base}=86{,}350\ \text{KRW/MWh}$$
 
-- *w* is the REC weight: 2.5 base for offshore wind, 1.2 for onshore wind, and 0.8–1.2 for solar depending on size
-  (MCEE guideline, Annex 2).
-- The contract price is fixed in nominal terms and is not indexed.
-- **Consequence.** An offshore ceiling of 171,229 KRW/MWh implies a contract price of up to 298,548 KRW/MWh at the base
-  weight. Comparing costs directly with the ceiling, as the earlier capital-only illustration did, therefore
-  understates offshore revenue.
+- **REC weight *w*.** Set by Annex 2 of the RPS guideline in force on the auction notice date: MCEE notice 2025-3 for the
+  30 March 2026 round. Its offshore provisions are identical to MOTIE 2025-79 and MCEE 2026-233.
+  - **Offshore wind.** `w = distance composite + depth composite − 2.5`. Each composite rises from 2.5 by +0.4, +0.8 and
+    +1.2 per 5 km beyond 5 km, or per 5 m beyond 20 m. So 2.5 is the minimum (≤5 km, ≤20 m); 30 km and 30 m gives 3.7;
+    the theoretical limit is 4.9.
+  - **Other technologies.** Coastal offshore 2.0, onshore 1.2, solar 0.8–1.2 by size.
+- **Settlement.** The contract price is fixed in nominal terms, is not indexed, and runs for 20 years from COD. It is the
+  total revenue per MWh:
+  - the REC payment is `(P − monthly SMP)/w` per REC, floored at zero;
+  - SMP settlement is capped at *P* for wind winners from 2023 (KEA FAQ Q12, Q21).
+- **Contract adjustments not modelled.** The price can be cut for installation delays and is re-set if the weight changes
+  at facility confirmation. Negative-SMP hours extend the term in regions under the renewable bidding system.
+- **Consequence.** For a project whose weight is 2.5, a bid at the 2026 H1 ceiling of 171,229 KRW/MWh implies a contract
+  price of 298,548 KRW/MWh. Higher-weight sites can exceed this. Comparing costs directly with the ceiling, as the earlier
+  capital-only illustration did, therefore understates offshore revenue.
 
 | Technology | Comparable revenue used | Evidence class |
 |---|---|---|
 | Solar PV | 2026 round-1 award average 146,920 KRW/MWh (w = 1.0; w = 0.8 tested) | official award average |
-| Onshore wind | 2025 H2 ceiling 163,846 → contract ≤ 179,345 | **upper bound** (awards unpublished) |
-| Offshore wind | 2026 H1 fixed-bottom ceiling 171,229 → contract ≤ 298,548 at w = 2.5 | **upper bound** (awards unpublished) |
+| Onshore wind | 2025 H2 ceiling 163,846 → contract ≤ 179,345 (w = 1.2) | **upper bound** (awards unpublished) |
+| Offshore wind | 2026 H1 fixed-bottom ceiling 171,229 → contract 298,548 at w = 2.5 | **upper bound for w = 2.5 projects only** (awards unpublished; higher weights exceed it) |
 
 - **Inferred lower case.** Bids below 85% of the ceiling earn no extra price score, so a bid at 85% of the ceiling is
   shown as a labelled lower case. This is an inference from the scoring rule, not evidence of actual bids.
@@ -88,6 +100,12 @@ $$p_t = P/(1+i)^{(Y_0-2025)+L+t-1}$$
   award, signed offtake, financing, construction, operation) are reported side by side and never summed.
 - **Exclusions.** Operating projects (0.286 GW in the register; 0.246 GW in the model's 2025 baseline) and terminal
   projects are excluded from new capacity.
+- **Partly commissioned assets.** Units of a project verified as operating by end-2025 are also excluded: Nakwol unit 1,
+  5.7 MW. Construction-stage new capacity is therefore 0.749 GW, the same as the model's strict-evidence tier.
+- **Three similar figures, kept distinct.**
+  - 0.749 GW construction-evidenced (Sinan Wui, Nakwol net);
+  - 0.752 GW with preliminary financing steps only (Wandogeumil 1–2, Geumodo);
+  - 0.750 GW failed award (Firefly).
 - **Financing classes:**
   - **F1** documented commitment or financial close;
   - **F2a** preparatory evidence only (arranger mandate, FID target);

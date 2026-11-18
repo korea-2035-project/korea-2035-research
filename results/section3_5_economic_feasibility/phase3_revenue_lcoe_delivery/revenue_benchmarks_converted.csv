@@ -14,10 +14,12 @@ ONS-AWARD,Onshore wind,auction_award_average,,KRW/MWh,,,NOT PUBLISHED,,,,
 PARAM-BASE-SMP,All,contract_formula_parameter,86350.0,KRW/MWh,nominal,2023-2026,PRIMARY (official notice),,,,
 PARAM-SCORE-FLOOR,Wind,contract_formula_parameter,0.85,fraction of ceiling,,2025-2026,PRIMARY (official notice),,,,
 PARAM-PREF-PUBLIC,Offshore wind,contract_formula_parameter,3660.0,KRW/MWh,nominal,2026,PRIMARY (official notice),3588.235294117647,3139.3253279083665,2.5225901920643516,"2026 KRW deflated at assumed 2% (no 2026 CPI); levelised = flat nominal over 20 yr with 2% inflation, discounted at 8% real, no pre-COD lag; KRW->USD at 1,422.44"
-PARAM-W-OFF-BASE,Offshore wind,rec_weight,2.5,REC per MWh,,current guideline,PRIMARY (official guideline annex),,,,
-PARAM-W-OFF-MAX,Offshore wind,rec_weight,4.9,REC per MWh,,2026,SECONDARY (press citing MCEE),,,,
+PARAM-W-OFF-BASE,Offshore wind,rec_weight,2.5,REC per MWh,,current guideline,PRIMARY (official guideline annex; version verified),,,,
+PARAM-W-OFF-MAX,Offshore wind,rec_weight,4.9,REC per MWh,,2026,PRIMARY-DERIVED (limit of Annex 2 formula: 3.7 + 3.7 - 2.5); MCEE figure reported in press,,,,
 PARAM-W-ONS,Onshore wind,rec_weight,1.2,REC per MWh,,current guideline,PRIMARY (official guideline annex),,,,
 PARAM-W-SOL-UTIL,Solar PV,rec_weight,0.8,REC per MWh,,current guideline,PRIMARY (official guideline annex),,,,
 SMP-2025,All,wholesale_SMP,112.6775,KRW/kWh,nominal,2025,PRIMARY (archived KPX EPSIS),112677.5,,79.21419111848569,KRW/kWh x 1000; 2025 money
 REC-SPOT-2025,All,REC_spot,71.9,KRW/kWh per REC,nominal,2025,SECONDARY (press; KPX source not archived),,,,
 REFORM-CM,All,market_design,,,,2027+,PRIMARY (KEA briefing slides),,,,
+PARAM-SETTLE-CAP,Wind,contract_formula_parameter,,,,2023+,PRIMARY (KEA FAQ),,,,
+PARAM-SETTLE-EXAMPLE,Wind,contract_formula_parameter,255000.0,KRW/MWh,nominal (illustrative),2026,PRIMARY (KEA FAQ worked example),250000.0,218723.48596082884,175.75423469300813,"2026 KRW deflated at assumed 2% (no 2026 CPI); levelised = flat nominal over 20 yr with 2% inflation, discounted at 8% real, no pre-COD lag; KRW->USD at 1,422.44"

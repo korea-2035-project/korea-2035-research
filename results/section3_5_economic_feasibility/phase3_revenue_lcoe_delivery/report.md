@@ -17,8 +17,11 @@ verified financing evidence?
 3. **Correction to Phase Two.** KEA ceilings and award averages are *bid* prices on an "SMP + 1 REC" basis. The signed
    20-year price applies the REC weight:
    `contract price = 86,350 + (bid − 86,350) × weight`.
-   - At the offshore base weight of 2.5, the 2026 H1 fixed-bottom ceiling of 171,229 KRW/MWh corresponds to a contract
-     price of up to **298,548 KRW/MWh**.
+   - For a project whose confirmed weight is 2.5 (the minimum for non-coastal offshore), a bid at the 2026 H1
+     fixed-bottom ceiling of 171,229 KRW/MWh corresponds to a contract price of **298,548 KRW/MWh**.
+   - This is not an award or a signed price, and not an absolute maximum: higher-weight (farther or deeper) sites can
+     exceed it.
+   - The legal version and settlement were verified on 2026-11-18 (`verification/auction_rec_weight_verification.md`).
    - Phase Two compared costs with 176,565 KRW/MWh directly, and so understated the offshore revenue ceiling by roughly
      40%.
    - The Phase Two files are left unchanged; this report supersedes that one comparison.
@@ -54,7 +57,7 @@ verified financing evidence?
 | Solar award average, 2026 round 1 (863 MW) | 146,920 | **award average** (bid basis); contract = same at weight 1.0, 134,806 at 0.8 |
 | Solar award average, 2025 H1 (46 MW) | 154,664 | award average; under-subscribed round |
 | Onshore ceiling, 2025 H2 | 163,846 → contract ≤ 179,345 | **ceiling** (upper bound); no award published |
-| Offshore fixed-bottom ceiling, 2026 H1 / H2 | 171,229 / 168,937 → contract ≤ 298,548 / 292,818 | **ceiling** (upper bound at weight 2.5); awards never published |
+| Offshore fixed-bottom ceiling, 2026 H1 / H2 | 171,229 / 168,937 → contract ≤ 298,548 / 292,818 | **ceiling** (upper bound for weight-2.5 projects only; 2.5 is the regulatory minimum, so higher-weight sites can exceed it); awards never published |
 | Offshore ceiling, 2024 and 2025 H1 | 176,565 | ceiling |
 | Mainland SMP, 2025 (mean of monthly) | 112,678 | **wholesale spot**; not securable by a new project |
 | REC spot, 2025 | ≈71,900 per REC | spot (secondary source); new-plant REC issuance ends with the RPS transition |
@@ -71,7 +74,7 @@ verified financing evidence?
 | Solar PV | award average, w = 1.0 | 1.28 | 0.92 | 6.8% |
 | Solar PV | award average, w = 0.8 | 1.19 | 0.86 | 5.9% |
 | Onshore wind | ceiling, w = 1.2 (**upper bound**) | 1.41 | 0.79 | 4.8% |
-| Offshore wind | ceiling, w = 2.5 (**upper bound**) | 1.11 | 0.80 (median) / 0.71 (LBNL) | 4.5% / 3.0% |
+| Offshore wind | ceiling, w = 2.5 (**upper bound for w = 2.5 projects only**) | 1.11 | 0.80 (median) / 0.71 (LBNL) | 4.5% / 3.0% |
 | Offshore wind | 85% of ceiling, w = 2.5 (**inferred**) | 0.89 | 0.64 / 0.57 | 1.7% / 0.5% |
 | Offshore wind | ceiling, w = 3.0 (illustrative weight) | 1.25 | 0.90 / 0.80 | 6.4% / 4.7% |
 
@@ -84,7 +87,7 @@ Break-even rates assume post-contract revenue at real historical SMP; with zero 
 - **Offshore wind.** The ceiling-derived contract price recovers Korean-level costs only if three things hold together:
   - real financing costs of about 3–4.5% (≈5–6.5% nominal);
   - bids close to the ceiling;
-  - the weight at or above 2.5.
+  - a REC weight of at least the regulatory minimum of 2.5 (weights rise with connection distance and depth, up to 4.9).
 
   At 8% real a gap of 20–29% remains, and at 11% real one of 33–41%. This revises Phase Two's "doubtful at any rate"
   to "**conditional on low-cost, policy-linked finance**", which is consistent with:
@@ -104,9 +107,12 @@ and offshore wind the revenue side is a bound, not an observed price.
 ## 3. Analysis B: offshore financing and delivery evidence
 
 ### 3.1 Reconciliation (`offshore_reconciliation.csv`)
-- **Milestone-supported new pipeline: 5.007 GW**, counted once per project:
-  - construction 0.755 GW (Sinan Wui 390 MW, Yeonggwang Nakwol 364.8 MW);
-  - auction award 4.252 GW (16 projects, 2023–2026 rounds).
+- **Milestone-supported new pipeline: 5.001 GW** net of capacity already operating in 2025, counted once per project.
+  The Phase Two definition gives 5.007 GW gross, and that figure is still reproduced.
+  - **Construction: 0.749 GW net.** This is Sinan Wui 390 MW plus Yeonggwang Nakwol 359.1 MW. Nakwol unit 1 (5.7 MW)
+    has been operating since 2 Dec 2025 and belongs to the 2025 baseline. This 0.749 GW is the same group as the model's
+    C1 tier (0.75 GW in Section 3.4).
+  - **Auction award: 4.252 GW** (16 projects, 2023–2026 rounds).
 - **Overlaps.** Both constructing projects also hold awards; they are counted once.
 - **Exclusions.**
   - 4 projects operating by 2025 (0.286 GW; the model's baseline holds 0.246 GW, a source difference not resolved
@@ -122,8 +128,8 @@ and offshore wind the revenue side is a bound, not an observed price.
 |---|---:|---:|
 | F1 documented financing commitment / close (Sinan Wui) | 0.390 | 1.7% |
 | F2a preparatory evidence only (Wandogeumil 1–2 arranger mandates; Geumodo FID target 2027-12) | 0.752 | 3.3% |
-| F2b award or construction documented, no financing evidence identified (incl. Nakwol, 97.5% built) | 3.865 | 17.1% |
-| Required capacity with no construction or award evidence yet | 17.638 | 77.9% |
+| F2b award or construction documented, no financing evidence identified (incl. Nakwol, 97.5% built) | 3.859 | 17.0% |
+| Required capacity with no construction or award evidence yet | 17.644 | 77.9% |
 | *Context:* F3 affirmative evidence not secured (Firefly 0.75 GW, terminal; outside the requirement) | 0.750 | – |
 
 - **Unverified is not unfinanced.** The 22.255 GW outside F1 has **unverified** financing status, which is not the same
@@ -217,11 +223,41 @@ It does not resolve the two largest data gaps: undisclosed award prices, and the
 ## 8. Data gaps preventing a stronger comparison
 - **Offshore and onshore award prices.** Never published; KEA states that results other than the bidder's own are not
   disclosed.
-- **Project-specific REC weights.** The annex formula multipliers were not machine-readable, and projects' distance and
-  depth inputs are unpublished.
+- **Project-specific REC weights.** The formula is now verified (Annex 2 note 8). Projects' connection distances and
+  depths, and therefore their confirmed weights, are unpublished.
 - **Loan pricing and WACC.** Not public for any Korean offshore project.
 - **The post-2027 contract market.** No price, indexation or volume rules have been published.
 - **REC spot averages.** Only a secondary source was found, and they are not used in the coverage calculation.
+
+## 9. Verification addendum (2026-11-18)
+Details are in `verification/`. The correction log is `verification/corrections_log.md`.
+
+**REC-weighted contract price: verified.**
+- **Legal version.** The guideline version in force on the 2026 H1 notice date was MCEE notice 2025-3. Its offshore rules
+  are identical to MOTIE 2025-79 and MCEE 2026-233, both archived.
+- **Weights.** 2.5 is the minimum weight for non-coastal offshore wind.
+- **Settlement.** KEA's FAQ confirms that the contract price is the total revenue per MWh: SMP is capped at the fixed price
+  and the REC payment is floored at zero.
+- **Numbers and labels.** No revenue, coverage or break-even number changes. The offshore figures are relabelled as bounds
+  "for w = 2.5 projects only".
+- **Limitations now added.** Delay-related price reductions, weight re-set at facility confirmation, and term extensions
+  for negative SMP are not modelled.
+
+**The three ≈0.75 GW figures are different groups** (`verification/offshore_075gw_reconciliation.md`):
+- the C1 construction-evidenced group of 0.749 GW (Sinan Wui and Nakwol net);
+- the F2a preliminary-financing group of 0.752 GW (Wandogeumil 1–2, Geumodo);
+- Firefly, 0.750 GW, terminal.
+
+**Correction.** Nakwol's 5.7 MW unit operating since Dec 2025 is removed from new capacity.
+- Pipeline: 5.007 → 5.001 GW.
+- F2b: 3.865 → 3.859 GW.
+- Residual: 17.638 → 17.644 GW.
+- Total unverified exposure is unchanged.
+
+**Sinan Wui.** The undated "halted (vessel problems)" report is a pre-construction status from a 2025 article. It is
+superseded by the MCEE construction-start release of 16 Jul 2026.
+
+**None of these findings changes the conditional economic-feasibility judgement in Section 6.**
 
 ## Files
 - **Analysis A:**

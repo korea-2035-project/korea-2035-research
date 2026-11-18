@@ -1,0 +1,5 @@
+check,fixed_price,smp,smp_revenue,rec_revenue,total,per_mwh,official_value,match
+FAQ Q12 example month 1,255000.0,100000.0,1000000.0,1550000.0,2550000.0,255000.0,2550000.0,True
+FAQ Q12 example month 2,255000.0,110000.0,1100000.0,1450000.0,2550000.0,255000.0,2550000.0,True
+2026 H1 fixed-bottom ceiling bid at w=2.5,298547.5,,,,,298547.5,,True
+SMP above fixed price (REC floored at 0; SMP settlement capped at fixed per FAQ Q21),298547.5,320000.0,298547.5,0.0,298547.5,298547.5,298547.5,True

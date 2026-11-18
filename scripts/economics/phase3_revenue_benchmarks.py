@@ -52,11 +52,11 @@ def revenue_cases(B: pd.DataFrame) -> pd.DataFrame:
         ("solar", "SOL-AWARD-2025H1-W1.0", "2025 H1 award average, weight 1.0", sol25, 1.0, 2025, "auction award average (primary; 46 MW only)", "SOL-AW-2025H1", "alternative"),
         ("onshore", "ONS-CEIL-UB", "2025 H2 ceiling, weight 1.2 (UPPER BOUND)", on_c, w_on, 2025, "ceiling-derived upper bound (no award published)", "ONS-CEIL-2025H2; PARAM-W-ONS", "upper bound"),
         ("onshore", "ONS-CEIL-85", "85% of 2025 H2 ceiling, weight 1.2 (INFERRED)", floor * on_c, w_on, 2025, "inferred from scoring rule; not an observed price", "ONS-CEIL-2025H2; PARAM-SCORE-FLOOR", "inferred lower"),
-        ("offshore", "OFF-CEIL-UB", "2026 H1 fixed-bottom ceiling, base weight 2.5 (UPPER BOUND at base weight)", off_c, w_off, 2026, "ceiling-derived upper bound (awards undisclosed)", "OFF-CEIL-2026H1-FIX; PARAM-W-OFF-BASE", "upper bound"),
+        ("offshore", "OFF-CEIL-UB", "2026 H1 fixed-bottom ceiling, base weight 2.5 (UPPER BOUND at base weight)", off_c, w_off, 2026, "ceiling-derived upper bound for w = 2.5 projects only (awards undisclosed; higher-weight sites can exceed it)", "OFF-CEIL-2026H1-FIX; PARAM-W-OFF-BASE", "upper bound"),
         ("offshore", "OFF-CEIL-85", "85% of 2026 H1 ceiling, base weight 2.5 (INFERRED)", floor * off_c, w_off, 2026, "inferred from scoring rule; not an observed price", "OFF-CEIL-2026H1-FIX; PARAM-SCORE-FLOOR", "inferred lower"),
         ("offshore", "OFF-CEIL-UB-W3.0", "2026 H1 ceiling, weight 3.0 (illustrative distance/depth uplift)", off_c, 3.0, 2026, "ceiling-derived upper bound; weight illustrative", "OFF-CEIL-2026H1-FIX", "weight sensitivity"),
         ("offshore", "OFF-CEIL-85-W3.0", "85% of 2026 H1 ceiling, weight 3.0 (INFERRED, illustrative weight)", floor * off_c, 3.0, 2026, "inferred; weight illustrative", "OFF-CEIL-2026H1-FIX", "weight sensitivity"),
-        ("offshore", "OFF-CEIL-H2-UB", "2026 H2 fixed-bottom ceiling, base weight 2.5 (UPPER BOUND)", bval(B, "OFF-CEIL-2026H2-FIX"), w_off, 2026, "ceiling-derived upper bound", "OFF-CEIL-2026H2-FIX", "alternative"),
+        ("offshore", "OFF-CEIL-H2-UB", "2026 H2 fixed-bottom ceiling, base weight 2.5 (UPPER BOUND at base weight)", bval(B, "OFF-CEIL-2026H2-FIX"), w_off, 2026, "ceiling-derived upper bound", "OFF-CEIL-2026H2-FIX", "alternative"),
     ]
     rows = []
     for t, cid, lab, bidv, w, y0, ev, ids, role in R:

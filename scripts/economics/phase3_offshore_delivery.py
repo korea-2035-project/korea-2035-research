@@ -29,6 +29,8 @@ import phase3_lcoe as A  # noqa: E402
 
 OUT = A.OUT
 REG = REPO / "results/phase2/2026-11-2b/phase2b/project_classification.csv"
+UNRES = REPO / "results/phase2/2026-11-2b/phase2b/unresolved_issue_register.csv"
+EVID = REPO / "data/phase2/evidence/manual_evidence.csv"
 P1 = REPO / "results/section3_5_economic_feasibility/phase1_investment"
 VERIFIED_ON = "register snapshot 2026-11-2b (verification dates per evidence id)"
 
@@ -79,6 +81,20 @@ def project_flags() -> pd.DataFrame:
         "delivery_evidence_id": o.delivery_evidence_id, "verification": VERIFIED_ON,
     })
     f["signed_offtake_note"] = f.project_key.map(SIGNED_OFFTAKE).fillna("")
+    # Verification correction (2026-11-18): capacity of partially commissioned assets that Phase 2B verified as operating by
+    # end-2025 belongs to the 2025 baseline, not to 2026-35 additions (Phase 2B unresolved_issue_register 'PART:' rows;
+    # the annual LP's C1 tier already uses the net value, e.g. Nakwol 359.1 of 364.8 MW).
+    op = {}
+    for r in pd.read_csv(UNRES).itertuples(index=False):
+        key, note = str(r[0]), str(r[2])
+        m = re.search(r"([\d.]+) MW verified operating end-2025", note)
+        if key.startswith("PART:") and m:
+            op[key.split(":", 1)[1]] = float(m.group(1))
+    f["operating_by_2025_mw_partial"] = f.project_key.map(op).fillna(0.0)
+    f["new_capacity_mw"] = f.capacity_mw - f.operating_by_2025_mw_partial
+    ev = pd.read_csv(EVID, dtype=str).fillna("")
+    sup = {r.evidence_id: r.notes for r in ev.itertuples() if "superseded" in r.notes}
+    f["adverse_signal_note"] = [next((f"{e}: {n}" for e, n in sup.items() if e in str(ds)), "") for ds in f.development_status]
     f["financing_class"] = np.select(
         [f.flag_financing_commitment_or_close, f.flag_terminal & (f.flag_auction_award | f.developer_withdrawal.fillna("").str.contains("withdrawn")),
          f.flag_financing_preparation_only],
@@ -107,6 +123,13 @@ def reconciliation(F: pd.DataFrame, req: dict) -> pd.DataFrame:
         ("duplicate / umbrella / unresolved rows", int(pd.read_csv(REG).query("technology == 'offshore_wind' and role in ['duplicate','umbrella','unresolved_member']").shape[0]),
          0.0, "excluded upstream by pipeline() (asset_phase rows only)"),
         ("duplicate project_key among asset rows", int(F.project_key.duplicated().sum()), 0.0, "must be 0"),
+        ("verification: units of new-pipeline projects verified operating by end-2025 (2025 baseline)",
+         int((new.operating_by_2025_mw_partial > 0).sum()), new.operating_by_2025_mw_partial.sum() / 1e3,
+         "Nakwol unit 1, 5.7 MW, commercial operation 2025-12-02 (M-AUD-NW-1); Phase 2B PART register; C1 tier uses 359.1 MW"),
+        ("verification: milestone-supported new pipeline NET of capacity operating by end-2025", len(con) + len(auc),
+         (con.new_capacity_mw.sum() + auc.new_capacity_mw.sum()) / 1e3, "used for financing split, exposure and award pace"),
+        ("verification: construction documented, NET of capacity operating by end-2025", len(con), con.new_capacity_mw.sum() / 1e3,
+         "= tier C1 offshore (749.1 MW) used in Section 3.3/3.4"),
     ]
     return pd.DataFrame(rows, columns=["item", "projects", "capacity_gw", "note"])
 
@@ -119,15 +142,15 @@ def financing_split(F: pd.DataFrame, req: dict) -> pd.DataFrame:
     rows = []
     for lab, s in sets.items():
         for cls, g in s.groupby("financing_class"):
-            rows.append({"set": lab, "financing_class": cls, "projects": len(g), "capacity_gw": g.capacity_mw.sum() / 1e3,
-                         "share_of_22645_gw_requirement_pct": g.capacity_mw.sum() / 1e3 / req["accelerated_gw"] * 100})
-        ident = s.capacity_mw.sum() / 1e3
+            rows.append({"set": lab, "financing_class": cls, "projects": len(g), "capacity_gw": g.new_capacity_mw.sum() / 1e3,
+                         "share_of_22645_gw_requirement_pct": g.new_capacity_mw.sum() / 1e3 / req["accelerated_gw"] * 100})
+        ident = s.new_capacity_mw.sum() / 1e3
         gap = req["accelerated_gw"] - ident
         if gap >= 0:
             rows.append({"set": lab, "financing_class": "residual: required capacity not matched to identified projects in this set",
                          "projects": np.nan, "capacity_gw": gap, "share_of_22645_gw_requirement_pct": gap / req["accelerated_gw"] * 100})
         else:
-            nm = s[~s.highest_milestone.str[0].isin(["3", "5"])].capacity_mw.sum() / 1e3
+            nm = s[~s.highest_milestone.str[0].isin(["3", "5"])].new_capacity_mw.sum() / 1e3
             rows.append({"set": lab, "financing_class": f"no residual: identified capacity exceeds the requirement by {-gap:.2f} GW, "
                                                         f"but {nm:.2f} GW of it has no construction or award evidence",
                          "projects": np.nan, "capacity_gw": 0.0, "share_of_22645_gw_requirement_pct": 0.0})
@@ -141,12 +164,12 @@ def exposure(F: pd.DataFrame, req: dict) -> pd.DataFrame:
     """Indicative capital exposure (NOT a financing deficit) using the Phase One offshore costs."""
     costs = {"IRENA 2025 global (2,931 USD/kW)": 2931.0, "Korean project median (4,550 USD/kW)": 4550.225902782783}
     new = F[F.in_new_capacity_scope]
-    f1 = new.loc[new.flag_financing_commitment_or_close, "capacity_mw"].sum() / 1e3
+    f1 = new.loc[new.flag_financing_commitment_or_close, "new_capacity_mw"].sum() / 1e3
     ms = new[new.highest_milestone.str[0].isin(["3", "5"])]
-    ms_unverified = ms.loc[~ms.flag_financing_commitment_or_close, "capacity_mw"].sum() / 1e3
+    ms_unverified = ms.loc[~ms.flag_financing_commitment_or_close, "new_capacity_mw"].sum() / 1e3
     pieces = [("F1 documented financing commitment", f1, "capital with documented financing (Sinan Wui disclosed KRW 3.4 tn, above this benchmark-based figure)"),
               ("milestone-supported, financing status unverified", ms_unverified, "indicative exposure: award or construction documented, financing not documented (includes Nakwol, under construction)"),
-              ("required but not yet milestone-supported", req["accelerated_gw"] - ms.capacity_mw.sum() / 1e3, "indicative exposure: no construction or award evidence yet"),
+              ("required but not yet milestone-supported", req["accelerated_gw"] - ms.new_capacity_mw.sum() / 1e3, "indicative exposure: no construction or award evidence yet"),
               ("total financing status unverified (22.645 GW - F1)", req["accelerated_gw"] - f1, "INDICATIVE EXPOSURE, NOT A CONFIRMED FINANCING DEFICIT")]
     rows = []
     for lab, gw, note in pieces:
@@ -163,7 +186,7 @@ def timing(F: pd.DataFrame, req: dict) -> pd.DataFrame:
     by = aw.groupby("award_year").agg(projects=("project_key", "count"), awarded_gw_in_register=("capacity_mw", lambda s: s.sum() / 1e3)).reset_index()
     by["basis"] = ("register award dates on asset rows (incl. terminal); official 2024 total 1.886 GW includes Firefly 0.75 GW "
                    "(terminal; award not held in its register row)")
-    ms = F[F.in_new_capacity_scope & F.highest_milestone.str[0].isin(["3", "5"])].capacity_mw.sum() / 1e3
+    ms = F[F.in_new_capacity_scope & F.highest_milestone.str[0].isin(["3", "5"])].new_capacity_mw.sum() / 1e3
     remaining = req["accelerated_gw"] - ms
     lead = {"Jeonnam 1 (award 2022 -> COD 2025-05)": 3, "Yeonggwang Nakwol (award 2023-12 -> unit 1 COD 2025-12)": 2,
             "Sinan Wui (award 2023-12 -> target COD 2029-01)": 5}

@@ -1,0 +1,56 @@
+claim_id,location,quoted_value,computed_value,tolerance,numeric_match,present_in_tex,output_file,primary_source,evidence_status
+I-plan,"3.5,T3,D",88.3,88.2943,0.05,True,True,phase1_investment/incremental_investment.csv,"IRENA (2026) RPGC 2025, Fig. S1",modelled
+I-accel,"3.5,T3,D",115.0,114.9517,0.05,True,True,phase1_investment/incremental_investment.csv,"IRENA (2026) RPGC 2025, Fig. S1",modelled
+I-add,"3.5,D",26.7,26.6573,0.05,True,True,phase1_investment/incremental_investment.csv,"IRENA (2026) RPGC 2025, Fig. S1",modelled
+I-add-KO,3.5,35.2,35.1604,0.05,True,True,phase1_investment/incremental_investment.csv,Korean offshore project costs (n=5),modelled
+I-KO-plan,T3,116.5,116.4581,0.05,True,True,phase1_investment/incremental_investment.csv,Korean offshore project costs (n=5),modelled
+I-KO-accel,"T3,D",151.6,151.6184,0.05,True,True,phase1_investment/incremental_investment.csv,Korean offshore project costs (n=5),modelled
+D1-solar-add,D,7.66,7.659,0.005,True,True,phase1_investment/incremental_investment.csv,"IRENA (2026) RPGC 2025, Fig. S1",modelled
+D1-off-add,D,15.39,15.3916,0.005,True,True,phase1_investment/incremental_investment.csv,"IRENA (2026) RPGC 2025, Fig. S1",modelled
+D1-off-acc-GW,D,22.64,22.6446,0.005,True,True,phase1_investment/scenario_capacity_comparison.csv,annual LP,modelled
+ann-plan-8,D,7.84,7.843,0.005,True,True,phase2_financing_delivery/financing_sensitivity.csv,CRF method,illustrative rate
+ann-acc-8,D,10.21,10.2109,0.005,True,True,phase2_financing_delivery/financing_sensitivity.csv,CRF method,illustrative rate
+ann-diff-KO-11,D,4.04,4.0443,0.005,True,True,phase2_financing_delivery/financing_sensitivity.csv,CRF method,illustrative rate
+LCOE-off-KO-8,D,196.0,196.0146,0.05,True,True,lcoe_results.csv,"Moon, Baik and Park (2025) Tables 2-3; Korean projects",modelled
+LCOE-off-KO-8-KRW,D,"278,819",278819.118,0.5,True,True,lcoe_results.csv,"OECD FX 1,422.44",modelled
+LCOE-sol-G-8,D,68.3,68.3137,0.05,True,True,lcoe_results.csv,"IRENA (2026) RPGC 2025, Fig. S1",modelled
+LCOE-on-K-11,D,159.9,159.9316,0.05,True,True,lcoe_results.csv,"Moon, Baik and Park (2025) Tables 2-3",modelled
+LCOE-off-L-11,D,272.7,272.749,0.05,True,True,lcoe_results.csv,"Moon, Baik and Park (2025) Tables 2-3",modelled
+REV-sol-award,"T4,D","146,920",146920.0,0,True,True,data/economics/phase3/revenue_benchmarks.csv,KEA (2026c) p.1,observed award average
+REV-on-ceilingK,"T4,D","179,345",179345.2,0.5,True,True,contract_revenue_cases.csv,KEA (2025c) p.16; MCEE Annex 2,conditional: ceiling-implied
+REV-off-ceilingK,"T4,D","298,548",298547.5,0.5,True,True,contract_revenue_cases.csv,"KEA (2026a) p.17, p.26; MCEE Annex 2",conditional: ceiling-implied at w=2.5
+REV-off-ceiling,D,"171,229",171229.0,0,True,True,data/economics/phase3/revenue_benchmarks.csv,KEA (2026a) p.17,primary
+REV-base-SMP,D,"86,350",86350.0,0,True,True,data/economics/phase3/revenue_benchmarks.csv,KEA (2026a) p.17,primary
+COV-sol-G,"T4,D",1.28,1.2791,0.005,True,True,revenue_coverage.csv,derived,screening ratio (award-based)
+COV-sol-K,"T4,D",0.92,0.9229,0.005,True,True,revenue_coverage.csv,derived,screening ratio (award-based)
+COV-on-G,"T4,D",1.41,1.4092,0.005,True,True,revenue_coverage.csv,derived,screening ratio (ceiling-based)
+COV-on-K,"T4,D",0.79,0.7902,0.005,True,True,revenue_coverage.csv,derived,screening ratio (ceiling-based)
+COV-off-G,"T4,D",1.11,1.109,0.005,True,True,revenue_coverage.csv,derived,"screening ratio (ceiling-based, w=2.5)"
+COV-off-Kmed,"3.5,T4,D",0.80,0.7993,0.005,True,True,revenue_coverage.csv,derived,"screening ratio (ceiling-based, w=2.5)"
+COV-off-KL,"3.5,T4,D",0.71,0.7114,0.005,True,True,revenue_coverage.csv,derived,"screening ratio (ceiling-based, w=2.5)"
+COV-off-W3,D,0.90,0.9045,0.005,True,True,revenue_coverage.csv,derived,sensitivity (illustrative weight)
+COV-off-85,D,0.64,0.6402,0.005,True,True,revenue_coverage.csv,derived,sensitivity (inferred bid)
+COV-off-infl3,D,0.72,0.7219,0.005,True,True,revenue_coverage_sensitivity.csv,derived,sensitivity
+COV-off-zero,D,0.74,0.74,0.005,True,True,revenue_coverage_sensitivity.csv,derived,sensitivity
+COV-off-CFhi,D,1.12,1.1191,0.005,True,True,revenue_coverage_sensitivity.csv,derived,sensitivity
+BE-sol-K,"T4,D",6.8,6.8376,0.05,True,True,breakeven_rate.csv,derived,screening
+BE-on-K,"T4,D",4.8,4.7846,0.05,True,True,breakeven_rate.csv,derived,screening
+BE-off-Kmed,"3.5,T4,D",4.5,4.504,0.05,True,True,breakeven_rate.csv,derived,screening
+BE-off-KL,"T4,D",3.0,3.0103,0.05,True,True,breakeven_rate.csv,derived,screening
+BE-off-G,D,10.0,10.0023,0.05,True,True,breakeven_rate.csv,derived,screening
+BE-off-W3,D,6.4,6.3509,0.05,True,True,breakeven_rate.csv,derived,sensitivity
+OFF-req,"3.5,T3",22.6,22.6446,0.05,True,True,phase1_investment/scenario_capacity_comparison.csv,annual LP,modelled
+OFF-construct-net,D,749.1,749.1,0.05,True,True,offshore_reconciliation.csv,Audited project register (Phase 2B) + evidence ledger (MCEE 2026),primary (construction)
+OFF-milestone-net,D,"5,001.1",5001.1,0.05,True,True,offshore_reconciliation.csv,Audited project register (Phase 2B) + evidence ledger,primary/secondary milestones
+OFF-F1,D,390.0,390.0,0.05,True,True,offshore_financing_split.csv,MCEE (2026),primary (financing arranged)
+OFF-milestone-3.5,3.5,5.0,5.0011,0.05,True,True,offshore_reconciliation.csv,Audited project register (Phase 2B) + evidence ledger,rounded (approximately 5.0 GW)
+OFF-F1-3.5,3.5,0.39,0.39,0.005,True,True,offshore_financing_split.csv,MCEE (2026),primary (financing arranged)
+ann-T3,T3,7.8,7.843,0.05,True,True,phase2_financing_delivery/financing_sensitivity.csv,CRF method,illustrative rate
+ann-T3-acc,T3,10.2,10.2109,0.05,True,True,phase2_financing_delivery/financing_sensitivity.csv,CRF method,illustrative rate
+I-add-KO-D,D,35.16,35.1604,0.005,True,True,phase1_investment/incremental_investment.csv,Korean offshore project costs (n=5),modelled
+OFF-F2a,D,752.0,752.0,0.05,True,True,offshore_financing_split.csv,Audited project register (Phase 2B) + evidence ledger (secondary press),preliminary only
+OFF-F2b,D,"3,859.1",3859.1,0.05,True,True,offshore_financing_split.csv,Audited project register (Phase 2B) + evidence ledger,no public financing evidence
+OFF-residual,D,"17,643.5",17643.5312,0.05,True,True,offshore_financing_split.csv,derived,requires future awards
+PACE-2,D,2.5,2.5205,0.05,True,True,offshore_award_pace.csv,register lead times,indicative
+PACE-3,D,2.9,2.9406,0.05,True,True,offshore_award_pace.csv,register lead times,indicative
+PACE-5,D,4.4,4.4109,0.05,True,True,offshore_award_pace.csv,register lead times,indicative

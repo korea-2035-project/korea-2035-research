@@ -1,0 +1,16 @@
+item,mw,composition,essay_figure,status
+"Accelerated offshore additions required, 2026-2035",22644.631152986905,annual LP accelerated pathway (Appendix C),22.6 GW,PASS
+Construction confirmed,749.1,Sinan Wui 390 + Nakwol 359.1 (364.8 MW less 5.7 MW operating by 2025),,
+Construction start announced (not yet confirmed),76.0,Gochang 76 (EPC signed; start announced 12 Nov 2026),,
+Auction award only (no construction evidence),4176.0,15 projects,,
+Projects with documented construction or auction milestones,5001.1,sum of the three rows above; each project once,5.0 GW,PASS
+  F1 financing commitment documented,390.0,"Sinan Wui: PF loan agreement signed 9 Apr 2026 (KDB, KB Kookmin)",0.39 GW,PASS
+  F2a preparatory financing only,1360.0,"Wandogeumil 1-2, Geumodo, Anma 1-2, Gochang",,
+  F2b financing not publicly verified,3251.1,11 projects; NOT evidence of absent financing,,
+  check: F1 + F2a + F2b = milestones,5001.1,every milestone project in exactly one class,,
+Register snapshot (10 Nov 2026): F2a,752.0,before the 19 Nov 2026 overlay,,
+Register snapshot (10 Nov 2026): F2b,3859.1,before the 19 Nov 2026 overlay,,
+Failed / withdrawn award (excluded),750.0,Firefly (Bandibuli) 750 MW,,
+Requirement not matched to any milestone project,17643.531152986907,requirement minus milestones,,
+Milestones as share of requirement (%),22.085146656673796,,,
+Documented financing commitment as share of requirement (%),1.7222625414614345,"evidence coverage, not a financing deficit",,

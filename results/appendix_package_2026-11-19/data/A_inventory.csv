@@ -1,0 +1,33 @@
+category,path,role,authority,last_commit,sha256_prefix
+Essay,/Users/mac/Downloads/South_Korea_Essay_Acronyms_Table4.pdf,"Latest essay PDF (19 Nov 2026), the document audited in Part F",AUTHORITATIVE (audit target),outside repo,108ddd884b10aafd
+Essay,/Users/mac/Downloads/South_Korea_2035_Consolidated_Overleaf/main.tex,Overleaf source of an earlier essay version (SHA prefix a2803418); not modified,CONTEXT (not modified),outside repo,a2803418c52d7b09
+Model code,src/korea2035/integrated/optimise.py,"Annual LP (HiGHS), revision 94bffbe",AUTHORITATIVE,94bffbe,adaf890c50fb8b48
+Model code,src/korea2035/integrated/data.py,"LP inputs: K0, CF, h, construction limits, eligible projects",AUTHORITATIVE,94bffbe,3fd3084eee5eb570
+Model code,src/korea2035/integrated/analysis.py,"Scenario definitions (DEPLOY, make)",AUTHORITATIVE,94bffbe,de3010770d59f622
+Model code,scripts/run_integrated_assessment.py,LP runner,AUTHORITATIVE,94bffbe,7d025203470d566b
+Model code,scripts/economics/phase1_investment.py,lambda* refinement (1.3019144) and investment,AUTHORITATIVE,c28ddf2,029bbf4bf022af57
+Model code,scripts/economics/phase3_lcoe.py; phase3_revenue_benchmarks.py; phase3_offshore_delivery.py,Corrected LCOE / LREV / IRR / offshore register (c9f04a9),AUTHORITATIVE,c9f04a9,c09b655cacf681fb
+Model code,scripts/phase5_uncertainty.py,Section 3.6 uncertainty scenarios,AUTHORITATIVE,2f20766,48457a047b36a32a
+Model code,audit/economic_feasibility_2026-11/scripts/,Independent economic audit (d8b816b); used here for recomputation,INDEPENDENT CHECK,d8b816b,
+Model code,"src/korea2035/phase3a, phase3b; pypsa_korea/; scripts/stage1_pypsa_audit.py",Earlier diagnostics and the PyPSA-Korea adaptation (network validation failed),NOT USED for essay results,untracked,
+Data (raw),data/raw/kpx/*.csv,"KPX EPSIS generation by source and by energy, 2000-2025 (git-ignored; re-downloadable)",AUTHORITATIVE,untracked,
+Data (raw),data/raw/irena/ (IRENA statistics extract 2026 H1),Installed capacity,AUTHORITATIVE,7c9a87c,
+Data (raw),data/raw/ember/,Ember yearly electricity data,AUTHORITATIVE (Sec. 3.2),8c2ad96,
+Data (processed),data/processed/korea_historical_baseline_2000_2025.csv; korea_capacity_2000_2025.csv; cross_source_discrepancies.csv,Phase 1 processed baseline,AUTHORITATIVE,7c9a87c,6011cd0c0b222e07
+Data (evidence),data/phase2/evidence/manual_evidence.csv; data/processed/phase2/2026-11-2b/policy_references.csv,11th Basic Plan capacity outlook (M-BP-*),AUTHORITATIVE,677a8cf,b6dd2a4818b7c5b1
+Data (evidence),data/phase3b/evidence/evidence_phase3b.csv,2035 total generation 691.5 TWh (KEEI p.8),AUTHORITATIVE,b2bbfb6,84c9a6e28aafea7d
+Project register,"data/processed/phase2/2026-11-2b/ (projects, evidence_ledger, milestones, scenario_project_assignments, project_costs)",Register snapshot 10 Nov 2026 (Phase 2B),AUTHORITATIVE,677a8cf,
+Project register,results/phase2/2026-11-2b/phase2b/project_classification.csv,Delivery and verification classes,AUTHORITATIVE,677a8cf,71beec58a1bd665e
+Project register,data/economics/phase3/offshore_status_update_2026-11-19.csv,19 Nov 2026 offshore status overlay (12 projects),AUTHORITATIVE (latest),c9f04a9,b3f0d00e41fb273d
+Project register,data/processed/phase2/2026-11/ and 2026-11-audit/; results/phase2/2026-11*/ (non-2b),Earlier register versions,SUPERSEDED by 2026-11-2b,untracked,
+Model outputs,results/section3_3_capacity_feasibility/scenario_comparison.csv; figure_data.csv,Four Section 3.4 scenarios (Figure 2),AUTHORITATIVE,2ce04c1,8604f6ee6eb26ff7
+Model outputs,results/section3_4_model_documentation/,"Formulation, parameter register, construction limits, fresh-clone check",AUTHORITATIVE,8db2f9f,
+Model outputs,results/section3_5_economic_feasibility/phase1_investment/,"Investment (Table 3, D.1, D.5)",AUTHORITATIVE,c28ddf2,
+Model outputs,results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/ (top level + correction_2026-11/),Corrected LCOE / LREV / IRR / offshore evidence (c9f04a9),AUTHORITATIVE,c9f04a9,
+Model outputs,results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/archive/pre_correction_d8b816b/,Pre-correction outputs (US-CPI LBNL conversion),SUPERSEDED - do not use,c9f04a9,
+Model outputs,results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/essay_integration/; report.md; section3_5_proposed.md; table3_proposed.md,Pre-correction essay drafts,SUPERSEDED figures (banners added),5cef4cf,
+Model outputs,results/phase3_integrated_assessment/ (capex_bn_usd2024 columns),LP-internal indicative capital at IRENA 2024 costs (USD 88.63bn),NOT USED in essay (2024 USD),94bffbe,
+Model outputs,results/phase5_integrated_uncertainty/,"Section 3.6 scenarios (26.1-34.5 %, delays, costs)",AUTHORITATIVE,2f20766,
+Model outputs,results/section3_1_historical_trend/growth_calculations.csv,Section 3.2 Ember calculations,AUTHORITATIVE,4e6c05a,d2ec258d7965696c
+Model outputs,results/section3_5_pypsa_korea_integration/,PyPSA-Korea adaptation; did not pass network validation,NOT USED for claims,50cf595,
+Audit,audit/economic_feasibility_2026-11/,Independent economic audit (d8b816b),INDEPENDENT CHECK (not modified),d8b816b,

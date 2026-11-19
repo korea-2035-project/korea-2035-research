@@ -1,0 +1,9 @@
+quantity,value,derivation
+"Generation in 2035 that does not depend on new construction, C0 (TWh)",60.44134270392516,h + 8.76*sum_t CF_t*K0_t = 15.754941 + 8.76*(0.150208*30.346364 + 0.212784*2.20463 + 0.30*0.246)
+"Generation from one 'unit' of plan-rate construction, S (TWh per multiplier unit)",112.91729946219705,"8.76*[CF_solar*36.6 + CF_onshore*12.24 + CF_offshore*15.96] GW (weighted additions, 2035 additions weighted 0.5)"
+Government-plan generation R(1) = C0 + S (TWh),173.3586421661222,closed form
+Required generation 0.30 x 691.5 (TWh),207.45,Equation (3)
+Closed-form multiplier m* = (207.45 - C0)/S,1.3019143921812533,valid because every cap binds and nothing else does
+"LP bisection multiplier (Phase One record, tolerance 1e-7)",1.301914401283264,phase1_investment/model_runs_record.csv
+LP bisection multiplier re-run here,1.301914401283264,"bisection on s*(m) <= 1e-9, tol 1e-7"
+Earlier committed (coarser) multiplier,1.30371,bisection tolerance 0.005 in optimise.required_multiplier

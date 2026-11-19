@@ -1,0 +1,23 @@
+# Optional reproducible Conda environment for Phase 1 (lightweight; NO PyPSA/Snakemake/GIS stack).
+# Tested on Intel macOS 12.5 (x86_64).
+#   conda env create -f environment.yml && conda activate korea2035 && pip install -e ".[dev]"
+name: korea2035
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - "pandas>=2.2,<3"
+      - "numpy>=1.26,<3"
+      - "requests>=2.31,<3"
+      - "PyYAML>=6.0,<7"
+      - "matplotlib>=3.8,<4"
+      - "openpyxl>=3.1,<4"
+      - "pypdf>=4,<8"
+      - "statsmodels>=0.14,<0.16"
+      - "pytest>=8,<9"
+      - "nbformat>=5.9"
+      - "nbconvert>=7.16"
+      - "ipykernel>=6.29"
+      - "jupyter>=1.0"

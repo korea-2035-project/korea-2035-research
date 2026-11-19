@@ -1,0 +1,4 @@
+technology,years_used,median_gw_per_yr,mean_gw_per_yr,max_5yr_mean_gw_per_yr,peak_gw_per_yr,min_gw_per_yr,model_use
+solar,2018-2025 (8 annual net additions),3.1477235,3.089086375,3.1665774000000004,3.908225999999999,2.0677700000000003,B-e1 'historical' scenario uses the median (sustained rate); B-e3 uses the peak
+onshore,2018-2025 (8 annual net additions),0.16061649999999983,0.13833987499999997,0.15781520000000002,0.22984500000000008,-0.003589999999999982,B-e1 'historical' scenario uses the median (sustained rate); B-e3 uses the peak
+offshore,2018-2025 (8 annual net additions),0.0049999999999999906,0.0250625,0.0346,0.1,0.0,B-e1 'historical' scenario uses the median (sustained rate); B-e3 uses the peak

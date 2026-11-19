@@ -1,0 +1,15 @@
+check,result
+LP plan generation 173.36,PASS
+LP accelerated reaches 207.45,PASS
+lambda* rerun = record,PASS
+lambda* closed form,PASS
+independent generation recompute,PASS
+rates match model input,PASS
+"offshore requirement 22,644.6",PASS
+"milestones 5,001.1",PASS
+F1 390,PASS
+investment = Phase One,PASS
+economics = corrected model,PASS
+no 'unfinanced' wording,PASS
+all essay figures located,PASS
+tracked research files unchanged,PASS

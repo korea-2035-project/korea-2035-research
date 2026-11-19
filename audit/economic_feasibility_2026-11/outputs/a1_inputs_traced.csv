@@ -1,0 +1,23 @@
+item,technology,value,unit,source,status
+IRENA total installed cost 2025,onshore,976.0,USD/kW (2025),"IRENA (2026) exec. summary Fig. S1, p.6",verified in text
+IRENA total installed cost 2025,solar,667.0,USD/kW (2025),"IRENA (2026) exec. summary Fig. S1, p.6",verified in text
+IRENA total installed cost 2025,offshore,2931.0,USD/kW (2025),"IRENA (2026) exec. summary Fig. S1, p.6",verified in text
+LBNL OCC (overnight),solar,1001.0,"USD/kW (2023, from KRW at 1,218.36)",Moon et al. (2025) sec. 3.4.3,verified in text
+LBNL FOM,solar,29.0,USD/kW-yr (2023),Moon et al. (2025) Table 3 (PV 1 MW column),verified in text
+LBNL construction finance factor,solar,1.027,multiplier,Moon et al. (2025) Table 2,verified in text
+LBNL OCC (overnight),onshore,2053.0,"USD/kW (2023, from KRW at 1,218.36)",Moon et al. (2025) sec. 3.4.3,verified in text
+LBNL FOM,onshore,46.0,USD/kW-yr (2023),Moon et al. (2025) Table 3 (PV 1 MW column),verified in text
+LBNL construction finance factor,onshore,1.045,multiplier,Moon et al. (2025) Table 2,verified in text
+LBNL OCC (overnight),offshore,4985.0,"USD/kW (2023, from KRW at 1,218.36)",Moon et al. (2025) sec. 3.4.3,verified in text
+LBNL FOM,offshore,105.0,USD/kW-yr (2023),Moon et al. (2025) Table 3 (PV 1 MW column),verified in text
+LBNL construction finance factor,offshore,1.073,multiplier,Moon et al. (2025) Table 2,verified in text
+capacity factor central,solar,0.15020835104172275,fraction,Section 3.4 parameter register B1.1,model input (LP)
+capacity factor central,onshore,0.212784071095257,fraction,Section 3.4 parameter register B1.1,model input (LP)
+capacity factor central,offshore,0.3,fraction,Section 3.4 parameter register B1.1,model input (LP)
+capacity factor low,solar,0.14106043816462288,fraction,Section 3.4 parameter register B1.2,model input (LP)
+capacity factor low,onshore,0.17424149384301638,fraction,Section 3.4 parameter register B1.2,model input (LP)
+capacity factor low,offshore,0.233,fraction,Section 3.4 parameter register B1.2,model input (LP)
+capacity factor high,solar,0.1602560807643329,fraction,Section 3.4 parameter register B1.3,model input (LP)
+capacity factor high,onshore,0.2290835297006851,fraction,Section 3.4 parameter register B1.3,model input (LP)
+capacity factor high,offshore,0.42,fraction,Section 3.4 parameter register B1.3,model input (LP)
+Korean offshore median CAPEX,offshore,4550.225902782783,USD/kW (2025),"5 Korean projects (KRW amounts, Korean CPI, 2025 FX)",recomputed

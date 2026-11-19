@@ -1,0 +1,9 @@
+metric,original_mw,recomputed_mw,difference,assessment
+construction documented (net),749.1,749.1,0.0,reproduced
+award only,4252.0,4252.0,0.0,reproduced
+milestone total,5001.1,5001.1,0.0,reproduced
+financing F1,390.0,390.0,0.0,reproduced
+financing F2a,752.0,752.0,0.0,reproduced
+financing F2b,3859.1,3859.1,0.0,reproduced
+no milestone (residual),17643.5,17643.5,0.0,reproduced
+milestone total on awarded-MW basis (ledger),5001.1,5025.3,24.199999999999818,basis difference (tracker vs awarded MW)

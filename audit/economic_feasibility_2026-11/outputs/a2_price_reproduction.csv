@@ -1,0 +1,9 @@
+case,original,recalculated,evidence_type,difference
+FAQ example,255000.0,255000.0,formula check (official),0.0
+"Onshore ceiling-implied, w=1.2",179345.2,179345.2,ceiling-implied price,0.0
+"Offshore ceiling-implied, w=2.5",298547.5,298547.5,ceiling-implied price,0.0
+"Offshore ceiling-implied, w=3.70 (30 km / 30 m)",,400402.3,ceiling-implied price (illustrative weight),
+"Offshore 2026 H2 ceiling-implied, w=2.5",,292817.5,ceiling-implied price,
+"Solar contract at average bid, w=1.0, no preference (original)",146920.0,146920.0,observed award -> contract price (lower bound),0.0
+"Solar contract at average bid, w=1.0, +16,000 preference",,162920.0,observed award + max preference (upper bound),
+"Solar contract at average bid, w=0.8 (>3 MW)",,134806.0,"observed award, utility weight",

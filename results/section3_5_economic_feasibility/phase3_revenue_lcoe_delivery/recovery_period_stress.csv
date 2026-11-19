@@ -1,43 +1,43 @@
 technology,cost_set,recovery_period_years,asset_life_years,rate_label,required_revenue_usd_per_mwh,required_revenue_krw_per_mwh,note
-Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,5% real,56.2614723227077,80028.61555651878,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,8% real,68.31367455413083,97172.16013806876,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,11% real,81.5931813688322,116061.47287340177,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,5% real,63.9619623294368,90982.10697619872,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,8% real,74.9160146765176,106563.59832150594,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,11% real,86.94156871793075,123669.23742946016,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,LBNL Korea OCC + LBNL Korea FOM,30,30,5% real,75.57389346323855,107499.3919709023,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,LBNL Korea OCC + LBNL Korea FOM,30,30,8% real,94.68469619708885,134683.378130939,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,LBNL Korea OCC + LBNL Korea FOM,30,30,11% real,115.74159768824579,164635.57462841924,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,LBNL Korea OCC + LBNL Korea FOM,20,30,5% real,87.78432128769835,124868.00309681328,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,LBNL Korea OCC + LBNL Korea FOM,20,30,8% real,105.15382185876638,149575.08995791725,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Solar PV,LBNL Korea OCC + LBNL Korea FOM,20,30,11% real,124.22236938541752,176698.97058582702,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,5% real,60.136151265621066,85540.11709968404,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,8% real,72.58546348552548,103248.52714404196,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,11% real,86.3025189487613,122760.22694347432,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,5% real,68.09036598084366,96854.51690506612,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,8% real,79.4053451957156,112949.40536484626,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,11% real,91.82713119002574,130618.6609819405,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,5% real,101.77659269454034,144771.1812923237,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,8% real,129.44529344437922,184128.27103495222,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,11% real,159.93156417782612,227493.18737209996,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,5% real,119.45490156557841,169917.52968887438,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,8% real,144.60253770457646,205688.55418641167,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Onshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,11% real,172.21006118732726,244958.62288628277,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,5% real,114.76679567438032,163248.97643980634,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,8% real,141.284090589831,200968.2595082467,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,11% real,170.501705078498,242528.58739977903,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,5% real,131.7094390669319,187348.88422032938,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,8% real,155.81058100176378,221631.33263036286,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,11% real,182.2692444820718,259267.21595135887,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,5% real,172.59213075806605,245502.0942447484,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,8% real,220.2443178915675,313284.5110051981,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,11% real,272.749041229589,387969.37340656796,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,5% real,203.03844951162912,288810.1812543502,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,8% real,246.34875432482917,350416.5273103224,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,11% real,293.8955794246755,418049.0728118531,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,30,30,5% real,154.8478339906575,220261.8819699166,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,30,30,8% real,196.01456281904845,278819.1180164581,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,30,30,11% real,241.37339811889638,343339.37748428364,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,20,30,5% real,181.1504115499887,257675.74230345874,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,20,30,8% real,218.56618784426246,310897.4703028272,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
-Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,20,30,11% real,259.6418944021303,369325.23255506426,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,5% real,52.70071324937936,74963.64645414132,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,8% real,64.7529154808025,92107.19103569131,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,11% real,78.03242229550386,110996.50377102429,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,5% real,60.40120325610847,85917.13787382125,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,8% real,71.35525560318928,101498.62921912849,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,11% real,83.38080964460242,118604.26832708271,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,LBNL Korea OCC + LBNL Korea FOM,30,30,5% real,64.01781990084747,91061.56106660546,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,LBNL Korea OCC + LBNL Korea FOM,30,30,8% real,80.20637221053319,114088.8188990589,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,LBNL Korea OCC + LBNL Korea FOM,30,30,11% real,98.04344352652261,139460.9974800553,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,LBNL Korea OCC + LBNL Korea FOM,20,30,5% real,74.36113997550791,105774.32188959108,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,LBNL Korea OCC + LBNL Korea FOM,20,30,8% real,89.0746542377735,126703.42537316553,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Solar PV,LBNL Korea OCC + LBNL Korea FOM,20,30,11% real,105.22741262285925,149679.76846569462,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,5% real,56.14904887991358,79868.699860902,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,8% real,68.59836109981799,97577.10990525992,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,11% real,82.31541656305382,117088.80970469228,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,5% real,64.10326359513618,91183.09966628409,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,8% real,75.41824281000811,107277.9881260642,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,11% real,87.84002880431825,124947.24374315845,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,5% real,86.21384029142733,122634.08680026687,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,8% real,109.65169455991541,155973.04774966766,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,11% real,135.4762815942149,192706.99484261763,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,5% real,101.18894269247242,143935.28393386974,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,8% real,122.49123065864056,174236.52817327183,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Onshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,11% real,145.8772623322219,207501.77454760525,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,5% real,108.31164008467252,154066.89954563777,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,8% real,134.8289350001232,191786.18261407813,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,30,30,11% real,164.0465494887902,233346.51050561047,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,5% real,125.25428347722409,178166.80732616078,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,8% real,149.35542541205598,212449.2557361943,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,IRENA 2025 global CAPEX + LBNL Korea FOM,20,30,11% real,175.814088892364,250085.1390571903,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,5% real,146.2009092934711,207962.1432007625,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,8% real,186.56655666186924,265379.888268051,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,LBNL Korea OCC + LBNL Korea FOM,30,30,11% real,231.04273446038766,328644.61966443167,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,5% real,171.9916534418787,244647.95079091328,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,8% real,208.6793397092395,296834.01380590064,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,LBNL Korea OCC + LBNL Korea FOM,20,30,11% real,248.9557360494608,354124.8045663232,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,30,30,5% real,148.3926784009497,211079.80507574804,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,30,30,8% real,189.55940722934068,269637.0411222896,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,30,30,11% real,234.91824252918857,334157.3005901151,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,20,30,5% real,174.6952559602809,248493.66540929017,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,20,30,8% real,212.11103225455471,301715.3934086587,financing-tenor stress (capital recovered within N_rec); asset life is unchanged
+Offshore wind,Korean offshore project median CAPEX + LBNL Korea FOM,20,30,11% real,253.18673881242245,360143.15566089563,financing-tenor stress (capital recovered within N_rec); asset life is unchanged

@@ -96,8 +96,18 @@ def converted_benchmarks(B: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def coverage(I, RC: pd.DataFrame, infl=0.02, merchant="central", lag_override=None, cf_case="central") -> pd.DataFrame:
-    merch = {"central": A.merchant_real_smp(), "2025 level": None, "zero": 0.0}
+def merchant_excl_2022_23() -> float:
+    """Sensitivity (correction 2026-11): 2018-2025 mainland SMP mean in real 2025 KRW, excluding the 2022-23 price spike."""
+    a, k = A.P2.smp_annual(), A.kr_cpi_annual()
+    a = a[(a.year >= 2018) & (a.year <= 2025) & ~a.year.isin([2022, 2023])]
+    return float(np.mean([r.smp_mainland_mean_krw_per_kwh * 1000 * k[2025] / k[int(r.year)] for r in a.itertuples()]))
+
+
+def coverage(I, RC: pd.DataFrame, infl=0.02, merchant="central", lag_override=None, cf_case="central", lag_add=0, term=20,
+             solar_preference=0.0) -> pd.DataFrame:
+    merch = {"central": A.merchant_real_smp(), "2025 level": None, "zero": 0.0, "excl 2022-23": None}
+    if merchant == "excl 2022-23":
+        merch["excl 2022-23"] = merchant_excl_2022_23()
     if merchant == "2025 level":
         k = A.kr_cpi_annual()
         a = A.P2.smp_annual()
@@ -110,18 +120,19 @@ def coverage(I, RC: pd.DataFrame, infl=0.02, merchant="central", lag_override=No
         t = s["tech"]
         c = A.cf(I, t, cf_case)
         n = int(A.val(I, "asset_life", t))
-        lag = int(A.val(I, "contract_price_lag", t)) if lag_override is None else lag_override
+        lag = (int(A.val(I, "contract_price_lag", t)) if lag_override is None else lag_override) + lag_add
         for rc in RC[RC.tech == t].itertuples():
+            P = rc.contract_price_nominal_krw_per_mwh + (solar_preference * rc.rec_weight if t == "solar" else 0.0)
             for rl in A.MAIN_RATES + ["LBNL 2.45% real (reference)"]:
                 r = A.RATES[rl]
                 L = A.lcoe(s["capex"], s["fom"], s["vom"], c, r, n) * A.FX_2025
-                R = A.levelised_revenue(rc.contract_price_nominal_krw_per_mwh, rc.price_year_y0, lag, infl, r, n, 20, S)
-                Preq = A.required_flat_nominal_price(L, rc.price_year_y0, lag, infl, r, n, 20, S)
+                R = A.levelised_revenue(P, rc.price_year_y0, lag, infl, r, n, term, S)
+                Preq = A.required_flat_nominal_price(L, rc.price_year_y0, lag, infl, r, n, term, S)
                 rows.append({"technology": A.NAME[t], "cost_set": s["cost_set"], "cost_set_short": s["short"], "revenue_case": rc.case_id,
                              "revenue_label": rc.label, "evidence_class": rc.evidence_class, "role": rc.role, "rate_label": rl, "real_discount_rate": r,
                              "capacity_factor": c, "cf_case": cf_case, "inflation": infl, "price_lag_years": lag, "post_contract_merchant": merchant,
                              "post_contract_real_krw_per_mwh": S, "lcoe_krw_per_mwh_2025": L,
-                             "contract_price_nominal_krw_per_mwh": rc.contract_price_nominal_krw_per_mwh,
+                             "contract_term_years": term, "contract_price_nominal_krw_per_mwh": P,
                              "levelised_real_revenue_krw_per_mwh_2025": R, "required_flat_nominal_contract_price_krw_per_mwh": Preq,
                              "revenue_coverage_ratio": R / L})
     return pd.DataFrame(rows)
@@ -150,11 +161,48 @@ def sensitivities(I, RC) -> pd.DataFrame:
     frames = []
     for lab, kw in (("inflation 1%", dict(infl=0.01)), ("inflation 3%", dict(infl=0.03)), ("post-contract merchant = 2025 SMP level", dict(merchant="2025 level")),
                     ("post-contract merchant = zero", dict(merchant="zero")), ("no pre-COD price lag", dict(lag_override=0)),
-                    ("CF low (LP)", dict(cf_case="low")), ("CF high (LP)", dict(cf_case="high"))):
+                    ("CF low (LP)", dict(cf_case="low")), ("CF high (LP)", dict(cf_case="high")),
+                    # added 2026-11 (audit d8b816b): delay, contract term, post-contract price and solar preference sensitivities
+                    ("price lag +2 years (construction delay)", dict(lag_add=2)), ("contract term 15 years", dict(term=15)),
+                    ("contract term 25 years", dict(term=25)), ("post-contract merchant = 2018-25 mean excl. 2022-23", dict(merchant="excl 2022-23")),
+                    ("solar low-carbon module preference +16,000 KRW/MWh (upper bound; solar only)", dict(solar_preference=16000.0))):
         f = coverage(I, RC, **kw)
         f.insert(0, "sensitivity", lab)
         frames.append(f)
     return pd.concat(frames, ignore_index=True)
+
+
+def paybacks(I, RC) -> pd.DataFrame:
+    """Simple and discounted payback (years after COD) and the directly solved project IRR, from an explicit stylised cash flow:
+    t=0 (COD): -CAPEX; t=1..n: real revenue x generation - FOM (real 2025 KRW per kW; central merchant price; pre-tax; unlevered).
+    The IRR of this cash flow equals the break-even real discount rate (NPV = G * sum(v^t) * (levelised revenue - LCOE))."""
+    from scipy.optimize import brentq
+    S = A.merchant_real_smp()
+    rows = []
+    for s in A.cost_sets(I):
+        if s["short"] == "LBNL-Korea+CFF":
+            continue
+        t = s["tech"]
+        c, n = A.cf(I, t), int(A.val(I, "asset_life", t))
+        lag = int(A.val(I, "contract_price_lag", t))
+        gen = 8.76 * c
+        for rc in RC[RC.tech == t].itertuples():
+            tt = np.arange(1, n + 1)
+            real = rc.contract_price_nominal_krw_per_mwh / (1.02) ** ((rc.price_year_y0 - 2025) + lag + (tt - 1))
+            path = np.where(tt <= 20, real, S)
+            cf = np.concatenate([[-s["capex"] * A.FX_2025], path * gen - s["fom"] * A.FX_2025 - s["vom"] * gen * A.FX_2025])
+            npv = lambda r: float((cf / (1 + r) ** np.arange(n + 1)).sum())
+            irr = brentq(npv, -0.5, 1.0, xtol=1e-12) if npv(-0.5) * npv(1.0) < 0 else np.nan
+            cum = np.cumsum(cf)
+            row = {"technology": A.NAME[t], "cost_set": s["cost_set"], "cost_set_short": s["short"], "revenue_case": rc.case_id, "role": rc.role,
+                   "project_irr_real_pretax_unlevered": irr,
+                   "simple_payback_years_after_cod": next((k for k in range(1, n + 1) if cum[k] >= 0), np.nan)}
+            for r in (0.05, 0.08, 0.11):
+                dc = np.cumsum(cf / (1 + r) ** np.arange(n + 1))
+                row[f"discounted_payback_years_{int(r*100)}pct_real"] = next((k for k in range(1, n + 1) if dc[k] >= 0), np.nan)
+            row["note"] = "stylised real, pre-tax, unlevered project IRR (CAPEX at COD); not an equity, after-tax or nominal return; NaN payback = not within 30 years"
+            rows.append(row)
+    return pd.DataFrame(rows)
 
 
 def main() -> int:
@@ -167,6 +215,7 @@ def main() -> int:
     C.to_csv(OUT / "revenue_coverage.csv", index=False)
     breakevens(I, RC).to_csv(OUT / "breakeven_rate.csv", index=False)
     sensitivities(I, RC).to_csv(OUT / "revenue_coverage_sensitivity.csv", index=False)
+    paybacks(I, RC).to_csv(OUT / "payback_periods.csv", index=False)
     show = C[C.rate_label.isin(A.MAIN_RATES) & C.role.isin(["central", "low", "upper bound", "inferred lower"])]
     print(RC[["case_id", "contract_price_nominal_krw_per_mwh"]].round(0).to_string(index=False))
     print(show.pivot_table(index=["technology", "cost_set_short", "revenue_case"], columns="rate_label", values="revenue_coverage_ratio").round(2).to_string())

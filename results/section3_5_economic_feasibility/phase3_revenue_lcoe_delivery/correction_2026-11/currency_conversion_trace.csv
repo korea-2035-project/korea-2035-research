@@ -1,0 +1,40 @@
+step,value,unit,source_or_formula,status
+LBNL exchange rate,1218.36,KRW per USD (2019-23 avg),Moon et al. (2025) sec. 3.4.10,input (unmodified)
+LBNL price year,2023.0,year,Moon et al. (2025) sec. 3.4.3,input (unmodified)
+Korea CPI 2023 (2015=100),117.6354,index,data/economics/raw/oecd_cpi_kor_annual.csv,observation
+Korea CPI 2025 (2015=100),122.9221,index,data/economics/raw/oecd_cpi_kor_annual.csv,observation
+Korea CPI factor 2023->2025,1.044941403693106,ratio,CPI2025 / CPI2023,derived
+2025 KRW per LBNL 2023 USD,1273.1148086035325,KRW,"1,218.36 x CPI factor",derived
+OECD 2025 average exchange rate,1422.440833,KRW per USD,data/economics/raw/oecd_table4_kor_exchange_rates.csv (Phase One),input (unmodified)
+Conversion factor applied (2025 USD per LBNL 2023 USD),0.8950212754497975,ratio,2025 KRW / 2025 FX,derived; applied once
+Superseded factor (US CPI-U 2023->2025),1.056584598209341,ratio,FRED CPIAUCNS,NOT applied (pre-correction method)
+capex_LBNL_Korea_OCC solar: source value (2023 USD),1001.0,USD/kW,Moon et al. (2025),input (unmodified)
+capex_LBNL_Korea_OCC solar: 2023 KRW,1219578.3599999999,KRW/kW,"x 1,218.36",derived
+capex_LBNL_Korea_OCC solar: 2025 KRW,1274387.923412136,KRW/kW,x Korea CPI factor,derived
+capex_LBNL_Korea_OCC solar: 2025 USD (corrected),895.9162967252473,USD/kW,/ 2025 FX,derived; used in model
+capex_LBNL_Korea_OCC solar: 2025 USD (pre-correction),1057.6411828075502,USD/kW,x US CPI (superseded),archived value
+capex_LBNL_Korea_OCC onshore: source value (2023 USD),2053.0,USD/kW,Moon et al. (2025),input (unmodified)
+capex_LBNL_Korea_OCC onshore: 2023 KRW,2501293.0799999996,KRW/kW,"x 1,218.36",derived
+capex_LBNL_Korea_OCC onshore: 2025 KRW,2613704.7020630524,KRW/kW,x Korea CPI factor,derived
+capex_LBNL_Korea_OCC onshore: 2025 USD (corrected),1837.4786784984342,USD/kW,/ 2025 FX,derived; used in model
+capex_LBNL_Korea_OCC onshore: 2025 USD (pre-correction),2169.168180123777,USD/kW,x US CPI (superseded),archived value
+capex_LBNL_Korea_OCC offshore: source value (2023 USD),4985.0,USD/kW,Moon et al. (2025),input (unmodified)
+capex_LBNL_Korea_OCC offshore: 2023 KRW,6073524.6,KRW/kW,"x 1,218.36",derived
+capex_LBNL_Korea_OCC offshore: 2025 KRW,6346477.32088861,KRW/kW,x Korea CPI factor,derived
+capex_LBNL_Korea_OCC offshore: 2025 USD (corrected),4461.68105811724,USD/kW,/ 2025 FX,derived; used in model
+capex_LBNL_Korea_OCC offshore: 2025 USD (pre-correction),5267.074222073565,USD/kW,x US CPI (superseded),archived value
+fom_LBNL_Korea solar: source value (2023 USD),29.0,USD/kW-yr,Moon et al. (2025),input (unmodified)
+fom_LBNL_Korea solar: 2023 KRW,35332.439999999995,KRW/kW-yr,"x 1,218.36",derived
+fom_LBNL_Korea solar: 2025 KRW,36920.329449502446,KRW/kW-yr,x Korea CPI factor,derived
+fom_LBNL_Korea solar: 2025 USD (corrected),25.955616988044127,USD/kW-yr,/ 2025 FX,derived; used in model
+fom_LBNL_Korea solar: 2025 USD (pre-correction),30.640953348070887,USD/kW-yr,x US CPI (superseded),archived value
+fom_LBNL_Korea onshore: source value (2023 USD),46.0,USD/kW-yr,Moon et al. (2025),input (unmodified)
+fom_LBNL_Korea onshore: 2023 KRW,56044.56,KRW/kW-yr,"x 1,218.36",derived
+fom_LBNL_Korea onshore: 2025 KRW,58563.281195762494,KRW/kW-yr,x Korea CPI factor,derived
+fom_LBNL_Korea onshore: 2025 USD (corrected),41.17097867069069,USD/kW-yr,/ 2025 FX,derived; used in model
+fom_LBNL_Korea onshore: 2025 USD (pre-correction),48.60289151762968,USD/kW-yr,x US CPI (superseded),archived value
+fom_LBNL_Korea offshore: source value (2023 USD),105.0,USD/kW-yr,Moon et al. (2025),input (unmodified)
+fom_LBNL_Korea offshore: 2023 KRW,127927.79999999999,KRW/kW-yr,"x 1,218.36",derived
+fom_LBNL_Korea offshore: 2025 KRW,133677.0549033709,KRW/kW-yr,x Korea CPI factor,derived
+fom_LBNL_Korea offshore: 2025 USD (corrected),93.97723392222873,USD/kW-yr,/ 2025 FX,derived; used in model
+fom_LBNL_Korea offshore: 2025 USD (pre-correction),110.9413828119808,USD/kW-yr,x US CPI (superseded),archived value

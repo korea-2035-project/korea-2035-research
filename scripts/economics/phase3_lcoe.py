@@ -67,17 +67,39 @@ def kr_cpi_annual() -> dict:
 
 
 def usd2023_to_2025() -> float:
+    """US CPI-U 2023 -> 2025. CROSS-CHECK ONLY since the 2026-11 correction: NOT applied to LBNL costs (see lbnl_conversion)."""
     u = us_cpi_annual()
     return u[2025][0] / u[2023][0]
 
 
+def lbnl_conversion(I: pd.DataFrame | None = None) -> dict:
+    """Correction 2026-11 (audit d8b816b). LBNL (Moon et al. 2025) built its OCC/FOM from Korean-won data and expressed them
+    in 2023 USD at its stated rate (sec. 3.4.10). Consistent re-expression in real 2025 money:
+        2023 USD x LBNL rate -> 2023 KRW;  x Korea CPI(2025)/CPI(2023) -> 2025 KRW;  / OECD 2025 FX -> 2025 USD.
+    US inflation is not applied and the 2025 exchange rate is applied exactly once."""
+    I = inputs() if I is None else I
+    k = kr_cpi_annual()
+    fx_lbnl = val(I, "lbnl_fx_krw_per_usd", "all")
+    y = int(val(I, "lbnl_price_year", "all"))
+    cpi = k[2025] / k[y]
+    krw_2025_per_usd = fx_lbnl * cpi
+    return {"lbnl_fx_krw_per_usd": fx_lbnl, "price_year": y, "kr_cpi_price_year": k[y], "kr_cpi_2025": k[2025], "kr_cpi_factor": cpi,
+            "krw2025_per_lbnl_usd": krw_2025_per_usd, "fx_2025": FX_2025, "factor_usd2025_per_lbnl_usd": krw_2025_per_usd / FX_2025}
+
+
 def fx_cpi_table() -> pd.DataFrame:
     u, k = us_cpi_annual(), kr_cpi_annual()
+    lc = lbnl_conversion()
     rows = [
         ("FX KRW per USD, 2025 annual average", FX_2025, "OECD National Accounts Table 4 (archived Phase One)", "data/economics/raw/oecd_table4_kor_exchange_rates.csv", "used for every USD->KRW conversion (2025 money)"),
         ("US CPI-U 2023 annual mean", u[2023][0], f"BLS CPI-U NSA via FRED CPIAUCNS ({u[2023][1]} months)", "data/economics/raw/phase3/fred_cpiaucns_monthly.csv", ""),
         ("US CPI-U 2025 annual mean", u[2025][0], f"BLS CPI-U NSA via FRED CPIAUCNS ({u[2025][1]} months; Oct 2025 not published)", "data/economics/raw/phase3/fred_cpiaucns_monthly.csv", "OECD US CPI ends 2024"),
-        ("US CPI factor 2023 USD -> 2025 USD", usd2023_to_2025(), "derived", "", "applied to LBNL OCC and FOM"),
+        ("US CPI factor 2023 USD -> 2025 USD", usd2023_to_2025(), "derived", "", "cross-check only; NOT applied to LBNL costs since the 2026-11 correction"),
+        ("LBNL exchange rate KRW per USD (2019-23 avg)", lc["lbnl_fx_krw_per_usd"], "Moon et al. (2025) sec. 3.4.10", "data/economics/phase3/lcoe_inputs.csv", "recovers 2023 KRW from LBNL 2023 USD"),
+        ("Korea CPI 2023 (2015=100)", lc["kr_cpi_price_year"], "OECD (archived Phase One)", "data/economics/raw/oecd_cpi_kor_annual.csv", ""),
+        ("Korea CPI factor 2023 -> 2025", lc["kr_cpi_factor"], "derived", "", ""),
+        ("LBNL 2023 USD -> 2025 KRW", lc["krw2025_per_lbnl_usd"], "derived: LBNL rate x Korea CPI factor", "", ""),
+        ("LBNL 2023 USD -> 2025 USD (applied to LBNL OCC and FOM)", lc["factor_usd2025_per_lbnl_usd"], "derived: / OECD 2025 FX", "", "correction 2026-11 (audit d8b816b)"),
         ("US CPI factor 2023 -> 2024 (FRED)", u[2024][0] / u[2023][0], "derived", "", "cross-check"),
         ("US CPI factor 2023 -> 2024 (OECD)", 132.3487 / 128.5569, "OECD (archived Phase One)", "data/economics/raw/oecd_cpi_usa_annual.csv", "cross-check: must equal FRED factor to 4 d.p."),
         ("Korea CPI 2025 (2015=100)", k[2025], "OECD (archived Phase One)", "data/economics/raw/oecd_cpi_kor_annual.csv", "deflator for SMP history"),
@@ -87,8 +109,9 @@ def fx_cpi_table() -> pd.DataFrame:
 
 # ---------------------------------------------------------------- cost sets
 def cost_sets(I: pd.DataFrame) -> list[dict]:
-    """Each set: CAPEX (2025 USD/kW), FOM (2025 USD/kW-yr), VOM (USD/MWh). FOM is LBNL Korea for every set (labelled)."""
-    k = usd2023_to_2025()
+    """Each set: CAPEX (2025 USD/kW), FOM (2025 USD/kW-yr), VOM (USD/MWh). FOM is LBNL Korea for every set (labelled).
+    LBNL values are converted with lbnl_conversion() (Korean-won basis; correction 2026-11), so the FOM of EVERY set changes."""
+    k = lbnl_conversion(I)["factor_usd2025_per_lbnl_usd"]
     fom = {t: val(I, "fom_LBNL_Korea", t) * k for t in TECHS}
     vom = {t: val(I, "vom", t) for t in TECHS}
     sets = []
@@ -96,7 +119,7 @@ def cost_sets(I: pd.DataFrame) -> list[dict]:
         sets.append(dict(cost_set="IRENA 2025 global CAPEX + LBNL Korea FOM", short="IRENA", tech=t, capex=val(I, "capex_IRENA2025", t), fom=fom[t], vom=vom[t], cff=1.0,
                          basis="international CAPEX benchmark (labelled); Korea-specific FOM"))
         sets.append(dict(cost_set="LBNL Korea OCC + LBNL Korea FOM", short="LBNL-Korea", tech=t, capex=val(I, "capex_LBNL_Korea_OCC", t) * k, fom=fom[t], vom=vom[t], cff=1.0,
-                         basis="Korea-specific (Moon et al. 2025), 2023 USD -> 2025 USD by US CPI-U"))
+                         basis="Korea-specific (Moon et al. 2025): 2023 USD -> 2023 KRW at 1,218.36 -> 2025 KRW by Korea CPI -> 2025 USD"))
         sets.append(dict(cost_set="LBNL Korea OCC x construction-finance factor (sensitivity)", short="LBNL-Korea+CFF", tech=t,
                          capex=val(I, "capex_LBNL_Korea_OCC", t) * k * val(I, "construction_finance_factor", t), fom=fom[t], vom=vom[t],
                          cff=val(I, "construction_finance_factor", t), basis="adds interest during construction; not in base case"))

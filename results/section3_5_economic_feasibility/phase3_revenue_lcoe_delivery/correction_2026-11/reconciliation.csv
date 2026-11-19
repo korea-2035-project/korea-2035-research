@@ -1,0 +1,69 @@
+metric,unit,original,audit_benchmark,corrected_model,difference_vs_original,difference_vs_audit,changed,affected_by,status
+LCOE Solar PV [IRENA] 5% real,USD/MWh,56.2614723227077,52.70071324937933,52.70071324937936,-3.5607590733283345,2.842170943040401e-14,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Solar PV [IRENA] 5% real,ratio,1.5368488403211094,1.640687064039495,1.6406870640394944,0.10383822371838503,-6.661338147750939e-16,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Solar PV 5% real,KRW/MWh,122991.88501053976,122991.88501053976,122991.88501053976,0.0,0.0,False,none (revenue side unchanged),matches audit
+LCOE Solar PV [IRENA] 8% real,USD/MWh,68.31367455413084,64.75291548080247,64.7529154808025,-3.5607590733283416,2.842170943040401e-14,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Solar PV [IRENA] 8% real,ratio,1.2791074172451855,1.349445460063778,1.3494454600637775,0.07033804281859202,-4.440892098500626e-16,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Solar PV 8% real,KRW/MWh,124293.63078234073,124293.63078234068,124293.63078234073,0.0,4.3655745685100555e-11,False,none (revenue side unchanged),matches audit
+LCOE Solar PV [IRENA] 11% real,USD/MWh,81.5931813688322,78.03242229550382,78.03242229550386,-3.5607590733283416,4.263256414560601e-14,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Solar PV [IRENA] 11% real,ratio,1.083349260950679,1.1327844264502895,1.132784426450289,0.049435165499610134,-4.440892098500626e-16,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Solar PV 11% real,KRW/MWh,125735.1108622471,125735.1108622471,125735.1108622471,0.0,0.0,False,none (revenue side unchanged),matches audit
+Break-even real rate (stylised real pre-tax unlevered project IRR) Solar PV [IRENA],fraction,0.125798227116598,0.133900362599778,0.1339003626027105,0.008102135486112494,2.9324875860936572e-12,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+LCOE Solar PV [LBNL-Korea] 5% real,USD/MWh,75.57389346323853,64.01781990084743,64.01781990084747,-11.556073562391063,4.263256414560601e-14,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Solar PV [LBNL-Korea] 5% real,ratio,1.1441170294603242,1.3506454707116156,1.350645470711615,0.20652844125129066,-6.661338147750939e-16,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Solar PV [LBNL-Korea] 8% real,USD/MWh,94.68469619708884,80.20637221053315,80.20637221053319,-14.478323986555651,4.263256414560601e-14,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Solar PV [LBNL-Korea] 8% real,ratio,0.9228579837186932,1.0894462049984992,1.0894462049984988,0.16658822127980555,-4.440892098500626e-16,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Solar PV [LBNL-Korea] 11% real,USD/MWh,115.7415976882458,98.04344352652257,98.0434435265226,-17.69815416172321,2.842170943040401e-14,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Solar PV [LBNL-Korea] 11% real,ratio,0.7637177514399905,0.9015790302247688,0.9015790302247684,0.13786127878477783,-4.440892098500626e-16,True,LBNL OCC and FOM (currency correction),matches audit
+Break-even real rate (stylised real pre-tax unlevered project IRR) Solar PV [LBNL-Korea],fraction,0.0683764767287161,0.0930795171101005,0.0930795171104873,0.024703040381771194,3.8680170177940454e-13,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Onshore wind [IRENA] 5% real,USD/MWh,60.13615126562107,56.14904887991358,56.14904887991358,-3.9871023857074945,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Onshore wind [IRENA] 5% real,ratio,1.6643992263828695,1.7825869830530416,1.7825869830530416,0.11818775667017212,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Onshore wind 5% real,KRW/MWh,142372.90472541418,142372.90472541418,142372.90472541418,0.0,0.0,False,none (revenue side unchanged),matches audit
+LCOE Onshore wind [IRENA] 8% real,USD/MWh,72.58546348552548,68.59836109981799,68.59836109981799,-3.9871023857074874,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Onshore wind [IRENA] 8% real,ratio,1.4091704179794038,1.4910748052754583,1.4910748052754583,0.08190438729605454,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Onshore wind 8% real,KRW/MWh,145494.77015132742,145494.77015132742,145494.77015132742,0.0,0.0,False,none (revenue side unchanged),matches audit
+LCOE Onshore wind [IRENA] 11% real,USD/MWh,86.3025189487613,82.31541656305382,82.31541656305382,-3.9871023857074874,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Onshore wind [IRENA] 11% real,ratio,1.208342269088488,1.2668706049093177,1.2668706049093177,0.058528335820829724,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Onshore wind 11% real,KRW/MWh,148336.3711786955,148336.3711786955,148336.3711786955,0.0,0.0,False,none (revenue side unchanged),matches audit
+Break-even real rate (stylised real pre-tax unlevered project IRR) Onshore wind [IRENA],fraction,0.1516175709996901,0.1604139088783238,0.1604139088784532,0.008796337878763105,1.29396493520062e-13,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+LCOE Onshore wind [LBNL-Korea] 5% real,USD/MWh,101.77659269454034,86.21384029142733,86.21384029142733,-15.56275240311301,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Onshore wind [LBNL-Korea] 5% real,ratio,0.9834340194954486,1.160957026224656,1.160957026224656,0.1775230067292074,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Onshore wind [LBNL-Korea] 8% real,USD/MWh,129.44529344437922,109.6516945599154,109.6516945599154,-19.79359888446382,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Onshore wind [LBNL-Korea] 8% real,ratio,0.7901815909828905,0.9328199471029278,0.9328199471029278,0.14263835612003728,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Onshore wind [LBNL-Korea] 11% real,USD/MWh,159.93156417782612,135.4762815942149,135.4762815942149,-24.455282583611222,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Onshore wind [LBNL-Korea] 11% real,ratio,0.6520475311468059,0.7697508401282512,0.7697508401282512,0.11770330898144532,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+Break-even real rate (stylised real pre-tax unlevered project IRR) Onshore wind [LBNL-Korea],fraction,0.0478464036932232,0.0700591452354868,0.0700591452478668,0.022212741554643603,1.2379999803080466e-11,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Offshore wind [IRENA] 5% real,USD/MWh,114.76679567438032,108.31164008467252,108.31164008467252,-6.4551555897078,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Offshore wind [IRENA] 5% real,ratio,1.3053811420916208,1.3831792288852889,1.3831792288852889,0.07779808679366806,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Offshore wind 5% real,KRW/MWh,213102.1353102825,213102.1353102825,213102.1353102825,0.0,0.0,False,none (revenue side unchanged),matches audit
+LCOE Offshore wind [IRENA] 8% real,USD/MWh,141.284090589831,134.8289350001232,134.82893500012324,-6.455155589707772,2.842170943040401e-14,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Offshore wind [IRENA] 8% real,ratio,1.1089629717426772,1.1620563861927518,1.1620563861927518,0.05309341445007454,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Offshore wind 8% real,KRW/MWh,222866.3582902188,222866.3582902188,222866.3582902188,0.0,0.0,False,none (revenue side unchanged),matches audit
+LCOE Offshore wind [IRENA] 11% real,USD/MWh,170.501705078498,164.0465494887902,164.04654948879022,-6.455155589707772,2.842170943040401e-14,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Offshore wind [IRENA] 11% real,ratio,0.9517128396788312,0.989162298237966,0.989162298237966,0.03744945855913473,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Levelised real revenue Offshore wind 11% real,KRW/MWh,230817.57061753928,230817.57061753928,230817.57061753928,0.0,0.0,False,none (revenue side unchanged),matches audit
+Break-even real rate (stylised real pre-tax unlevered project IRR) Offshore wind [IRENA],fraction,0.1000234488686742,0.1078799154983922,0.1078799139771879,0.007856465108513691,-1.521204301413448e-09,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+LCOE Offshore wind [LBNL-Korea] 5% real,USD/MWh,172.59213075806605,146.2009092934711,146.2009092934711,-26.391221464594935,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Offshore wind [LBNL-Korea] 5% real,ratio,0.8680257330018316,1.0247159989333152,1.0247159989333152,0.1566902659314836,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Offshore wind [LBNL-Korea] 8% real,USD/MWh,220.24431789156748,186.56655666186924,186.56655666186924,-33.677761229698234,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Offshore wind [LBNL-Korea] 8% real,ratio,0.7113864569146252,0.8398012364264364,0.8398012364264364,0.12841477951181124,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Offshore wind [LBNL-Korea] 11% real,USD/MWh,272.749041229589,231.0427344603877,231.04273446038763,-41.706306769201376,-5.684341886080802e-14,True,LBNL OCC and FOM (currency correction),matches audit
+Coverage Offshore wind [LBNL-Korea] 11% real,ratio,0.5949376070354314,0.7023318101273637,0.7023318101273637,0.10739420309193226,0.0,True,LBNL OCC and FOM (currency correction),matches audit
+Break-even real rate (stylised real pre-tax unlevered project IRR) Offshore wind [LBNL-Korea],fraction,0.030102581634587,0.0535326404055291,0.0535326411106717,0.0234300594760847,7.051425970905356e-10,True,LBNL OCC and FOM (currency correction),matches audit
+LCOE Offshore wind [Korean-median] 5% real,USD/MWh,154.8478339906575,148.3926784009497,148.3926784009497,-6.4551555897078,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Offshore wind [Korean-median] 5% real,ratio,0.9674943907879076,1.0095808797710837,1.0095808797710837,0.04208648898317613,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+LCOE Offshore wind [Korean-median] 8% real,USD/MWh,196.01456281904845,189.55940722934068,189.55940722934065,-6.4551555897078,-2.842170943040401e-14,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Offshore wind [Korean-median] 8% real,ratio,0.7993223702725559,0.8265420706391052,0.8265420706391052,0.027219700366549304,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+LCOE Offshore wind [Korean-median] 11% real,USD/MWh,241.37339811889635,234.91824252918855,234.91824252918852,-6.455155589707829,-2.842170943040401e-14,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Coverage Offshore wind [Korean-median] 11% real,ratio,0.6722723513649551,0.6907452574279243,0.6907452574279243,0.01847290606296914,0.0,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+Break-even real rate (stylised real pre-tax unlevered project IRR) Offshore wind [Korean-median],fraction,0.0450397233880686,0.0513674290223176,0.0513674295874707,0.006327706199402101,5.65153104870042e-10,True,LBNL FOM only (currency correction); CAPEX unchanged,matches audit
+"Investment, govt-plan pathway (IRENA)",USD bn,88.29433231952083,88.3,88.29433231952083,0.0,-0.0056676804791635504,False,none (Phase One; no LBNL input),unchanged; matches reported figure
+"Investment, accelerated pathway (IRENA)",USD bn,114.95166206258848,115.0,114.95166206258848,0.0,-0.04833793741151737,False,none (Phase One; no LBNL input),unchanged; matches reported figure
+Additional investment (IRENA),USD bn,26.657329743067635,26.7,26.657329743067635,0.0,-0.04267025693236448,False,none (Phase One; no LBNL input),unchanged; matches reported figure
+Additional investment (Korean offshore cost),USD bn,35.16036719587744,35.2,35.16036719587744,0.0,-0.03963280412256154,False,none (Phase One; no LBNL input),unchanged; matches reported figure
+Offshore requirement 2026-2035,MW,22644.631153,22644.6,22644.631152986905,-1.3093085726723075e-08,0.031152986906818114,True,none,matches audit
+Construction or award milestones (net),MW,5001.1,5001.1,5001.1,0.0,0.0,False,none (stage split refined),matches audit
+Construction confirmed (net),MW,749.1,749.1,749.1,0.0,0.0,False,none,matches audit
+Financing commitment documented (F1),MW,390.0,390.0,390.0,0.0,0.0,False,date updated (9 Apr 2026); total unchanged,matches audit
+Preparatory financing only (F2a),MW,752.0,1360.0,1360.0,608.0,0.0,True,status update 2026-11-19: Anma (arrangers named) + Gochang (support framework),matches audit
+Financing not publicly verified (F2b),MW,3859.1000000000004,3251.1,3251.1,-608.0000000000005,0.0,True,status update 2026-11-19,matches audit

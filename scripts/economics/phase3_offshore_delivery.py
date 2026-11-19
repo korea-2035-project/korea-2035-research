@@ -201,9 +201,86 @@ def timing(F: pd.DataFrame, req: dict) -> pd.DataFrame:
     return pd.concat([by, pd.DataFrame(extra)], ignore_index=True)
 
 
+STATUS_UPDATE = REPO / "data/economics/phase3/offshore_status_update_2026-11-19.csv"
+STAGE_DEF = {
+    "1 operating by 2025 (baseline)": "commercial operation (fully or partly) by end-2025; excluded from 2026-35 additions",
+    "2 construction confirmed": "construction start documented by an official source or dated construction reports",
+    "3 construction start announced (not yet confirmed)": "EPC signed and start announced, without a confirmed start",
+    "4 auction award": "fixed-price auction award; NOT evidence of financing",
+    "5 no award or construction milestone": "in the requirement but not matched to a milestone project",
+    "9 withdrawn / cancelled / failed award": "terminal; excluded from new capacity",
+}
+FIN_DEF = {
+    "F1 financial close confirmed": "formal financial close announced (none found)",
+    "F1 financing commitment documented": "signed loan / PF agreement or equivalent commitment",
+    "F2a preparatory financing only": "arranger appointed, financing talks, FID target or support framework; no commitment",
+    "F2b financing not publicly verified": "no public financing document found; NOT evidence that financing is missing",
+    "F3 failed or withdrawn": "affirmative evidence that financing or the revenue contract was not secured",
+}
+
+
+def apply_status_update(F: pd.DataFrame) -> pd.DataFrame:
+    """Overlay of verified evidence to 19 Nov 2026 (audit d8b816b). Adds NEW columns only; the register-snapshot
+    columns (highest_milestone, financing_class) are kept unchanged for reproducibility of earlier verification.
+    Construction confirmed vs announced, financing class and adverse signals are three separate dimensions."""
+    U = pd.read_csv(STATUS_UPDATE, dtype=str).fillna("")
+    assert U.project_key.is_unique and set(U.project_key) <= set(F.project_key)
+    F = F.merge(U.drop(columns=["project_name"]).add_suffix("_2026_11_19").rename(columns={"project_key_2026_11_19": "project_key"}),
+                on="project_key", how="left")
+    get = lambda c: F[f"{c}_2026_11_19"].fillna("")
+    fs = get("financing_status")
+    stage = np.select(
+        [F.flag_operating_by_2025, F.flag_terminal | get("withdrawn_or_cancelled").ne(""),
+         F.flag_construction | get("construction_confirmed").ne(""), get("construction_start_announced").ne(""), F.flag_auction_award],
+        list(STAGE_DEF)[:1] + [list(STAGE_DEF)[5], list(STAGE_DEF)[1], list(STAGE_DEF)[2], list(STAGE_DEF)[3]], list(STAGE_DEF)[4])
+    fin = np.select(
+        [get("financial_close_date").str.match(r"\d{4}"), fs.str.startswith("financing commitment") | F.financing_class.str.startswith("F1"),
+         fs.str.startswith("failed") | F.financing_class.str.startswith("F3"),
+         fs.str.startswith("preparatory") | (fs.eq("") & F.financing_class.str.startswith("F2a"))],
+        ["F1 financial close confirmed", "F1 financing commitment documented", "F3 failed or withdrawn", "F2a preparatory financing only"],
+        "F2b financing not publicly verified")
+    F["stage_2026_11_19"] = stage
+    F["financing_class_2026_11_19"] = np.where(F.flag_operating_by_2025, "n/a (operating by 2025)", fin)
+    in_overlay = get("verified_on").ne("")              # overlay rows carry the current signal (blank = none current)
+    F["adverse_signal_2026_11_19"] = np.where(in_overlay, get("adverse_signal"),
+                                              np.where(F.adverse_delivery_signal, "register: " + F.development_status.fillna(""), ""))
+    F["status_evidence_basis"] = np.where(in_overlay, "status check 2026-11-19 (data/economics/phase3/offshore_status_update_2026-11-19.csv)",
+                                          "register snapshot 2026-11-2b")
+    return F
+
+
+def status_summary(F: pd.DataFrame, req: dict) -> pd.DataFrame:
+    """Current (19 Nov 2026) offshore evidence summary; each project counted once (new_capacity_mw, net of 2025 operation)."""
+    rows = [{"dimension": "requirement", "category": "accelerated offshore additions 2026-2035", "projects": np.nan,
+             "capacity_mw": req["accelerated_gw"] * 1e3, "definition": "annual LP accelerated pathway"}]
+    scope = F[F.in_new_capacity_scope]
+    for k, d in STAGE_DEF.items():
+        g = (F if k.startswith(("1", "9")) else scope)
+        g = g[g.stage_2026_11_19 == k]
+        cap = g.capacity_mw.sum() if k.startswith(("1", "9")) else g.new_capacity_mw.sum()
+        if k.startswith("5"):
+            matched = scope[scope.stage_2026_11_19.str[0].isin(["2", "3", "4"])].new_capacity_mw.sum()
+            cap, g = req["accelerated_gw"] * 1e3 - matched, g.iloc[0:0]
+        rows.append({"dimension": "delivery stage", "category": k, "projects": len(g) if not k.startswith("5") else np.nan, "capacity_mw": cap, "definition": d})
+    ms = scope[scope.stage_2026_11_19.str[0].isin(["2", "3", "4"])]
+    for k, d in FIN_DEF.items():
+        g = ms[ms.financing_class_2026_11_19 == k] if not k.startswith("F3") else F[F.financing_class_2026_11_19 == k]
+        rows.append({"dimension": "financing (milestone projects; F3 = terminal)", "category": k, "projects": len(g),
+                     "capacity_mw": g.capacity_mw.sum() if k.startswith("F3") else g.new_capacity_mw.sum(), "definition": d})
+    adv = ms[ms.adverse_signal_2026_11_19.ne("")]
+    rows.append({"dimension": "adverse signal (separate from financing)", "category": "milestone projects with an adverse development signal",
+                 "projects": len(adv), "capacity_mw": adv.new_capacity_mw.sum(), "definition": "; ".join(adv.project_name)})
+    f1 = ms[ms.financing_class_2026_11_19.str.startswith("F1")].new_capacity_mw.sum()
+    rows.append({"dimension": "share", "category": "documented financing coverage (F1 / requirement)", "projects": np.nan,
+                 "capacity_mw": f1, "definition": f"{f1 / (req['accelerated_gw'] * 1e3):.4f} of the requirement; evidence coverage, NOT a financing deficit"})
+    out = pd.DataFrame(rows)
+    out["verified_on"] = "2026-11-19"
+    return out
+
+
 def main() -> int:
     req = requirement()
-    F = project_flags()
+    F = apply_status_update(project_flags())
     F.to_csv(OUT / "offshore_project_evidence_flags.csv", index=False)
     R = reconciliation(F, req)
     R.to_csv(OUT / "offshore_reconciliation.csv", index=False)
@@ -213,6 +290,9 @@ def main() -> int:
     E.to_csv(OUT / "offshore_indicative_exposure.csv", index=False)
     T = timing(F, req)
     T.to_csv(OUT / "offshore_award_pace.csv", index=False)
+    U = status_summary(F, req)
+    U.to_csv(OUT / "offshore_financing_status_2026-11-19.csv", index=False)
+    print(U.round(1).to_string(index=False))
     print(R.round(3).to_string(index=False)); print(S.round(3).to_string(index=False)); print(E.round(2).to_string(index=False)); print(T.round(2).to_string(index=False))
     return 0
 

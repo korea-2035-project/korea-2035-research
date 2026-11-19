@@ -1,0 +1,15 @@
+dimension,category,projects,capacity_mw,definition,verified_on
+requirement,accelerated offshore additions 2026-2035,,22644.631152986905,annual LP accelerated pathway,2026-11-19
+delivery stage,1 operating by 2025 (baseline),4.0,286.08,commercial operation (fully or partly) by end-2025; excluded from 2026-35 additions,2026-11-19
+delivery stage,2 construction confirmed,2.0,749.1,construction start documented by an official source or dated construction reports,2026-11-19
+delivery stage,3 construction start announced (not yet confirmed),1.0,76.0,"EPC signed and start announced, without a confirmed start",2026-11-19
+delivery stage,4 auction award,15.0,4176.0,fixed-price auction award; NOT evidence of financing,2026-11-19
+delivery stage,5 no award or construction milestone,,17643.531152986907,in the requirement but not matched to a milestone project,2026-11-19
+delivery stage,9 withdrawn / cancelled / failed award,59.0,27979.0,terminal; excluded from new capacity,2026-11-19
+financing (milestone projects; F3 = terminal),F1 financial close confirmed,0.0,0.0,formal financial close announced (none found),2026-11-19
+financing (milestone projects; F3 = terminal),F1 financing commitment documented,1.0,390.0,signed loan / PF agreement or equivalent commitment,2026-11-19
+financing (milestone projects; F3 = terminal),F2a preparatory financing only,6.0,1360.0,"arranger appointed, financing talks, FID target or support framework; no commitment",2026-11-19
+financing (milestone projects; F3 = terminal),F2b financing not publicly verified,11.0,3251.1,no public financing document found; NOT evidence that financing is missing,2026-11-19
+financing (milestone projects; F3 = terminal),F3 failed or withdrawn,1.0,750.0,affirmative evidence that financing or the revenue contract was not secured,2026-11-19
+adverse signal (separate from financing),milestone projects with an adverse development signal,2.0,532.0,Anma-Do Offshore wind farm [phase 1]; Anma-Do Offshore wind farm [phase 2],2026-11-19
+share,documented financing coverage (F1 / requirement),,390.0,"0.0172 of the requirement; evidence coverage, NOT a financing deficit",2026-11-19

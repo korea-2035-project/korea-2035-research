@@ -2,13 +2,13 @@ parameter,technology,value,unit,price_year,status,source,page_or_table,notes
 capex_IRENA2025,solar,667,USD/kW,2025,DOCUMENTED (international benchmark),"IRENA (2026) Renewable Power Generation Costs in 2025, Executive summary",Figure S1 p.6,global weighted-average total installed cost; identical to Phase One central
 capex_IRENA2025,onshore,976,USD/kW,2025,DOCUMENTED (international benchmark),as above,Figure S1 p.6,
 capex_IRENA2025,offshore,2931,USD/kW,2025,DOCUMENTED (international benchmark),as above,Figure S1 p.6,
-capex_LBNL_Korea_OCC,solar,1001,USD/kW,2023,DOCUMENTED (Korea-specific study),"Moon, Baik & Park (2025) Energy Strategy Reviews 62:101897",sec. 3.4.3 / Appendix B (PV >100 MW),overnight cost; identical to Phase One comparison set
-capex_LBNL_Korea_OCC,onshore,2053,USD/kW,2023,DOCUMENTED (Korea-specific study),as above,sec. 3.4.3,
-capex_LBNL_Korea_OCC,offshore,4985,USD/kW,2023,DOCUMENTED (Korea-specific study),as above,sec. 3.4.3 (fixed-bottom),
+capex_LBNL_Korea_OCC,solar,1001,USD/kW,2023,DOCUMENTED (Korea-specific study),"Moon, Baik & Park (2025) Energy Strategy Reviews 62:101897",sec. 3.4.3 / Appendix B (PV >100 MW),overnight cost; identical to Phase One comparison set [CURRENCY: 2023 USD converted by LBNL from Korean-won source data at 1218.36 KRW/USD (sec. 3.4.10); corrected 2026-11: re-expressed via 2023 KRW and Korea CPI; not US CPI]
+capex_LBNL_Korea_OCC,onshore,2053,USD/kW,2023,DOCUMENTED (Korea-specific study),as above,sec. 3.4.3,[CURRENCY: 2023 USD converted by LBNL from Korean-won source data at 1218.36 KRW/USD (sec. 3.4.10); corrected 2026-11: re-expressed via 2023 KRW and Korea CPI; not US CPI]
+capex_LBNL_Korea_OCC,offshore,4985,USD/kW,2023,DOCUMENTED (Korea-specific study),as above,sec. 3.4.3 (fixed-bottom),[CURRENCY: 2023 USD converted by LBNL from Korean-won source data at 1218.36 KRW/USD (sec. 3.4.10); corrected 2026-11: re-expressed via 2023 KRW and Korea CPI; not US CPI]
 capex_Korean_offshore_median,offshore,4550.225902782783,USD/kW,2025,DERIVED (Phase One; n = 5 Korean projects),results/section3_5_economic_feasibility/phase1_investment/korean_offshore_cost_observations.csv,median,mixed scopes; carried unchanged from Phase One
-fom_LBNL_Korea,solar,29,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3 (PV 1 MW; range 24-34 by size),applied to all cost sets (no archived IRENA O&M value); LBNL raises FOM 20% for insurance/property tax
-fom_LBNL_Korea,onshore,46,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3,
-fom_LBNL_Korea,offshore,105,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3,
+fom_LBNL_Korea,solar,29,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3 (PV 1 MW; range 24-34 by size),applied to all cost sets (no archived IRENA O&M value); LBNL raises FOM 20% for insurance/property tax [CURRENCY: 2023 USD converted by LBNL from Korean-won source data at 1218.36 KRW/USD (sec. 3.4.10); corrected 2026-11: re-expressed via 2023 KRW and Korea CPI; not US CPI]
+fom_LBNL_Korea,onshore,46,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3,[CURRENCY: 2023 USD converted by LBNL from Korean-won source data at 1218.36 KRW/USD (sec. 3.4.10); corrected 2026-11: re-expressed via 2023 KRW and Korea CPI; not US CPI]
+fom_LBNL_Korea,offshore,105,USD/kW-yr,2023,DOCUMENTED (Korea-specific study),Moon et al. (2025),Table 3,[CURRENCY: 2023 USD converted by LBNL from Korean-won source data at 1218.36 KRW/USD (sec. 3.4.10); corrected 2026-11: re-expressed via 2023 KRW and Korea CPI; not US CPI]
 vom,solar,0,USD/MWh,2025,DOCUMENTED (none reported for RE),Moon et al. (2025),Tables 3-4 (no VOM or fuel cost for PV/WT),zero by source; not an invented value
 vom,onshore,0,USD/MWh,2025,DOCUMENTED (none reported for RE),Moon et al. (2025),Tables 3-4,
 vom,offshore,0,USD/MWh,2025,DOCUMENTED (none reported for RE),Moon et al. (2025),Tables 3-4,
@@ -33,3 +33,5 @@ contract_price_lag,onshore,3,years,,ASSUMPTION,author assumption,,
 contract_price_lag,offshore,4,years,,ASSUMPTION (informed by register),"award-to-COD: Nakwol 2023-12 -> 2025-12 (unit 1); Jeonnam 1 2022 -> 2025-05; Sinan Wui 2023-12 -> 2029-01 target",,0 tested
 inflation_kr,all,0.02,per year,,ASSUMPTION (central),"LBNL (2025) Table 2 inflation 2.0%; Korean CPI 2024-25 = +2.1% (OECD)",,1% and 3% tested
 lbnl_real_wacc,all,0.02450980392156854,"real, fraction",,DERIVED (Phase Two),(1.045/1.02)-1,,documented modelling assumption of LBNL; reference only
+lbnl_fx_krw_per_usd,all,1218.36,KRW per USD,2019-2023 average,DOCUMENTED (Korea-specific study),Moon et al. (2025),sec. 3.4.10 (Exchange rate),rate LBNL used to express Korean-won costs in USD; used to recover 2023 KRW
+lbnl_price_year,all,2023,year,,DOCUMENTED (Korea-specific study),Moon et al. (2025),sec. 3.4.3 (baseline year 2023),price year of LBNL OCC and FOM

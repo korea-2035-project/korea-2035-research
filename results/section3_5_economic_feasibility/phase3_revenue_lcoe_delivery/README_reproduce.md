@@ -30,8 +30,11 @@ pytest                                         # full suite
 
 ## Currency and price-year conversions
 - **USD to KRW.** 1,422.44 KRW/USD (OECD 2025 average; same as Phase One).
-- **2023 USD to 2025 USD.** ×1.0566, from BLS CPI-U (FRED CPIAUCNS) 2025 and 2023 annual means. The 2025 mean uses 11
-  months, because October 2025 was not published. The 2023→2024 factor matches OECD to 4 d.p.
+- **LBNL 2023 USD to 2025 USD (corrected 2026-11).** LBNL values are Korean-won-derived and expressed at 1,218.36
+  KRW/USD, so: ×1,218.36 → 2023 KRW; × Korea CPI 2025/2023 (1.0449) → 2025 KRW; ÷ 1,422.44 → 2025 USD. Factor
+  0.8950, computed in `phase3_lcoe.lbnl_conversion()`. The US CPI-U factor (×1.0566; the 2025 mean uses 11 months) is
+  kept only as a cross-check and is not applied. The trace is in `correction_2026-11/currency_conversion_trace.csv`;
+  the reconciliation is run with `python scripts/economics/phase3_correction_reconcile.py`.
 - **Nominal KRW to 2025 KRW.** OECD Korea CPI. 2026 prices are deflated at the assumed 2%, because no 2026 annual CPI
   exists yet.
 

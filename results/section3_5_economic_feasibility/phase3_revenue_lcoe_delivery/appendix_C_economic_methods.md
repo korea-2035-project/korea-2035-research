@@ -20,9 +20,9 @@ Units: CAPEX in USD/kW, FOM in USD/kW-yr and VOM in USD/MWh; 8.76 converts kW-ye
 | Input | Solar PV | Onshore wind | Offshore wind | Source |
 |---|---:|---:|---:|---|
 | CAPEX, international (USD/kW, 2025) | 667 | 976 | 2,931 | IRENA (2026), Fig. S1 |
-| CAPEX, Korea-specific (USD/kW, 2025) | 1,058 | 2,169 | 5,267 | Moon, Baik and Park (2025), §3.4.3, ×1.0566 US CPI-U 2023→2025 (2023 = 12-month mean; 2025 = mean of the 11 published months, October 2025 not published) |
+| CAPEX, Korea-specific (USD/kW, 2025) | 896 | 1,837 | 4,462 | Moon, Baik and Park (2025), §3.4.3. **Corrected 2026-11:** LBNL's 2023 USD values were converted from Korean won at 1,218.36 KRW/USD (§3.4.10), so they are taken back to 2023 KRW (×1,218.36), raised to 2025 KRW with Korea CPI (122.9221/117.6354 = 1.0449), and converted at 1,422.44 KRW/USD: factor 0.8950. The earlier ×1.0566 US CPI-U method (values 1,058 / 2,169 / 5,267) is superseded; see `correction_2026-11/` |
 | CAPEX, Korean offshore projects (USD/kW, 2025) | – | – | 4,550 | median of five projects (existing analysis) |
-| FOM (USD/kW-yr, 2025) | 30.6 | 48.6 | 110.9 | Moon, Baik and Park (2025), Table 3, converted to 2025 USD with the same 1.0566 factor |
+| FOM (USD/kW-yr, 2025) | 26.0 | 41.2 | 94.0 | Moon, Baik and Park (2025), Table 3, converted with the same corrected factor 0.8950 (used in every cost set, so global-cost results also change; superseded values 30.6 / 48.6 / 110.9) |
 | VOM (USD/MWh) | 0 | 0 | 0 | none reported for these technologies (*ibid.*, Tables 3–4) |
 | Capacity factor, central (low–high) | 0.150 (0.141–0.160) | 0.213 (0.174–0.229) | 0.30 (0.233–0.42) | annual model inputs (Table A1, B1.1–B1.3) |
 | Economic asset life (years) | 30 | 30 | 30 (25 tested) | Moon, Baik and Park (2025), Table 2 |

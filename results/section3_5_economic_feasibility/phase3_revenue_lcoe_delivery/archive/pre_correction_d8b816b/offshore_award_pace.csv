@@ -1,0 +1,9 @@
+award_year,projects,awarded_gw_in_register,basis
+2023,5.0,1.4307999999999998,register award dates on asset rows (incl. terminal); official 2024 total 1.886 GW includes Firefly 0.75 GW (terminal; award not held in its register row)
+2024,4.0,1.14,register award dates on asset rows (incl. terminal); official 2024 total 1.886 GW includes Firefly 0.75 GW (terminal; award not held in its register row)
+2025,4.0,0.685,register award dates on asset rows (incl. terminal); official 2024 total 1.886 GW includes Firefly 0.75 GW (terminal; award not held in its register row)
+2026,5.0,1.751,register award dates on asset rows (incl. terminal); official 2024 total 1.886 GW includes Firefly 0.75 GW (terminal; award not held in its register row)
+required pace if award-to-COD = 3 yr,,2.9405885254978172,"17.64 GW not yet milestone-supported, awarded 2027-2032; lead time from Jeonnam 1 (award 2022 -> COD 2025-05)"
+required pace if award-to-COD = 2 yr,,2.5205044504267002,"17.64 GW not yet milestone-supported, awarded 2027-2033; lead time from Yeonggwang Nakwol (award 2023-12 -> unit 1 COD 2025-12)"
+required pace if award-to-COD = 5 yr,,4.410882788246726,"17.64 GW not yet milestone-supported, awarded 2027-2030; lead time from Sinan Wui (award 2023-12 -> target COD 2029-01)"
+2026 offered (H1 1.8 GW awarded 1.786; H2 ~2.2 GW offered),,,MCEE/KEA 2026; H2 is the last RPS offshore auction; later volumes move to the contract market (no published volumes or prices)

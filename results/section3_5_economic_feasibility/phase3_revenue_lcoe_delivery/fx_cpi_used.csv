@@ -2,7 +2,12 @@ item,value,source,local_file,note
 "FX KRW per USD, 2025 annual average",1422.440833,OECD National Accounts Table 4 (archived Phase One),data/economics/raw/oecd_table4_kor_exchange_rates.csv,used for every USD->KRW conversion (2025 money)
 US CPI-U 2023 annual mean,304.7015833333333,BLS CPI-U NSA via FRED CPIAUCNS (12 months),data/economics/raw/phase3/fred_cpiaucns_monthly.csv,
 US CPI-U 2025 annual mean,321.943,BLS CPI-U NSA via FRED CPIAUCNS (11 months; Oct 2025 not published),data/economics/raw/phase3/fred_cpiaucns_monthly.csv,OECD US CPI ends 2024
-US CPI factor 2023 USD -> 2025 USD,1.056584598209341,derived,,applied to LBNL OCC and FOM
+US CPI factor 2023 USD -> 2025 USD,1.056584598209341,derived,,cross-check only; NOT applied to LBNL costs since the 2026-11 correction
+LBNL exchange rate KRW per USD (2019-23 avg),1218.36,Moon et al. (2025) sec. 3.4.10,data/economics/phase3/lcoe_inputs.csv,recovers 2023 KRW from LBNL 2023 USD
+Korea CPI 2023 (2015=100),117.6354,OECD (archived Phase One),data/economics/raw/oecd_cpi_kor_annual.csv,
+Korea CPI factor 2023 -> 2025,1.044941403693106,derived,,
+LBNL 2023 USD -> 2025 KRW,1273.1148086035325,derived: LBNL rate x Korea CPI factor,,
+LBNL 2023 USD -> 2025 USD (applied to LBNL OCC and FOM),0.8950212754497975,derived: / OECD 2025 FX,,correction 2026-11 (audit d8b816b)
 US CPI factor 2023 -> 2024 (FRED),1.0294952520485208,derived,,cross-check
 US CPI factor 2023 -> 2024 (OECD),1.0294951107252897,OECD (archived Phase One),data/economics/raw/oecd_cpi_usa_annual.csv,cross-check: must equal FRED factor to 4 d.p.
 Korea CPI 2025 (2015=100),122.9221,OECD (archived Phase One),data/economics/raw/oecd_cpi_kor_annual.csv,deflator for SMP history

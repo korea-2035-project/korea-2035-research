@@ -1,5 +1,8 @@
 # Economic Feasibility, Phase Three: cost recovery and verified financing for the accelerated 2035 pathway
 
+> **Superseded figures (2026-11 correction).** Korean- and global-cost LCOE, coverage and break-even values in this file use the superseded US-CPI conversion of LBNL costs. Current values are in `correction_2026-11/` (see `model_reconciliation_report.md`). The rest of the content is unchanged.
+
+
 **Research question.** Under what revenue, investment-cost and financing conditions could South Korea's accelerated
 renewable pathway recover its costs, and how much of the required project capacity is supported by independently
 verified financing evidence?

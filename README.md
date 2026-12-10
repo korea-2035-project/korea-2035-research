@@ -1,427 +1,210 @@
-# South Korea renewable electricity 2035: Phase 1 historical data infrastructure
+# Can South Korea reach 30% renewable electricity by 2035? Data, code and calculations
 
-> **Public release (December 2026): what is and is not in this repository**
->
-> - **Withheld third-party sources.** 39 publisher documents without confirmed redistribution rights (KNREC/KEA auction
->   notices, KPX EPSIS pages, law.go.kr and MOTIE/MCEE annexes, KEEI, KWEA, a Hankook Ilbo article and the LBNL/Moon et al.
->   paper), plus 15 plain-text extracts made from them, are not committed. Each is listed with its public URL, size and
->   SHA-256 hash in `data/restricted_sources.csv`. Run `python scripts/restore_restricted_sources.py` to download them and
->   verify that they are byte-identical to the files used in the analysis. Without them, the committed results remain
->   valid; tests that need a missing file report it as skipped.
-> - **Publisher data excluded from the start** (Ember, IRENA, KPX originals; see `.gitignore`) are retrieved with
->   `python -m korea2035.cli download`, as described below.
-> - **The essay is not included.** The manuscript and draft essay wording were removed from the repository and its history;
->   the essay is submitted separately. The analysis, results, audit and appendix evidence remain.
-> - **Commit identifiers.** History was rewritten once before publication. Documents and code cite the original 7-character
->   commit ids (e.g. `94bffbe`); each is kept as a Git tag pointing to the corresponding published commit, so
->   `git show 94bffbe` and the reproducibility checks work as written. Fetch tags with `git fetch --tags`.
+This repository holds the data, code and results behind my essay *"Can South Korea Achieve Its Target
+of 30% Renewable Electricity Generation by 2035? A Technological and Economic Assessment"*.
 
-This is the reproducible data pipeline for the UCL MSc essay *"Can South Korea Achieve Its
-Target of 30% Renewable Electricity Generation by 2035? A Technological and Economic
-Assessment."* Phase 1 builds the **observed 2000–2025 historical baseline** for renewable
-**generation share**, capacity and net additions, with full provenance. It contains no forecasting
-and no PyPSA modelling; those belong to later phases.
+It was written as an assignment for **BENV0090: Energy Systems (2026/27)**, part of the Energy Systems
+and Data Analytics programme at UCL (University College London).
 
-**Current status: `READY WITH OPEN DISCREPANCIES`.**
+The essay is submitted separately and is not included here. This repository lets a reader check where
+each number in the essay comes from and run the calculations again.
 
-| Dimension | Status |
-|---|---|
-| Data acquisition | **Complete.** Ember generation (2000–2025), IRENA installed capacity (official statistics extract 2026 H1, 2000–2025) and KPX validation tables (by-energy detail 2018–2025 only) are archived and verified. |
-| Integrity checks | 0 fail. Warnings are listed in the report. |
-| Open issues | 2, recorded in `config/study.yaml → open_issues`. They are not resolved by the data retrieval: (1) Ember 2025 solar generation growth (~1%) is inconsistent with IRENA capacity growth (+13.7%), cause not established; (2) Ember bioenergy generation is 33–54% above KPX. |
+**Author:** Korea 2035 Project · **Code licence:** MIT · **Data:** each publisher's own terms (see [Licence](#licence))
 
-Readiness becomes `COMPLETE` only after both open issues are resolved, or explicitly accepted with
-a documented reason. See `results/validation_report.md` for the full status.
+---
 
-## Quick start (Intel macOS, tested on macOS 12.5 x86_64)
+## Contents
+
+1. [Quick start: reproduce the essay in three commands](#1-quick-start)
+2. [Where to find each figure and table in the essay](#2-where-to-find-each-figure-and-table)
+3. [The `data/` and `code/` folders named in the appendices](#3-the-data-and-code-folders-named-in-the-appendices)
+4. [What the reproduction script does](#4-what-the-reproduction-script-does)
+5. [Sources: what is included and what is not](#5-sources-what-is-included-and-what-is-not)
+6. [How the repository is organised](#6-how-the-repository-is-organised)
+7. [Commit references in the essay](#7-commit-references-in-the-essay)
+8. [Licence and citation](#licence)
+
+---
+
+## 1. Quick start
+
+You need [Miniconda or Anaconda](https://docs.conda.io/) and Git. The analysis was run on Python 3.11
+(see Table C.3 in the essay for exact versions).
 
 ```bash
-conda create -n korea2035 python=3.11 -y      # or: conda env create -f environment.yml
+git clone https://github.com/korea-2035-project/korea-2035-research.git
+cd korea-2035-research
+git fetch --tags                      # the essay cites commits such as 94bffbe; these are kept as tags
+
+conda env create -f environment.yml   # creates an environment called korea2035
 conda activate korea2035
 pip install -e ".[dev]"
 
-python scripts/run_phase1.py                   # full pipeline: download → process → windows → figures → pytest → validate
-python scripts/run_phase1.py --notebook        # also execute notebooks/01_historical_baseline.ipynb
+python reproduce_essay.py             # downloads public data, runs the tests, re-runs every calculation
 ```
 
-### Individual stages
+If you are offline, or do not want to download anything, run `python reproduce_essay.py --offline`.
+It uses the copies of the data already stored in the repository.
 
-```bash
-python -m korea2035.cli download [--source ember|irena|kpx] [--refresh]
-python -m korea2035.cli process     # processed CSVs, cross-source discrepancies, IRENA hierarchy check,
-                                    # capacity reconciliation, indicative capacity factors
-python -m korea2035.cli windows     # results/window_comparison.csv (+ trend regression)
-python -m korea2035.cli figures     # results/figures/*.png|svg
-python -m korea2035.cli validate    # integrity checks + results/validation_report.md
-pytest
-```
+At the end the script prints a short summary. If it reports that **no result table changed**, every
+number in the essay has been reproduced from the code. It leaves the repository as it found it.
 
-### Behaviour of `download`
+You can also run a single part of the analysis. Each command is listed next to its section in the
+table below.
 
-- Each source reports one status: `downloaded`, `cached`, `manual_download_required` or `failed`.
-- Re-runs are offline and idempotent. They use the archived originals.
-- `--refresh` re-checks the publishers. It never overwrites an original: a changed file is stored
-  under a new SHA-suffixed name and registered.
+> **Note on Appendix C.5.** The essay's commands were written for the original working repository.
+> They work here unchanged. The only change is that SciPy, which the model needs but the original
+> `environment.yml` left out, is now declared (see `essay_supplement/code/REPRODUCIBILITY_DEPENDENCY_NOTE.txt`).
 
-### Exit codes
+---
 
-| Code | Meaning |
-|---|---|
-| `0` | Success. Missing non-mandatory sources produce an explicit `PARTIAL` banner. |
-| `1` | A mandatory stage failed, e.g. Ember unavailable, an integrity failure, or a bad import. |
-| `2` | Usage error |
+## 2. Where to find each figure and table
 
-## Manual imports
+The labels below are the ones used in the essay. Paths are relative to the top of this repository.
 
-### IRENA (automated; manual import is a fallback only)
+### Section 3: Original Analysis
 
-`download` retrieves IRENA's official **statistics extract** (`sources.yaml → irena.extract_url`,
-currently `IRENA_statistics_extract_2026H1.xlsx`). It verifies the file's country (KOR), metric
-(Electrical Capacity), unit (Megawatt) and years **before** archiving it unchanged.
+| Essay label | What it shows | Result file(s) | Script that produces it |
+|---|---|---|---|
+| **Section 3.1** and **Equations 1–3** | The 2035 requirement of 207.45 TWh (30% of projected generation) | `results/section3_1_historical_trend/growth_calculations.csv`; the 207.45 TWh figure is in `results/phase3_integrated_assessment/historical_vs_required_growth.csv` | `python scripts/build_section3_1_data.py`, `python scripts/run_integrated_assessment.py` |
+| **Figure 1** (Section 3.2) | Historical renewable share and the pathway to the 2035 target | `results/section3_1_historical_trend/renewable_share_2000_2035.csv`; printed version in `essay_supplement/figures/Figure_1_with_title_and_note.pdf` | `python scripts/build_section3_1_data.py` |
+| **Table 1** (Section 3.3) | Impact of electricity demand on the 2035 target | `results/phase3_integrated_assessment/historical_vs_required_growth.csv`, `demand_forecast_and_uncertainty.csv` | `python scripts/run_integrated_assessment.py` |
+| **Table 2** (Section 3.4) | Key parameters and construction rates in the capacity-expansion model | `results/section3_4_model_documentation/annual_construction_limits.csv`, `table_A1_technology_parameters.csv`; calculations in `essay_supplement/data/A1`–`A8` | `python scripts/run_integrated_assessment.py` |
+| **Figure 2** (Section 3.4) | Renewable generation under the five capacity-expansion scenarios | `results/phase3_integrated_assessment/optimisation_scenario_results.csv`, `feasibility_frontier.csv`; `results/section3_3_capacity_feasibility/figure_data.csv`; printed version in `essay_supplement/figures/Figure_2_with_title_and_note.pdf` | `python scripts/run_integrated_assessment.py` |
+| **Table 3** (Section 3.5) | Technological and economic comparison of renewable pathways | `results/section3_5_economic_feasibility/phase1_investment/incremental_investment.csv`, `scenario_capacity_comparison.csv` | `python scripts/economics/phase1_investment.py` |
+| **Table 4**, 8% real rows (Section 3.5) | Project economics: LCOE, levelised revenue, cost recovery and IRR | `results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/lcoe_results.csv`, `revenue_coverage.csv`, `breakeven_rate.csv` | `python scripts/economics/phase3_run_all.py` |
+| **Table 4**, 2.45% real rows (Section 3.5) | The same measures at Moon et al.'s (2025) financing cost | `results/section3_5_economic_feasibility/financing_sensitivity_moon2025/financing_sensitivity_results.csv` | `python scripts/economics/phase3_financing_sensitivity_moon2025.py` |
+| **Equations 8–9** | Definitions of LCOE and LROE | `essay_supplement/code/phase3_lcoe.py`, `phase3_revenue_benchmarks.py` | (code) |
+| **Table 5** (Section 3.6) | Renewable generation under adverse conditions (one-year offshore wind delay, 10% lower wind output) | `results/section3_6_combined_adverse/scenario_generation.csv`, `restoration_summary.csv` | `python scripts/section3_6_combined_adverse.py` |
+| **Table 6** (Section 3.6) | Project cost recovery under adverse economic conditions | `results/section3_6_combined_adverse/economic_viability.csv`; detail in `essay_supplement/data/D9_section3_6_economic_sensitivity.csv` | `python scripts/section3_6_combined_adverse.py` |
 
-- If the extract cannot be reached, `download` tries the IRENASTAT PxWeb API.
-- If that also fails, it reports `manual_download_required`.
+### Appendices
 
-Manual import accepts either the extract or a PxWeb export:
-
-```bash
-python -m korea2035.cli import-irena ~/Downloads/<file>.xlsx --version "<release name>"
-python scripts/run_phase1.py
-```
-
-When a new IRENA release is published:
-1. Update `extract_url`, `extract_filename`, `extract_sheet`, `extract_version` and
-   `publication_year` in `config/sources.yaml`.
-2. Run `download --source irena --refresh`. The old original is kept; the new file is archived
-   under a new SHA-suffixed name.
-
-How IRENA labels are mapped:
-- Every label has an explicit role in the hierarchy (`config/technology_mapping.yaml → irena`):
-  aggregate, component, subcomponent or excluded.
-- An unmapped label with a non-zero value makes validation fail.
-- `results/tables/irena_hierarchy_check.csv` checks every parent total against the sum of its
-  children.
-
-### KPX EPSIS (only if automated retrieval stops working)
-
-KPX pages embed the full annual table in the page. `download` archives the official HTML unchanged
-and parses it. If that fails:
-
-1. Open the page.
-   - by-energy pages: select the year.
-   - 060101: select the start and end years.
-2. Click **CSV** or **EXCEL**, then run:
-
-```bash
-python -m korea2035.cli import-kpx generation_by_energy <file> --year 2024   # one year per export
-python -m korea2035.cli import-kpx capacity_by_energy  <file> --year 2024
-python -m korea2035.cli import-kpx generation_by_source <file>               # one row per year
-```
-
-| Table | Page |
-|---|---|
-| 060102 generation by energy | https://epsis.kpx.or.kr/epsisnew/selectEkgeGepGesGrid.do?locale=eng&menuId=060102 |
-| 060101 generation by source | https://epsis.kpx.or.kr/epsisnew/selectEkgeGepTotChart.do?locale=eng&menuId=060101 |
-| 020702 capacity by energy | https://epsis.kpx.or.kr/epsisnew/selectEkfaFclFesGrid.do?locale=eng&menuId=020702 |
-
-## Phase 2: project pipeline and deployment feasibility (snapshot 2026-11)
-
-```bash
-python scripts/run_phase2.py        # p2-ingest (archive sources; offline when cached) -> p2-build
-python -m korea2035.cli p2-import gem-wind ~/Downloads/Global-Wind-Power-Tracker-February-2026.xlsx
-python -m korea2035.cli p2-import kea-table2 <file>    # user-downloaded files (forms/surveys are never bypassed)
-```
-
-The Phase 2 status is **PARTIAL**. Data acquisition is incomplete: KEA table 2 and the KEA 2025
-statistics are outstanding. All integrity checks pass (0 fail), with warnings for possible
-duplicates, material discrepancies and outstanding dependencies.
-
-Phase 3 suitability:
-- onshore wind: suitable;
-- offshore wind and solar: `unsuitable_pending_resolution`, until INV-OFFSHORE-2025 and INV-SOLAR-KEA-IRENA-2024 are resolved or explicitly accepted with a sensitivity treatment.
-
-Outputs:
-- data: `data/processed/phase2/2026-11/`;
-- reports, matrices and checks: `results/phase2/2026-11/`, including `phase2_validation_report.md`;
-- method: `research/phase2_methodology.md`;
-- definitions: `research/phase2_data_dictionary.md`;
-- source access and licences: `research/phase2_source_assessment.md`.
-
-### Audit snapshot `2026-11-audit`
-
-`config/phase2.yaml` now builds the coverage, verification and double-counting audit as a
-separate snapshot. The `2026-11` outputs are preserved and are hash-checked on every build.
-
-Each record's capacity falls into one of four buckets:
-- confirmed unique;
-- unresolved potential;
-- excluded duplicate;
-- unallocated umbrella programme.
-
-Only confirmed capacity enters scenarios.
-
-The audit tables and `audit_report.md` are in `results/phase2/2026-11-audit/audit/`. Methodology
-§11 explains them. The curated decisions are in `data/phase2/identity_decisions.csv` and
-`data/phase2/discovery_records.csv`.
-
-**Phase 2B (snapshot `2026-11-2b`).** Phase 2B is targeted evidence strengthening with an evidence cutoff
-of 2026-11-10:
-- project status is kept separate from award/offtake status;
-- project verification is kept separate from delivery verification;
-- identity decisions are versioned.
-
-Outputs, including `phase3_readiness.md`, are in `results/phase2/2026-11-2b/phase2b/`. The method is in
-methodology §12.
-
-**Project register.** Running `python scripts/build_project_register.py` writes
-`results/phase2/project_register_2026-11-audit.xlsx`. This nine-sheet workbook lists the projects
-themselves, built from the audited snapshot. Its dashboard figures are reconciled with the audit
-tables in `project_register_2026-11-audit.checks.csv`. The sheets are described in
-`research/phase2_data_dictionary.md`.
-
-Curated evidence lives in `data/phase2/evidence/`. Matching decisions are in
-`data/phase2/crosswalk.csv`, and reconciliation investigations in
-`data/phase2/investigations.csv`. Every curated quote is verified automatically against its
-archived original.
-
-## Phase 3A: data adequacy and integrated model design (assessment only)
-
-```bash
-python scripts/phase3a_assessment.py   # inventory, method matrix and suitability diagnostics (read-only on data)
-```
-
-Phase 3A judges which analytical methods the data can support. It produces no forecasts, final regressions,
-optimisation runs or Monte Carlo simulations.
-
-The deliverables are in `research/phase3a/`:
-- `phase3_data_inventory.csv`;
-- `phase3_method_suitability_matrix.csv`;
-- `time_series_diagnostic_plan.md`;
-- `econometric_model_assessment.md`;
-- `optimisation_model_specification.md`;
-- `uncertainty_analysis_plan.md`;
-- `phase3_integrated_research_design.md`.
-
-The diagnostic tables are in `results/phase3a/diagnostics/`.
-
-## Phase 3B: historical and statistical analysis
-
-```bash
-python scripts/run_phase3b.py   # decomposition, approved time-series counterfactuals, CFs, target cases, figures, Phase 3C inputs
-```
-
-Phase 3B applies only the methods approved in Phase 3A. Its 2035 paths are **historical-trend counterfactuals**,
-not predictions. There is no optimisation and no Monte Carlo.
-
-**Outputs:**
-- tables in `results/phase3b/`;
-- vector PDF figures, each with its plotted data as CSV, in `results/phase3b/figures/`;
-- in `research/phase3b/`: the report, the LaTeX captions, the bibliography, and `phase3c_empirical_inputs.csv`.
-
-The 11th Basic Plan's annual 2035 value (691.5 TWh, KEEI compilation of MOTIE 2025) is archived in
-`data/phase3b/evidence/`.
-
-## Integrated H1–H4 assessment
-
-```bash
-python scripts/run_integrated_assessment.py   # ~3 min: regressions, demand cases, evidence-constrained LP, uncertainty, indicative CAPEX
-```
-
-The assessment asks how much South Korea must accelerate renewable deployment beyond its historical
-performance, and whether its evidence-supported pipeline is sufficient under uncertainty in demand,
-delivery and performance.
-
-**Accounting bases.** Official/KPX accounting (2025: 57.29 TWh strict renewables / 593.57 TWh) is the
-principal basis. Ember is a separate sensitivity and is never mixed with KPX.
-
-**Annual LP (2026–2035).**
-- Named projects (Phase 2B tiers C1–C4) are optional commissioning variables within their eligibility
-  windows.
-- Annual installation limits apply to named and unnamed additions together.
-- Resource potential bounds Model A only.
-- Stage 1 minimises the shortfall. Stage 2 runs two independent objectives: minimum GW and minimum
-  indicative CAPEX.
-
-**Outputs:**
-- tables in `results/phase3_integrated_assessment/`, including `capacity_ledger.csv`;
-- six vector PDF figures, each with its plot CSV, in `results/phase3_integrated_assessment/figures/`;
-- the report, method documents and LaTeX files in `research/phase3_integrated_assessment/`.
-
-**Evidence.** New external evidence is archived in `data/phase3_integrated/evidence/`:
-- IRENA 2024 costs and capacity factors;
-- the 10th Basic Plan;
-- secondary-reported KEA potentials;
-- the cited Korean offshore capacity-factor assumption.
-
-**Status of the results.** They are conditional, scenario-based results, not forecasts. No
-commissioning probabilities are assigned, and economic feasibility beyond indicative CAPEX is unresolved.
-
-## Final findings validation
-
-```bash
-python scripts/validate_final_findings.py   # read-only over the committed integrated outputs; no optimisation
-```
-
-This step reconciles every headline result against the committed outputs. It runs no optimisation and changes no
-earlier output.
-
-**Outputs:**
-- tables in `results/phase3_final_validation/`:
-  - the reconciliation table;
-  - the definitive scenario comparison;
-  - acceleration thresholds by envelope;
-  - the weak-evidence breakdown;
-  - the evidence-to-claim matrix;
-  - hashes of the preserved outputs;
-- in `research/phase3_final_validation/`: the validation report, the hypothesis summary, essay interpretation notes
-  and the figure selection.
-
-**Read the validation report before citing integrated results.** It re-frames several headline figures:
-- **198.8 TWh** has no annual offshore limit, so it is an upper bound.
-- **1.30×** applies to one configuration only.
-- **USD 62–77 bn** is an unconstrained lower bound.
-
-It also flags two limitations:
-- **Commissioning delay:** the experiment cannot identify its effect.
-- **Statistical-coverage sensitivity:** it mixes Ember and KPX accounting bases.
-
-## Section 3.1 chart data (historical renewable-share trend)
-
-`scripts/build_section3_1_data.py` builds the data for the Section 3.1 graph in
-`results/section3_1_historical_trend/`. It does no modelling: it applies arithmetic to the archived Ember series, the
-11th Basic Plan figures and the 2035 NDC (archived in `data/section3_1/evidence/`).
-
-At the 2020–25 pace (0.69 pp/yr) the Ember-basis renewable share reaches about 17.4% in 2035, against 30%. That
-requires 1.95 pp/yr (about 2.8×). This is a trend extrapolation, not a forecast. The design agent's instructions are
-in `design_agent_handoff.md`; definitions and limitations are in `sources.md`. Tests: `tests/test_section3_1.py`.
-
-## Section 3.3 capacity-feasibility audit
-
-`scripts/audit_section3_3.py` audits the existing annual capacity-expansion LP (`src/korea2035/integrated/`) without
-changing it. It writes to `results/section3_3_capacity_feasibility/`.
-
-- **Reproduction.** It first runs the unmodified integrated runner in a sandbox (`KOREA2035_ROOT`) and byte-compares
-  every committed output (`reproduction_check.csv`). Reports are written only if all of them reproduce.
-- **Headline results.** At official demand (207.45 TWh required):
-  - historical rates: 102.7 TWh (`B-e1 sustained`);
-  - strict project evidence: 104.6 TWh (`C-C1 hist rates`);
-  - plan rates: 173.4 TWh (`B-e4 plan-implied`);
-  - expanded pipeline at plan limits: 179.5 TWh (`C-C4 plan rates`).
-- **Documents.**
-  - `model_audit.md`;
-  - `constraints_and_limitations.md`;
-  - `pypsa_korea_readiness.md` (an assessment only; PyPSA is not run);
-  - `design_agent_handoff.md`.
-- **Tests.** `tests/test_section3_3.py`.
-
-## Section 3.4 model documentation (appendix tables)
-
-`scripts/build_section3_4_documentation.py` writes `results/section3_4_model_documentation/`. It re-derives every
-value from `D.load()` and the scenario configurations, and changes no model code, data or validated output. The
-folder contains:
-- Tables A1–A3 (technology parameters and construction limits; project pipeline; scenarios and sensitivities), as
-  Markdown and full-precision CSV;
-- annual construction limits;
-- a parameter source register;
-- the formal LP formulation;
-- `reproducibility_README.md`;
-- the validation checks.
-
-`scripts/verify_fresh_clone_reproduction.py` clones the repository, recreates the git-ignored KPX inputs with
-`python -m korea2035.cli download --source kpx`, and byte-compares the model outputs. It needs network access.
-
-Tests: `tests/test_section3_4.py`.
-
-## Section 3.5 PyPSA-Korea integration: Stage One only
-
-`results/section3_5_pypsa_korea_integration/stage1_audit/` contains a **static** audit of the local PyPSA-KR
-(`5c20b27`) and pypsa-earth v0.3.0 repositories. It includes:
-- a reproducibility assessment: the baseline was **not run or validated**;
-- capability and data-gap assessments;
-- a classification of the scientific limitations;
-- a proposed plan for Stages Two and Three, which await approval.
-
-The inventories are generated by `scripts/stage1_pypsa_audit.py`, which is read-only on both repositories. Neither
-repository was modified, and no 2035 scenario was run. Tests: `tests/test_section3_5_stage1.py`.
-
-## Section 3.5 PyPSA-Korea integration: Stage Two (build and validation; no 2035 runs)
-
-`pypsa_korea/` holds the code for a **new** Korean hourly dispatch model on PyPSA 1.4 with HiGHS. It reuses PyPSA-KR's
-network intermediates and does not modify either original repository. Deliverables are in
-`results/section3_5_pypsa_korea_integration/stage2_validation/`; start with `stage2_gate_assessment.md`.
-- **Validation tolerances:** pre-registered in commit `9835b7d`, before the baseline was solved.
-- **Result:** the 2025 baseline was executed, but the pre-registered primary configuration fails validation because
-  of network data.
-- **2035 inputs:** prepared, not run.
-
-Tests: `tests/test_section3_5_stage2.py`.
-
-## Evidence chain
-
-You can trace any result back to its official source:
-
-**figure** (`results/figures/`) → **code** (`src/korea2035/figures.py`) → **processed CSV**
-(`data/processed/`) → **original file** (`data/raw/...`, SHA-256 in `data/sources.csv`) →
-**official URL** (`source_url` / `download_url` in `data/sources.csv`).
-
-`results/output_manifest.json` records, for every stage:
-- input and output SHA-256 hashes;
-- the producing script;
-- the Git revision;
-- the run timestamp;
-- the validation status.
-
-## Repository layout
-
-| Path | Contents |
-|---|---|
-| `config/` | `study.yaml` (years, windows, outputs, figures), `sources.yaml` (URLs, schema, HTTP policy), `technology_mapping.yaml` (label → category, renewable inclusion) |
-| `src/korea2035/download/` | `ember.py`, `irena.py` (PxWeb discovery + manual import), `kpx.py` (page archive + parser + manual import) |
-| `src/korea2035/processing/` | `generation.py`, `capacity.py` (IRENA hierarchy and hierarchy check), `baseline.py` (baseline, windows, OLS), `capacity_factors.py` (indicative solar/wind CF) |
-| `src/korea2035/validation/` | `schema.py`, `integrity.py`, `reconciliation.py`, `report.py` |
-| `src/korea2035/provenance.py` | Hashing, never-overwrite archive, source register, output manifest |
-| `data/raw/` | Publisher originals (git-ignored) and KPX consolidated CSVs (derived; git-ignored) |
-| `data/processed/` | Generation, capacity, baseline, discrepancies |
-| `data/supplemental_pre2000/` | Pre-2000 observations, descriptive only |
-| `results/` | Figures, window comparison, tables (`irena_hierarchy_check.csv`, `capacity_reconciliation.csv`, `capacity_factors.csv`, …), validation report, manifests |
-| `research/` | Methodology, data dictionary, model-repository record |
-| `references/` | `datasets.bib`, figure source notes |
-| `src/korea2035/phase2/` | Phase 2: `sources` (archive/import), `evidence` (ledger, quote verification), `projects` (crosswalk, milestones, stages, matrix), `reconcile`, `solar`, `scenarios`, `phase3_inputs`, `validation`, `pipeline` |
-| `config/phase2.yaml` | Phase 2 thresholds, stage and scenario rules, lead-time assumptions (each with a basis), snapshot id |
-| `data/phase2/` | Curated evidence, sources list, crosswalk, investigations, dependencies, Phase 2 source register |
-| `tests/` | pytest suite. Fixtures are **synthetic** (`tests/fixtures/README.md`). |
-
-## Licensing and publication safeguards
-
-**Code:** MIT. **Data:** remain under publisher terms.
-
-| Source | Licence status | Handling |
+| Essay label | Content | File(s) |
 |---|---|---|
-| Ember | CC-BY-4.0 | Raw file (≈16 MB) kept local because of its size |
-| KPX | Redistribution rights not verified | Originals and consolidated CSVs are git-ignored and kept locally for audit |
-| GEM trackers | CC BY 4.0 (stated in the workbooks) | Raw workbooks are kept local because of their size. Derived records are committed with attribution. |
-| data.go.kr GENCO datasets | Usage scope "제한 없음" (no restriction) | Raw files are kept local; derived records are committed |
-| MCEE/MOTIE releases | Government publications; KOGL Type 1 mark on the MCEE PDFs | Raw files are kept local; facts and quotes are committed with citations |
-| Press articles | Copyright of the publishers | Raw pages are kept local; only short quotes and extracted facts are committed |
-| IRENA | Attribution required; redistribution of the raw extract not verified | The original `.xlsx` is git-ignored and kept locally (SHA-256 in `data/sources.csv`). Processed KOR values are derived outputs. |
+| **Appendix A** (Tables A.1–A.10) | How the Table 2 figures were obtained | `essay_supplement/data/A1_…` to `A8_…` (Table A.10 lists them one by one) |
+| Table A.2 | 2025 outlook compared with observed capacity | `essay_supplement/data/A6_plan_vs_observed_2025_baseline.csv` |
+| Table A.4 / A.5 | Historical net additions and construction benchmarks | `essay_supplement/data/A4_…`, `A5_historical_construction_rate_statistics.csv` |
+| Table A.6 / A.7 | 11th Basic Plan capacity and the two modelled build rates | `essay_supplement/data/A1_plan_capacity_outlook.csv`, `A2_construction_rate_calculations.csv` |
+| Table A.8 | Total modelled additions, 2026–2035 | `essay_supplement/data/C2_annual_additions_plan_and_accelerated.csv`, `A7_wind_allocation_by_year_plan_and_accelerated.csv` |
+| Table A.9 | The 30.19% acceleration factor | `essay_supplement/data/A8_acceleration_factor_derivation.csv` |
+| **Appendix B** (Tables B.1–B.3) | Project register and offshore wind evidence | `essay_supplement/data/B1_project_register_full.csv` (all 386 records, 39 fields), `B2_…` (Table B.1), `B5_…` and `D10_…` (Table B.2), `B4_offshore_milestone_projects.csv` (Table B.3) |
+| **Appendix C** (Tables C.1–C.3) | Optimisation model, results and software | `essay_supplement/data/C1_scenario_results_resolved.csv` (Table C.2), `C5_software_versions.csv` (Table C.3), `C3_code_manifest.csv` and `C4_input_files_and_hashes.csv` (code and input hashes); model code in `src/korea2035/integrated/` (`optimise.py`, `analysis.py`) and `essay_supplement/code/` |
+| **Appendix D**, Table D.1 | Investment using IRENA 2025 costs | `essay_supplement/data/D1_investment_recomputed.csv` |
+| Table D.2 | Korean costs converted to 2025 US dollars | `essay_supplement/data/D2_korean_offshore_cost_observations_recomputed.csv`, `D3_currency_conversion_trace.csv` |
+| Table D.3 | Fixed-price auction revenue assumptions | `results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/contract_revenue_cases.csv` |
+| Table D.4 | Levelised revenue at 8% real | `essay_supplement/data/D5_levelised_revenue_derivation.csv`, `D11_post_contract_smp_real.csv` |
+| Table D.5 / D.6 | Cost recovery and IRR; results at 5%, 8% and 11% | `essay_supplement/data/D4_lcoe_lrev_recovery_irr_recomputed.csv`, `D7_sensitivities_8pct_from_model.csv` |
+| D.5 (text) | Offshore wind financing evidence | `essay_supplement/data/D10_offshore_financing_status_2026-11-19.csv` |
+| D.6 (text) | Independent checks of the economic model | `essay_supplement/data/D6_independent_vs_model_comparison.csv`, `F1_numerical_consistency_audit.csv` |
+| **Appendix E** (Table E.1) | Complete 386-record project register | `essay_supplement/data/B1_project_register_full.csv` |
 
-Before any public release:
-- Confirm KPX/IRENA terms.
-- Review `cross_source_discrepancies.csv`, which contains KPX values.
-- Review the IRENA-derived processed outputs (`korea_capacity_2000_2025.csv`, the baseline capacity
-  columns, `capacity_reconciliation.csv`, `irena_hierarchy_check.csv`) against IRENA's terms of use.
+---
 
-The repository is local only. Nothing has been pushed or published, and no DOI exists yet.
+## 3. The `data/` and `code/` folders named in the appendices
 
-## Read the limitations
+The appendices refer to files such as `data/B1_project_register_full.csv` and
+`code/REPRODUCIBILITY_DEPENDENCY_NOTE.txt`. These came from the ZIP that accompanied the essay. In this
+repository they are in **[`essay_supplement/`](essay_supplement/)**, so:
 
-See `research/data_methodology.md`, §5:
-- Ember 2025 solar generation growth (~1%) is inconsistent with IRENA capacity growth (+13.7%);
-  the cause is not established. The indicative solar capacity factor falls to 15.2% in 2025,
-  against 17–18% in 2018–2024.
-- Ember and KPX bioenergy differ materially.
-- KPX-by-energy tables are utility-only (self-generation excluded).
-- OLS trends and capacity factors are descriptive and are not forecasts or model inputs.
-- IRENA has no 1999 value, so 2000 net capacity additions are NA.
+- `data/…` in the essay is `essay_supplement/data/…` here
+- `code/…` in the essay is `essay_supplement/code/…` here
 
-The existing PyPSA repositories are recorded (not modified) in `research/model_repositories.md`.
+The files are the same as those in the ZIP. `essay_supplement/data/Appendix_tables_publication_ready.md`
+shows every appendix table in readable form, and the `Part_A` to `Part_G` notes explain how each was
+built and checked. `research_package_README.md` describes the package as a whole.
+
+---
+
+## 4. What the reproduction script does
+
+`reproduce_essay.py` follows the order of the essay:
+
+1. **Data.** It downloads the national statistics from Ember, IRENA and KPX and rebuilds the cleaned
+   2000–2025 series. It then compares them, value by value, with the published versions.
+2. **Checks.** It runs the automated test suite (286 tests). The tests check the data, the model and
+   the published results.
+3. **Analysis.** It re-runs the six steps listed in Section 2: Section 3.1–3.2, Sections 3.3–3.4,
+   Table 3, Table 4 (both parts) and Tables 5–6. After each step it records whether any result
+   table changed.
+
+Text reports record the date and code version of each run, so those lines always differ. They are not
+counted as changes.
+
+A full run takes several minutes. Most of that time goes on the download and the test suite.
+
+---
+
+## 5. Sources: what is included and what is not
+
+Almost everything needed is here:
+
+- **National statistics.** The archived Ember yearly electricity release (CC BY 4.0) is included, so
+  Figure 1 can be rebuilt offline. IRENA and KPX statistics are downloaded by the script.
+- **Korean public-sector documents.** These are archived copies of auction notices from the Korea
+  Energy Agency (KNREC), RPS rules, law.go.kr pages and KPX EPSIS price tables. They are in
+  `data/economics/raw/` and `audit/economic_feasibility_2026-11/sources/`. They are included because
+  some of the live pages have since changed. The archived copies are the versions the essay used.
+- **Project register evidence.** This is in `data/phase2/` and `essay_supplement/data/B1_…`.
+
+**Six third-party documents are not included**, because I could not confirm that they may be
+redistributed. They are a Hankook Ilbo news article, reports from KWEA and KEEI, the 10th Basic Plan
+document (MOTIE), and a Lawrence Berkeley National Laboratory report on Korean electricity costs, with
+its text extract. All published results
+already contain the figures taken from them, so the results do not depend on having them.
+
+To fetch them from their publishers and check that they match the originals, run:
+
+```bash
+python scripts/restore_restricted_sources.py
+```
+
+Each one is listed with its web address and SHA-256 fingerprint in `data/restricted_sources.csv`.
+One of them, the Hankook Ilbo page, has been edited by the publisher since it was archived. It cannot
+be restored in its original form. It was used only as background evidence, not in any calculation.
+Tests that need a missing document are reported as *skipped*, not failed.
+
+---
+
+## 6. How the repository is organised
+
+| Folder | What is in it |
+|---|---|
+| [`essay_supplement/`](essay_supplement/) | The `data/`, `code/` and figure files cited in the essay's appendices |
+| [`scripts/`](scripts/) | The scripts that produce each result (see Section 2) |
+| [`src/korea2035/`](src/korea2035/) | The Python package: data download and cleaning, the project register, the capacity-expansion model (`integrated/optimise.py`) and the economic calculations |
+| [`results/`](results/) | Every output table and report, in one folder per essay section (`section3_1_…` to `section3_6_…`), plus the earlier integrated-assessment phases |
+| [`data/`](data/) | Raw sources (where they may be shared), processed national series and the project register evidence |
+| [`config/`](config/) | Study settings, source addresses and technology mapping |
+| [`audit/`](audit/) | Independent checks of the economic results and their source documents |
+| [`research/`](research/) | Method notes and the model formulation |
+| [`tests/`](tests/) | Automated tests (`pytest`) |
+| [`docs/development_log.md`](docs/development_log.md) | Detailed technical notes written while the pipeline was being built |
+| `reproduce_essay.py` | The one-command reproduction described above |
+
+`pypsa_korea/` and `results/section3_5_pypsa_korea_integration/` record a PyPSA-Korea network model
+that was tried and then set aside because it failed validation, as noted under Model limitations in
+Appendix C. It is not used for any result in the essay.
+
+---
+
+## 7. Commit references in the essay
+
+Appendix C.5 cites code revisions `94bffbe` (the optimisation model) and `c9f04a9` (the corrected
+economic verification). The repository history was tidied once before publication, so these
+identifiers are kept as Git tags. After `git fetch --tags`, commands such as `git show 94bffbe` work as
+written in the essay.
+
+---
+
+<a id="licence"></a>
+## Licence and citation
+
+The code is released under the [MIT licence](LICENSE). Data from third parties (Ember, IRENA, KPX, the
+Korea Energy Agency and others) remain under their publishers' terms and should be cited to them.
+
+To cite this repository, use [`CITATION.cff`](CITATION.cff), or GitHub's "Cite this repository" button:
+
+> Korea 2035 Project (2026). *South Korea 2035 renewable electricity assessment: data, code and calculations*.
+> Assignment for BENV0090: Energy Systems (2026/27), Energy Systems and Data Analytics, UCL.
+> https://github.com/korea-2035-project/korea-2035-research

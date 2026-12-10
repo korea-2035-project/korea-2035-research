@@ -67,7 +67,8 @@ def main() -> int:
 
     env = dict(os.environ, PYTHONPATH=str(REPO / "src") + os.pathsep + os.environ.get("PYTHONPATH", ""))
     failed = []
-    for label, cmd in ([] if a.offline else DATA_STEPS) + ANALYSIS_STEPS:
+    steps = DATA_STEPS[1:2] if a.offline else DATA_STEPS  # offline: rebuild the cleaned series only
+    for label, cmd in steps + ANALYSIS_STEPS:
         if not run(label, cmd, env):
             failed.append(label)
 

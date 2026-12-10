@@ -22,6 +22,9 @@ config/local.yaml
 data/raw/ember/*
 !data/raw/ember/.gitkeep
 !data/raw/ember/*.meta.json
+# The Ember release archived on 2026-11-09 is published here (CC BY 4.0, attribution: Ember) so that
+# Figure 1 and Section 3.2 can be reproduced exactly; Ember has since issued newer releases.
+!data/raw/ember/release_generation_yearly_global__08932763076f.csv
 data/raw/irena/*
 !data/raw/irena/.gitkeep
 !data/raw/irena/*.meta.json

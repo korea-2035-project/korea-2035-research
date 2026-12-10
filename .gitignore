@@ -46,22 +46,15 @@ data/raw/phase2/**
 !data/raw/phase2/**/*.meta.json
 
 # --- Third-party documents without confirmed redistribution rights (2026-12) ---
-# Kept local only. Each is listed with URL + SHA-256 in data/restricted_sources.csv;
+# Kept local only. (Korean public-sector notices, rules and EPSIS pages ARE published; see README.)
+# Each is listed with URL + SHA-256 in data/restricted_sources.csv;
 # restore with: python scripts/restore_restricted_sources.py
-data/economics/raw/epsis_040201_smp_monthly.html
 data/economics/raw/lbnl_*.pdf
-data/economics/raw/phase3/knrec_*
-data/economics/raw/phase3/rps_guideline_annex2_rec_weights.pdf
-data/economics/raw/phase3/lawgo_headers.txt
-data/economics/raw/phase3_verification/annex2_*
-data/economics/raw/phase3_verification/knrec_*
-data/economics/raw/phase3_verification/lawgo_*
+audit/economic_feasibility_2026-11/sources/text/lbnl_*
 data/phase3_integrated/evidence/raw/hankookilbo_*/*.html
 data/phase3_integrated/evidence/raw/kwea_*/*.pdf
 data/phase3_integrated/evidence/raw/motie_bp10_*/*.pdf
 data/phase3b/evidence/raw/keei_wemi_*/*.pdf
-audit/economic_feasibility_2026-11/sources/text/*
-!audit/economic_feasibility_2026-11/sources/text/IRENA_*
 *.part
 *.mismatch
 

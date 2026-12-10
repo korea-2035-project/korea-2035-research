@@ -4,10 +4,11 @@
     python reproduce_essay.py            # full run: download data, re-run all steps, run the tests
     python reproduce_essay.py --offline  # skip the downloads (data already in place)
 
-Each step is printed with the part of the essay it supports. At the end the script reports
-which committed result tables (CSV files) changed. If none changed, the numbers in the essay
-were reproduced exactly. Text reports also record the date and code revision of the run, so
-those lines are expected to differ and are not counted.
+Each step is printed with the part of the essay it supports. The automated tests run first,
+against the published results. The analysis is then re-run and the script reports which
+committed result tables (CSV files) changed. If none changed, the numbers in the essay were
+reproduced exactly. Text reports also record the date and code revision of each run, so those
+lines are expected to differ and are not counted.
 
 Python 3.11 with the packages in environment.yml plus SciPy is required (see README.md).
 """
@@ -42,9 +43,11 @@ ANALYSIS_STEPS = [
      [PY, "scripts/economics/phase3_financing_sensitivity_moon2025.py"]),
     ("Section 3.6, Tables 5-6: adverse technological and economic conditions",
      [PY, "scripts/section3_6_combined_adverse.py"]),
-    ("Checks: automated tests of the data, model and results",
-     [PY, "-m", "pytest", "-q", "-p", "no:cacheprovider"]),
 ]
+# Run before the re-run: the tests check the published results, and a re-run stamps new dates
+# and code revisions into text reports.
+TEST_STEP = ("Checks: automated tests of the published data, model and results",
+             [PY, "-m", "pytest", "-q", "-p", "no:cacheprovider"])
 
 
 def run(label: str, cmd: list[str], env: dict) -> bool:
@@ -68,7 +71,7 @@ def main() -> int:
     env = dict(os.environ, PYTHONPATH=str(REPO / "src") + os.pathsep + os.environ.get("PYTHONPATH", ""))
     failed = []
     steps = DATA_STEPS[1:2] if a.offline else DATA_STEPS  # offline: rebuild the cleaned series only
-    for label, cmd in steps + ANALYSIS_STEPS:
+    for label, cmd in steps + [TEST_STEP] + ANALYSIS_STEPS:
         if not run(label, cmd, env):
             failed.append(label)
 
@@ -80,8 +83,12 @@ def main() -> int:
         print(f"{len(changed)} committed result table(s) differ from the published version:\n  - "
               + "\n  - ".join(changed))
         print("Inspect the differences with: git diff -- results/")
+    elif failed:
+        print("The steps that completed left every committed result table unchanged.")
     else:
-        print("All committed result tables are unchanged: the essay's numbers were reproduced exactly.")
+        print("Every step completed and all committed result tables are unchanged:\n"
+              "the numbers reported in the essay were reproduced exactly.")
+    print("To return the repository to its published state afterwards: git checkout -- .")
     return 1 if failed or changed else 0
 
 

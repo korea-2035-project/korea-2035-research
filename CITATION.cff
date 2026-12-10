@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Can South Korea Achieve Its Target of 30% Renewable Electricity Generation by 2035? Data, models and calculations"
+type: software
+authors:
+  - name: "Korea 2035 Project"
+    affiliation: "University College London"
+date-released: 2026-12-10
+repository-code: "https://github.com/korea-2035-project/korea-2035-research"
+license: MIT
+keywords:
+  - South Korea
+  - renewable electricity
+  - capacity expansion
+  - levelised cost of electricity
+  - BENV0090

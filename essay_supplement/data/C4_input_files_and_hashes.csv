@@ -1,0 +1,13 @@
+input,path,status,sha256
+KPX generation by source 2000-2025 (total generation),data/raw/kpx/kpx_generation_by_source_2000_2025.csv,git-ignored; recreate with `python -m korea2035.cli download --source kpx`,18bf439823a49d0561f7b381b4199add8f36a877ec0b348ae6976eca3d1703b5
+KPX generation by energy 2000-2025 (renewable components),data/raw/kpx/kpx_generation_by_energy_2000_2025.csv,git-ignored; as above,80cd989c6d6c828cf1f21be927fbf38196637de53af58ec4905974a2bd24187c
+Historical baseline (Ember generation + IRENA capacity),data/processed/korea_historical_baseline_2000_2025.csv,tracked,6011cd0c0b222e076628a402c33fbd2fdb31ea543fe4c7d2e0ffa2743569f0f0
+IRENA installed capacity by technology,data/processed/korea_capacity_2000_2025.csv,tracked,6deb6424353ac89787980334001e2f7169c1a7883fd946787a5ad395153ec264
+Cross-source discrepancies (KPX series for CFs),data/processed/cross_source_discrepancies.csv,tracked,980ef3c600b974d15727f8ae060b2b19f09ce2c445ff08920716bd662501f2d0
+Government plan points (11th Basic Plan capacity outlook),data/phase2/evidence/manual_evidence.csv,tracked,b6dd2a4818b7c5b15d7d3c7f0cfb77cb1c900de5d6f4f708675fed54e4b39d94
+Demand / total-generation cases,data/phase3b/evidence/evidence_phase3b.csv,tracked,84c9a6e28aafea7d68cdb2c99af815a39ad7ed4b1aa570ab89688e862e62a062
+"Integrated evidence (CF offshore, costs, potentials)",data/phase3_integrated/evidence/evidence_integrated.csv,tracked,d91753d79e4f84ad8f3456ac78fa31b18a6c6e0c378a4dab11111de997fcb84e
+Project eligibility and commissioning years,data/processed/phase2/2026-11-2b/scenario_project_assignments.csv,tracked,ad68197f36120ba20e08bda8a3f5a55616173ccf0fa3a380ab160dce0da633c6
+Project register,data/processed/phase2/2026-11-2b/projects.csv,tracked,dd4902bc281b687c6aebc5986a5cca7dff3a9d7df64f769bc10420118f31b232
+Project delivery classification,results/phase2/2026-11-2b/phase2b/project_classification.csv,tracked,71beec58a1bd665e50d078d39e3f096eb81e0b27a494b620143ce9842f34a6f1
+Project costs (Korean offshore),data/processed/phase2/2026-11-2b/project_costs.csv,tracked,a242c3429416e05ce7974ae8894d0b4c9cdaba3b2598d34b7f0b2ae518f7831c

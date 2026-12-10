@@ -1,0 +1,5 @@
+group,period,formula,inputs_gw,divisor_years,rate_gw_per_yr,rounded,years_applied_in_model,capacity_implied_by_model_gw
+Solar PV,2026-2030,(K2030 - K2025) / 5,55.7 - 32.0 = 23.7,5,4.74,4.74,2026-2030 (5),23.700000000000003
+Solar PV,2031-2035,(K2036 - K2030) / 6,72.9 - 55.7 = 17.2,6,2.866666666666667,2.87,2031-2035 (5),14.333333333333336
+Wind (onshore + offshore combined),2026-2030,(K2030 - K2025) / 5,18.3 - 3.0 = 15.3,5,3.06,3.06,2026-2030 (5),15.3
+Wind (onshore + offshore combined),2031-2035,(K2036 - K2030) / 6,35.5 - 18.3 = 17.2,6,2.8666666666666667,2.87,2031-2035 (5),14.333333333333334

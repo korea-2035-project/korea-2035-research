@@ -1,0 +1,14 @@
+component,version
+Python,3.11.13
+Platform,macOS-10.16-x86_64-i386-64bit
+numpy,2.4.6
+pandas,2.3.3
+scipy,1.17.1
+statsmodels,0.15.0
+matplotlib,3.11.2
+openpyxl,3.1.5
+pypdf,7.0.0
+PyYAML,6.0.3
+requests,2.34.2
+pytest,8.4.2
+Solver,HiGHS via scipy.optimize.linprog(method='highs')

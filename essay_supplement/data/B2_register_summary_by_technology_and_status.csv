@@ -1,0 +1,17 @@
+technology,status,projects,capacity_mw
+Offshore wind,auction award,15,4176.0
+Offshore wind,construction confirmed,2,754.8
+Offshore wind,construction start announced (not yet confirmed),1,76.0
+Offshore wind,no award or construction milestone,77,35877.1
+Offshore wind,operating by 2025 (baseline),4,286.08
+Offshore wind,withdrawn / cancelled / failed award,59,27979.0
+Onshore wind,Cancelled / shelved / withdrawn,20,1024.8
+Onshore wind,Operational by end-2025,48,1525.6
+Onshore wind,Pipeline (not operating),73,4170.4
+Onshore wind,Status unknown,6,159.605
+Solar PV (utility-scale),Cancelled / shelved / withdrawn,18,2043.0
+Solar PV (utility-scale),Operational by end-2025,27,2210.3
+Solar PV (utility-scale),Pipeline (not operating),18,3183.0
+Solar PV (utility-scale),Status unknown,2,55.0
+Wind (on/offshore not identified),Cancelled / shelved / withdrawn,1,400.0
+Wind (on/offshore not identified),Pipeline (not operating),1,2000.0

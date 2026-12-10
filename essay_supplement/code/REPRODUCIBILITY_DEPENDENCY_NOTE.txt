@@ -1,0 +1,1 @@
+SciPy >=1.11 is required by the LP (scipy.optimize.linprog with HiGHS) and the financial IRR root finder (scipy.optimize.brentq). The supplied environment.yml and pyproject.toml omit it. For the original repository, declare scipy>=1.11 in dependencies. The original agent used SciPy 1.17.1. Do not alter the archived originals in this Overleaf snapshot.

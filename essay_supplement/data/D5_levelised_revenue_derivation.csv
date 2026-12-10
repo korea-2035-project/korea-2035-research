@@ -1,0 +1,4 @@
+technology,revenue_case,contract_price_nominal_krw_mwh,price_set_year,lag_to_first_output_yr,real_price_first_operating_year_krw_mwh_2025,real_price_contract_year_20_krw_mwh_2025,post_contract_real_smp_krw_mwh_2025,lrev_krw_mwh_8pct,lrev_usd_mwh_8pct
+Solar PV,"SOL-AWARD-W1.0 (observed award average, w=1.0)",146920.0,2026,1,141214.91733948482,96934.26300023118,129378.22679601848,124293.63078234068,87.38052782146241
+Onshore wind,"ONS-CEIL-UB (2025 H2 ceiling, w=1.2)",179345.2,2025,3,169000.9875538066,116007.47628847674,129378.22679601848,145494.77015132742,102.28528791912669
+Offshore wind,"OFF-CEIL-UB (2026 H1 ceiling, w=2.5)",298547.5,2026,4,270403.6689476968,185613.39592042216,129378.22679601848,222866.3582902188,156.67882496046062

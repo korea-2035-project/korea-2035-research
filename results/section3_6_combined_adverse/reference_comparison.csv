@@ -1,0 +1,29 @@
+area,item,preliminary_reference,recomputed,difference,agrees_to_reference_rounding,explanation
+technological,One-year offshore delay: RE 2035 (TWh),197.64,197.6418966664924,0.001896666492427812,True,agrees within the rounding of the reference value
+technological,One-year offshore delay: share (%),28.58,28.58161918532067,0.0016191853206706242,True,agrees within the rounding of the reference value
+technological,10% lower wind output: RE 2035 (TWh),198.54,198.54345957078692,0.003459570786930044,True,agrees within the rounding of the reference value
+technological,10% lower wind output: share (%),28.71,28.711997045666944,0.0019970456669433645,True,agrees within the rounding of the reference value
+technological,Combined technological stress: RE 2035 (TWh),189.72,189.71616747063007,-0.003832529369930171,True,agrees within the rounding of the reference value
+technological,Combined technological stress: share (%),27.44,27.435454442607384,-0.0045455573926176385,True,agrees within the rounding of the reference value
+technological,Combined technological stress: shortfall (TWh),17.73,17.73383252936992,0.003832529369919513,True,agrees within the rounding of the reference value
+restoration,Option A: additional solar (GW),6.41,6.409625941601354,-0.0003740583986457935,True,agrees within the rounding of the reference value
+restoration,Option A: additional onshore (GW),2.87,2.871111992735313,0.0011119927353129277,True,agrees within the rounding of the reference value
+restoration,Option A: additional offshore (GW),2.24,2.2447809008914006,0.004780900891400375,True,agrees within the rounding of the reference value
+restoration,Option A: total additional (GW),11.53,11.52551883522807,-0.004481164771929613,True,agrees within the rounding of the reference value
+restoration,"Option A: additional investment, mixed benchmark (US$ bn)",17.29,17.291686009265902,0.0016860092659030101,True,agrees within the rounding of the reference value
+restoration,Option A: further acceleration above accelerated pathway (%),14.8,14.787439361496668,-0.012560638503332555,True,agrees within the rounding of the reference value
+restoration,Option A: total multiplier vs government plan,1.4944,1.494434203911619,3.420391161901293e-05,True,agrees within the rounding of the reference value
+restoration,Option B: total additional (GW),12.62,12.624327387926881,0.004327387926881698,True,agrees within the rounding of the reference value
+restoration,"Option B: additional investment, mixed benchmark (US$ bn)",10.15,10.151947063118058,0.0019470631180578124,True,agrees within the rounding of the reference value
+restoration,Option B: further acceleration above accelerated pathway (%),16.2,16.197229674382662,-0.002770325617337477,True,agrees within the rounding of the reference value
+investment,"Accelerated pathway, mixed benchmark (US$ bn)",151.62,151.61843538446684,-0.0015646155331694445,True,agrees within the rounding of the reference value
+investment,"Restored pathway Option A, mixed benchmark (US$ bn)",168.91,168.91012139373274,0.00012139373274067111,True,agrees within the rounding of the reference value
+investment,"Restored Option A above government plan, mixed benchmark (US$ bn)",52.45,52.452053205143315,0.002053205143312198,True,agrees within the rounding of the reference value
+economics,Solar PV recovery at 8% real (%),109.0,108.94462049984988,-0.05537950015012427,True,agrees within the rounding of the reference value
+economics,Solar PV recovery at 2.45% real (%),165.0,164.97967120308323,-0.020328796916771807,True,agrees within the rounding of the reference value
+economics,Onshore stressed recovery at 8% real (%),72.0,71.7179815283649,-0.28201847163509797,True,agrees within the rounding of the reference value
+economics,Onshore stressed recovery at 2.45% real (%),112.0,112.18912295366451,0.1891229536645085,True,agrees within the rounding of the reference value
+economics,Offshore stressed recovery at 8% real (%),60.0,59.577159651543255,-0.4228403484567451,True,agrees within the rounding of the reference value
+economics,Offshore stressed recovery at 2.45% real (%),90.0,89.51682214647559,-0.4831778535244098,True,agrees within the rounding of the reference value
+economics,Offshore stressed break-even real IRR (%),1.07,1.070563815733884,0.0005638157338838656,True,agrees within the rounding of the reference value
+economics,Offshore unstressed (Korean median) break-even real IRR (%),5.14,5.136742958747073,-0.0032570412529269177,True,agrees within the rounding of the reference value

@@ -69,3 +69,7 @@ audit/economic_feasibility_2026-11/sources/text/*
 results/appendix_package_*/essay_text_extracted_*.txt
 results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/essay_integration/manuscript/
 results/section3_5_economic_feasibility/phase3_revenue_lcoe_delivery/essay_integration/baseline/
+
+# Section 3.6 essay-draft outputs written by scripts/section3_6_combined_adverse.py (not published)
+results/section3_6_combined_adverse/section3_6_essay_draft.md
+results/section3_6_combined_adverse/section3_6_overleaf.tex

@@ -1,0 +1,89 @@
+area,check,result,detail
+baseline,Total 2035 generation fixed at 691.5 TWh; target = 30% = 207.45 TWh,PASS,e_2035 = 691.5; target = 207.450000
+baseline,Accelerated pathway delivers 207.45 TWh (LP and independent recomputation),PASS,recomputed 207.4499990 TWh; LP 207.4499990
+baseline,Construction multiplier m* = 1.3019144 (30.19% above government-plan rates),PASS,m* = 1.301914401 (30.19%)
+baseline,Additional Solar PV 2026-2035 = 49.516 GW,PASS,49.5161 GW
+baseline,Solar PV capacity factor = 0.150208,PASS,0.1502084
+baseline,Additional Onshore wind 2026-2035 = 15.935 GW,PASS,15.9354 GW
+baseline,Onshore wind capacity factor = 0.212784,PASS,0.2127841
+baseline,Additional Offshore wind 2026-2035 = 22.645 GW,PASS,22.6446 GW
+baseline,Offshore wind capacity factor = 0.3,PASS,0.3000000
+baseline,Re-solved accelerated schedule equals committed Phase One annual_capex.csv,PASS,
+baseline,Accelerated schedule fills m* x caps in every year (zero construction headroom),PASS,max |slack| = 3.1e-06 GW
+baseline,Unnamed offshore admissible only from 2030 (model rule),PASS,
+baseline,"2035 additions weighted 0.5 (half-year), 2026-2034 weighted 1",PASS,
+technological,T0: sum of technology generation + fixed renewables equals P5.gen,PASS,
+technological,D1: sum of technology generation + fixed renewables equals P5.gen,PASS,
+technological,C-wind: sum of technology generation + fixed renewables equals P5.gen,PASS,
+technological,X: sum of technology generation + fixed renewables equals P5.gen,PASS,
+technological,Combined stress calculated directly; interaction equals analytic +(1 - 0.9) x delay loss,PASS,interaction +0.9808 TWh = 0.1 x 9.8081
+technological,Combined stress is NOT the sum of single effects (interaction non-zero),PASS,sum of singles -18.7146 vs combined -17.7338
+technological,Delay loss = 8.76 x CF_off x 0.5 x (add_2034 + add_2035),PASS,
+technological,Delay shifts only offshore; built capacity unchanged; operating + deferred = built,PASS,
+technological,"CF reduction is relative (x 0.9): onshore 0.191506, offshore 0.27",PASS,
+technological,Phase Two/Phase Five D1 reconciles (delay_sensitivity.csv),PASS,
+technological,Phase Five C-wind reconciles (technological_sensitivity.csv),PASS,
+investment,Korean offshore median: model input equals Phase One derivation (2025 USD/kW),PASS,4550.2259 vs 4550.2259
+investment,IRENA 2025 unit costs identical in Phase One and LCOE inputs (2025 USD/kW),PASS,
+restoration,A: P5.restore solved,PASS,solved
+restoration,A: independent LP (dm as decision variable) reproduces m_r,PASS,restore 1.49443420; independent 1.49443420
+restoration,A: independent min-GW allocation equals restore() allocation,PASS,
+restoration,A: min-CAPEX at the same multiplier gives the same allocation (allocation forced at minimum acceleration),PASS,max |difference| = 2.70e-08 GW
+restoration,"A: restored 2035 RE >= 207.45 TWh (independent recomputation with P5.gen, stressed CF + delay)",PASS,207.450000 TWh
+restoration,A: no restoration additions before 2027; no offshore before 2030; only permitted technologies,PASS,
+restoration,A: every year within m_r x plan caps,PASS,
+restoration,B: P5.restore solved,PASS,solved
+restoration,B: independent LP (dm as decision variable) reproduces m_r,PASS,restore 1.51278847; independent 1.51278847
+restoration,B: independent min-GW allocation equals restore() allocation,PASS,
+restoration,B: min-CAPEX at the same multiplier gives the same allocation (allocation forced at minimum acceleration),PASS,max |difference| = 2.70e-08 GW
+restoration,"B: restored 2035 RE >= 207.45 TWh (independent recomputation with P5.gen, stressed CF + delay)",PASS,207.450000 TWh
+restoration,B: no restoration additions before 2027; no offshore before 2030; only permitted technologies,PASS,
+restoration,B: every year within m_r x plan caps,PASS,
+economics,"Moon et al. real rate = Fisher(4.5% nominal, 2% inflation) = model constant LBNL_REAL",PASS,
+delivery,Offshore milestone-supported pipeline read from register reconciliation (5.0068 GW),PASS,5.0068 GW
+delivery,Model B portfolio contains no named projects (all restoration capacity unidentified),PASS,
+investment,Benchmark M: government-plan and accelerated CAPEX reconcile with Phase One incremental_investment.csv,PASS,116.458 / 151.618 US$ bn
+investment,Benchmark I: government-plan and accelerated CAPEX reconcile with Phase One incremental_investment.csv,PASS,88.294 / 114.952 US$ bn
+investment,Every investment row uses a single benchmark and one price year (2025 USD),PASS,
+investment,Decomposition closes: Restored: Option A - Accelerated (m*),PASS,
+investment,Decomposition closes: Restored: Option B - Accelerated (m*),PASS,
+investment,Decomposition closes: Accelerated (m*) - Government plan (m = 1),PASS,
+investment,Decomposition closes: Restored: Option A - Government plan (m = 1),PASS,
+investment,Decomposition closes: Restored: Option B - Government plan (m = 1),PASS,
+economics,S0: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 9.308%
+economics,S-IRENA: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 13.390%
+economics,N0: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 7.006%
+economics,N-cf: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 5.574%
+economics,N-bid: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 5.035%
+economics,N-X: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 3.773%
+economics,N0-IRENA: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 16.041%
+economics,N-X-IRENA: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 10.371%
+economics,F0: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 5.137%
+economics,F0-LBNL: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 5.353%
+economics,F0-IRENA: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 10.788%
+economics,F-cf: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 3.652%
+economics,F-bid: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 2.383%
+economics,F-X: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 1.071%
+economics,F-X-LBNL: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 1.230%
+economics,F-X-IRENA: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 5.123%
+economics,F-X-Da: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 0.885%
+economics,F-X-Db: NPV of explicit cash flows = 0 at the recomputed IRR,PASS,IRR 0.820%
+economics,"Unstressed S0 reproduces Table 4 at 8% (LCOE 80.21, LREV 87.38, IRR 9.31%)",PASS,80.21 / 87.38 / 9.31%
+economics,"Unstressed N0 reproduces Table 4 at 8% (LCOE 109.65, LREV 102.29, IRR 7.01%)",PASS,109.65 / 102.29 / 7.01%
+economics,"Unstressed F0-LBNL reproduces Table 4 at 8% (LCOE 186.57, LREV 156.68, IRR 5.35%)",PASS,186.57 / 156.68 / 5.35%
+economics,"Unstressed F0 reproduces Table 4 at 8% (LCOE 189.56, LREV 156.68, IRR 5.14%)",PASS,189.56 / 156.68 / 5.14%
+economics,Unstressed S0 at 2.45% reproduces the Moon et al. Scenario A output,PASS,
+economics,Unstressed N0 at 2.45% reproduces the Moon et al. Scenario A output,PASS,
+economics,Unstressed F0 at 2.45% reproduces the Moon et al. Scenario A output,PASS,
+economics,onshore: 85% applied to the bid BEFORE the REC-weight formula (SMP + (0.85 x ceiling - SMP) x w),PASS,"contract 149,853 KRW/MWh vs naive 0.85 x 179,345 = 152,443"
+economics,offshore: 85% applied to the bid BEFORE the REC-weight formula (SMP + (0.85 x ceiling - SMP) x w),PASS,"contract 234,337 KRW/MWh vs naive 0.85 x 298,548 = 253,765"
+economics,N-X: break-even IRR recomputed from stressed cash flows (differs from baseline),PASS,7.006% -> 3.773%
+economics,F-X: break-even IRR recomputed from stressed cash flows (differs from baseline),PASS,5.137% -> 1.071%
+economics,F-X-Da: break-even IRR recomputed from stressed cash flows (differs from baseline),PASS,5.137% -> 0.885%
+economics,F-X-Db: break-even IRR recomputed from stressed cash flows (differs from baseline),PASS,5.137% -> 0.820%
+economics,Recovery >= 100% exactly when IRR >= valuation rate (every case),PASS,
+economics,Solar revenue and cost unchanged by the wind stress,PASS,
+preservation,No protected output or input file changed during the run,PASS,
+preservation,Protected files match their recorded SHA-256 manifests,PASS,
+preservation,No git-tracked file modified (git status --untracked-files=no is empty),PASS,
+essay,Section 3.6 interpretation is 180-220 words,PASS,205 words

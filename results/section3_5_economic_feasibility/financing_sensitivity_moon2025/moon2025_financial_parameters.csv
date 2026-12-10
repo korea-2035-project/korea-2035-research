@@ -1,0 +1,19 @@
+parameter,paper_value,derived_value,formula,check
+Nominal WACC (RE),4.5%,0.044512000000000024,Table A.1 bracket with RORE 8% treated as nominal; debt 4.4% x (1-19%); DF 80%,reproduces 4.5% after rounding
+Nominal WACC if RORE 8% were real,-,0.04883200000000005,Table A.1 read literally ((1+RORE)(1+i)-1),does NOT reproduce 4.5%: paper's 8% RORE is effectively nominal
+Real WACC (Fisher on rounded 4.5%) = Scenario A rate,-,0.02450980392156854,(1.045/1.02) - 1,headline; equals model constant P2.LBNL_REAL
+Real WACC (unrounded),-,0.02403137254901977,(1+4.4512%)/1.02 - 1,note-level sensitivity
+"Nominal CRF, 30 yr at 4.5%",6.1%,0.061391542908593194,"CRF(4.5%, 30)",Table 2 row is a NOMINAL annuity factor
+"Nominal CRF coal, 30 yr at 4.0%",5.8%,0.057830099133661314,"CRF(4.0%, 30)",confirms Table 2 row is nominal
+"Nominal CRF nuclear, 60 yr at 4.0%",4.5%,0.04420184512328321,"CRF(4.0%, 60)",confirms Table 2 row is nominal
+"Real CRF, 30 yr at r_A",4.5-4.7% (sec. 3.4.1); 4.7% (sec. 4.4),0.04746591286180475,"CRF(2.451%, 30)","this, not 6.1%, enters the FCR"
+Present value of depreciation (at 4.5%),-,0.6503968225726853,sum_{y=1..20} 0.05/(1.045)^y,straight line 5%/yr over 20 yr (sec. 3.4.1)
+"Project finance factor (TR 19%, 4.5% WACC)",1.081,1.0820056835940615,(1 - 0.19 x PVD)/(1 - 0.19),1.082: consistent with r_A; paper's 1.081 comes from the unrounded WACC
+Present value of depreciation (at unrounded 4.451%),-,0.6531558241665149,sum_{y=1..20} 0.05/(1.044512)^y,
+"Project finance factor (TR 19%, unrounded WACC)",1.081,1.081358510380694,(1 - 0.19 x PVD)/(1 - 0.19),reproduces 1.081
+Project finance factor if TR = 25.7% (Table A.1),-,1.1209259981141586,(1 - 0.257 x PVD)/(1 - 0.257),does NOT reproduce 1.081: Table A.1 25.7% is the NREL ATB default
+Fixed charge rate = Scenario B factor,5.1%,0.05135838749345321,"CRF_real(r_A, 30) x PFF(4.5%)",5.136%: built on the same rate as Scenario A
+Fixed charge rate (unrounded WACC),5.1%,0.05099981442816905,"CRF_real(2.403%, 30) x PFF(4.451%)",reproduces the paper's 5.1% exactly (5.100%)
+Nuclear FCR check,3.1%,0.030661124420977952,"CRF_real(1.96%, 60) x 1.076",confirms FCR is built from the REAL CRF
+INVALID: nominal CRF x PFF,-,0.06642599835170654,6.1% x 1.081,would double-count inflation in a real model; not used
+"Baseline CRF, 30 yr at 8% real",-,0.08882743338727227,"CRF(8%, 30)",existing model

@@ -1,0 +1,7 @@
+component,twh,method,pct_of_combined
+Offshore commissioning delay alone (central CFs),-9.808102333507577,D1 - T0,55.30729395542
+Lower wind output alone (no delay),-8.906539429213069,C-wind - T0,50.22343544012181
+Interaction (delayed offshore would have run at the lower CF),0.9808102333507236,X - T0 - (D1 - T0) - (C-wind - T0),-5.530729395541807
+Combined technological stress (calculated directly),-17.733831529369922,X - T0,100.0
+"Sequential: delay first (central CF), then CF on delayed schedule",-7.9257291958623455,X - D1 (CF step after delay),44.69270604458
+"Sequential: CF first, then delay at stressed CF",-8.827292100156853,X - C-wind (delay step after CF),49.77656455987819

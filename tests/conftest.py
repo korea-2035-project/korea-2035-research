@@ -79,3 +79,32 @@ def write_extract(path: Path, base=None, unit: str = "Megawatt", other_country: 
         pd.DataFrame(rows, columns=EXTRACT_COLUMNS).to_excel(xw, sheet_name="2026 H1 extract", index=False)
         pd.DataFrame([["SYNTHETIC_TEST_ONLY: not IRENA data"]]).to_excel(xw, sheet_name="Source", index=False, header=False)
     return path
+
+
+# ---------------------------------------------------------------- withheld third-party sources
+# Publisher documents without confirmed redistribution rights are not in the public repository
+# (data/restricted_sources.csv; restore with scripts/restore_restricted_sources.py). A test that fails
+# ONLY because one of those listed files is absent is reported as skipped, with the restore command.
+# Any other error, including a missing file that is not on the list, still fails.
+def _restricted_paths() -> set[str]:
+    import csv
+
+    p = REPO / "data/restricted_sources.csv"
+    return {str(REPO / r["path"]) for r in csv.DictReader(open(p, encoding="utf-8"))} if p.exists() else set()
+
+
+_RESTRICTED = _restricted_paths()
+
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    outcome = yield
+    rep = outcome.get_result()
+    exc = call.excinfo
+    if rep.failed and exc is not None and isinstance(exc.value, FileNotFoundError):
+        missing = str(getattr(exc.value, "filename", "") or "")
+        if missing in _RESTRICTED:
+            rep.outcome = "skipped"
+            rel = Path(missing).relative_to(REPO)
+            rep.longrepr = (str(item.path), item.location[1] or 0,
+                            f"Skipped: withheld source {rel} not present; run python scripts/restore_restricted_sources.py")

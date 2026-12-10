@@ -1,5 +1,21 @@
 # South Korea renewable electricity 2035: Phase 1 historical data infrastructure
 
+> **Public release (December 2026): what is and is not in this repository**
+>
+> - **Withheld third-party sources.** 39 publisher documents without confirmed redistribution rights (KNREC/KEA auction
+>   notices, KPX EPSIS pages, law.go.kr and MOTIE/MCEE annexes, KEEI, KWEA, a Hankook Ilbo article and the LBNL/Moon et al.
+>   paper), plus 15 plain-text extracts made from them, are not committed. Each is listed with its public URL, size and
+>   SHA-256 hash in `data/restricted_sources.csv`. Run `python scripts/restore_restricted_sources.py` to download them and
+>   verify that they are byte-identical to the files used in the analysis. Without them, the committed results remain
+>   valid; tests that need a missing file report it as skipped.
+> - **Publisher data excluded from the start** (Ember, IRENA, KPX originals; see `.gitignore`) are retrieved with
+>   `python -m korea2035.cli download`, as described below.
+> - **The essay is not included.** The manuscript and draft essay wording were removed from the repository and its history;
+>   the essay is submitted separately. The analysis, results, audit and appendix evidence remain.
+> - **Commit identifiers.** History was rewritten once before publication. Documents and code cite the original 7-character
+>   commit ids (e.g. `94bffbe`); each is kept as a Git tag pointing to the corresponding published commit, so
+>   `git show 94bffbe` and the reproducibility checks work as written. Fetch tags with `git fetch --tags`.
+
 This is the reproducible data pipeline for the UCL MSc essay *"Can South Korea Achieve Its
 Target of 30% Renewable Electricity Generation by 2035? A Technological and Economic
 Assessment."* Phase 1 builds the **observed 2000–2025 historical baseline** for renewable
